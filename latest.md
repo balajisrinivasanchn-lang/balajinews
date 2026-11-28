@@ -1,110 +1,103 @@
 **Chennai / Tamil Nadu Condensed News Update**
-**Generated: 2026-11-28 06:15 IST**
-**Coverage: Last 12-24 hours (approx. Nov 27 evening – Nov 28 early morning)**
+**Generated: 2026-11-28 18:10 IST**
+**Coverage: Last 12-24 hours (approx. Nov 27 evening – Nov 28 evening)**
 
 ---
 
 **a. Schools and Colleges** (include AI/education technology)
 
-1. **AI Education Curriculum from Class 6 Starting 2027-28**
-   School Education Minister Rajmohan announced a new curriculum incorporating artificial intelligence and emerging technology skills across TN schools. Structured levels: basic for Classes 6-8, intermediate for 9-10, and elective for 11-12. Focus on computational thinking, critical skills and future readiness. High-level committee for teacher concerns; vacant posts to be filled.
-   Source: Live Chennai. https://www.livechennai.com/detailnews.asp?catid=30&newsid=82551&nav=p
+1. **IIT Madras Developing Compact Thirukkural-Centred Language Model**
+   Director V. Kamakoti announces a new AI model (<1 billion parameters, transformer architecture) at Pravartak Technologies Foundation. Trained on Tamil corpus plus Thirukkural and commentaries to help understand and apply the ancient text in daily life. Supports AI for education and Indian languages; complements Kashi Tamil Sangamam.
+   Source: New Indian Express. https://www.newindianexpress.com/states/tamil-nadu/2026/Nov/28/iit-madras-to-develop-language-model-centred-on-thirukkural
 
-2. **SCERT Continues Statewide AI and ICT Teacher Training**
-   Initiative to train around 2,000 government and aided school teachers. Recent five-day residential programme in Chennai for 152 maths and science resource persons covering teaching aids, question design, real-life examples and AI platforms. Resource persons will cascade training statewide.
-   Source: ET Education / Times of India (ongoing from late Nov).
+2. **Revature Hosts AI Education Summit in Chennai**
+   National summit on future of Indian engineering education in the age of AI. Attended by Rajya Sabha MP Harsh Vardhan Shringla (unveiled report), NIELIT DG, NASSCOM and 40+ institutions. Aims to make India global hub for AI-native engineers via industry-academia partnerships.
+   Source: Live Chennai. https://www.livechennai.com/detailnews.asp?catid=83&newsid=82078&nav=p
 
-3. **Cognizant Immersive Learning Center Phase 1 Unveiled in Chennai**
-   At Siruseri campus: ~165,000 sq ft with 58 classrooms and 1,822 learning seats for AI-powered talent development. Supports Frontier-certified workforce goals.
-   Source: Company announcements / Metro India, mid-Nov ongoing relevance.
+3. **November 28 is a Compensatory Working Saturday Across TN**
+   Schools, colleges and government offices open today to make up for the extra Diwali holiday on November 9. No statewide school closure announced due to rain; district Collectors decide locally based on conditions. Parents advised to check school messages and collector updates.
+   Source: Multiple education portals / government order.
 
-4. **IIT Madras Introduces Six-Month Internships**
-   Moves beyond conventional summer model; Career Pathway Centre to oversee implementation for enhanced industry exposure.
-   Source: DT Next, Nov 27. https://www.dtnext.in/
+4. **Ongoing SCERT AI & ICT Teacher Training**
+   Statewide programme training ~2,000 government/aided teachers. Recent residential sessions in Chennai for maths/science resource persons on AI tools, teaching aids, quizzes (e.g., Gimkit) and digital content. Cascades to benefit lakhs of students.
+   Source: ET Education / Times of India (recent phases).
 
-5. **No Major School Holiday Declared for Chennai on Nov 28**
-   Saturday is a working day (makeup for earlier Deepavali holiday). Local Collectors may decide based on rain/waterlogging; earlier closures reported in Tiruchendur and other rain-hit areas. Monitor official district updates.
+5. **Half-Yearly Exams and Holiday Schedule Announced**
+   Classes 1-12 half-yearly exams December 14-22. Working day on Dec 23; holidays Dec 24 to Jan 3, 2027 (11 days). Schools reopen Jan 4. Special classes banned during break.
+   Source: Oneindia / education reports.
 
 ---
 
 **b. Chennai / Tamil Nadu Politics**
 
-1. **Supreme Court Orders Deepathoon Lamp Lighting Today (November 28)**
-   Directs Karthigai Deepam to be lit at Thiruparankundram Deepathoon; suspends temple Board of Trustees, appoints two former High Court judges as receivers, and places hill security under CRPF. Contempt notices issued for non-compliance with earlier order. Public allowed to light lamps with safeguards for nearby dargah.
-   Source: The Hindu, Nov 27. https://www.thehindu.com/news/national/tamil-nadu/supreme-court-orders-karthigai-deepam-to-be-lit-on-deepathoon-on-november-28-issues-contempt-notice/article71751465.ece
+1. **DMK Formally Supports Delimitation Bill After Key Demands Met**
+   After MPs meeting chaired by MK Stalin at Anna Arivalayam today, DMK backs the 132nd Constitutional Amendment Bill. Centre agreed to 50% increase in Lok Sabha/Assembly seats, freeze on proportions till 2051 based on 1971 Census, and TN share rising slightly to ~7.21% (no loss). Stalin calls it protection of TN interests; critics trend #DMKBetrayedTN.
+   Source: The Hindu / New Indian Express. https://www.thehindu.com/news/national/tamil-nadu/dmk-to-support-delimitation-bill-as-there-is-no-loss-for-tamil-nadu-a-raja/article71753828.ece
 
-2. **Kallakurichi TVK MLA C. Arul Vignesh Arrested**
-   Arrested from residence on Nov 27 evening over alleged sexual harassment and obscene messages to a woman IAS officer (District Collector). Case under BNS and TN Harassment of Women Act; investigation by special team.
-   Source: The Hindu / Times of India, Nov 27. https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-tvk-mla-arul-vignesh-arrested-on-charges-of-harassing-ias-officer/article71751055.ece
+2. **Supreme Court Orders and Deepam Lit at Thiruparankundram Deepathoon**
+   SC directed Karthigai Deepam lighting today at the stone pillar, suspended temple Board of Trustees, appointed former judges S. Vaidyanathan and V. Parthiban as receivers, and handed hill security to CRPF. Contempt notices issued for earlier non-compliance. Traditional Deepam was lit; public participation allowed with 50m distance from dargah.
+   Source: The Hindu / New Indian Express (live updates Nov 28).
 
-3. **CM Vijay Drafts Strategy Against Possible Drought-Like Situation**
-   Amid rain deficit concerns despite northeast monsoon revival. Focus on preparedness.
-   Source: DT Next, Nov 27.
+3. **TVK MLA C. Arul Vignesh Arrested and Remanded**
+   Kallakurichi MLA arrested Nov 27 evening from residence on charges of sexual harassment and inappropriate messages/advances towards woman IAS officer (District Collector). Booked under BNS and TN Harassment of Women Act. Remanded to judicial custody in Cuddalore Central Prison until December 11.
+   Source: The Hindu. https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-tvk-mla-arul-vignesh-arrested-on-charges-of-harassing-ias-officer/article71751055.ece
 
-4. **Delimitation Bill Discussions Intensify**
-   DMK and allies debate seat share protection (~7.18% for TN); VCK and others urge strong opposition. Trending amid upcoming Parliament session.
-   Source: Multiple reports, Nov 27.
-
-5. **Southern Railway Announces EMU Cancellations**
-   Partial and full cancellation of Beach–Chengalpattu suburban services on November 28 and 30.
-   Source: DT Next, Nov 27.
+4. **Delimitation Bill Set for Introduction Monday**
+   Special Parliament session starting Nov 30. Bill includes women's reservation facilitation via seat expansion. DMK support boosts numbers; INDIA bloc reactions mixed.
+   Source: Multiple national reports.
 
 ---
 
 **c. Weather in India / Chennai**
 
-1. **Chennai Today (Nov 28): Mostly Cloudy with Possible Light Rain/Drizzle**
-   Temperature 25–29°C, high humidity (~90%), precipitation chance around 76%, expected amount ~5-6 mm. Scattered early morning rains reported in suburbs; intensity may reduce as bands move west. Winds moderate.
-   Source: Weather forecast / @ChennaiRains updates.
+1. **Chennai: Partly Cloudy with Light-to-Moderate Rain Possible Today**
+   Current conditions around 27°C, partly cloudy, high humidity. IMD forecasts light to moderate rain with thunderstorms/lightning in some areas today (Nov 28) and possible showers tomorrow. Max 30-31°C, min 23-24°C. No heavy rain expected over the city.
+   Source: RMC Chennai / weather forecasts.
 
-2. **IMD Alerts for Southern and Ghat Areas**
-   Heavy rain possible in isolated places over Coimbatore, Theni Ghat areas, Nilgiris, Tenkasi, Thoothukudi, Tirunelveli and Kanyakumari. Thunderstorms and gusty winds in pockets.
-   Source: RMC Chennai / local reports.
+2. **Isolated Heavy Rain Alerts for Southern and Ghat Districts**
+   Heavy rain likely at isolated places over Nilgiris, Coimbatore, Tenkasi, Thoothukudi, Tirunelveli, Kanyakumari and some coastal areas today. Thunderstorms and gusty winds (30-40 kmph) possible. Generally dry elsewhere with light rain pockets.
+   Source: IMD RMC Chennai bulletin.
 
-3. **Northeast Monsoon Reviving After Deficit Period**
-   Positive impact on some reservoirs in southern TN, but Chennai expected only light/isolated showers. Monitor for local waterlogging.
+3. **Northeast Monsoon Influence Continues Mildly**
+   Some rain bands affecting north TN and coast; rainfall so far below normal in Chennai region this season. Monitor local waterlogging and official alerts.
 
 ---
 
 **d. Current / trending on X and high-readership social platforms**
 
-1. **#DelimitationBill and Tamil Nadu Political Debates**
-   Top national/Chennai trends related to Parliament session and seat share discussions.
+1. **#DelimitationBill and #DMKBetrayedTN**
+   Heavy discussion on DMK's decision to support the bill; critics accuse betrayal of earlier stance while party defends seat-share protection.
 
-2. **CRPF, Deepathoon and Thiruparankundram**
-   SC order for lamp lighting today and security arrangements widely discussed.
+2. **Thiruparankundram Deepam / CRPF / Deepathoon**
+   SC order, security deployment and actual lighting of the lamp dominate local trends. Videos and reactions widespread.
 
-3. **Vijay / TVK and MLA Arrest Reactions**
-   Coverage and comments on Arul Vignesh arrest and CM Vijay developments.
+3. **Vijay / TVK and MLA Arrest**
+   Comments on ruling TVK MLA Arul Vignesh's arrest and related political fallout.
 
-4. **Sports Trends: Chelsea, Fofana and Football Matches**
-   International Premier League and related hashtags active.
-
-5. **Local/Cultural: #MuruganukkuArohara, #DaddyCool and Entertainment**
-   Alongside residual political and weather mentions.
+4. **Other Active: #GMMTVStarlympics2026, CRPF, various entertainment and national topics**
+   Mixed with residual weather and political posts.
 
 ---
 
 **e. AI-related and Technology news** (India focus, education, infrastructure)
 
-1. **MeitY Evaluating Expansion of Compute Support to AI Inferencing**
-   Secretary S. Krishnan (speaking in Chennai context) notes need beyond training under IndiaAI Mission for national inference requirements. GPU access and sovereign compute partnerships ongoing.
-   Source: The Hindu BusinessLine, Nov 27. https://www.thehindubusinessline.com/news/evaluating-expanding-compute-support-to-ai-inferencing-under-indiaai-mission-says-meity-secretary/article71751432.ece
+1. **IIT Madras Thirukkural Language Model (cross-listed)**
+   Compact model for classical Tamil text understanding; part of broader AI-for-education push.
 
-2. **Google and MSDE MoU for India’s First AI-led University**
-   At Chaudhary Charan Singh University, Meerut. Accompanied by grants (e.g., Rs 85 crore to Wadhwani AI) and new student tools like JEE practice in Gemini.
+2. **Knowledge City Infrastructure Works Underway Near Chennai**
+   TN Industries Minister updates on phase-1 construction of 872-acre Knowledge City in Tiruvallur. Universities (incl. IIT Madras engagement), research labs and industries; tower targeted later 2028. Linked to India Global Education Summit 2027.
+   Source: The Hindu, Nov 26.
+
+3. **Cognizant Immersive Learning Center Phase 1 Operational in Chennai**
+   Siruseri campus: 58 classrooms, 1,822 seats for AI skill development and Frontier-certified workforce.
+
+4. **IIT Kharagpur Establishing India's First Physical AI School**
+   Benjamin Gupta School of Physical AI with Rs 35 crore investment focusing on robotics, digital twins, autonomous systems and physics-informed ML.
    Source: BW Education.
 
-3. **Indian Small Language Models Advancing**
-   BharatGen and others releasing competitive SLMs for enterprise and document tasks. Focus on Indic languages and local applications.
-   Source: Analytics India Mag, Nov 27.
-
-4. **Data Centre and AI Infrastructure Investments Continue**
-   Examples include Airtel plans for Assam facilities; India positioned as relative haven in global AI trade while scaling capacity.
-
-5. **TN Knowledge City and AI Ecosystem Push**
-   Infrastructure works underway in Tiruvallur; ongoing pitch for universities, research and industry collaboration near Chennai.
+5. **Broader India AI Education Push Continues**
+   Ongoing IndiaAI Mission, teacher training, model schools using premium tools (Claude/Gemini), and private-public partnerships for AI talent.
 
 ---
 
-**Note:** Weather alerts, school/college holiday decisions, power cuts and political developments can change quickly. Always verify with official IMD bulletins, district Collector announcements, TANGEDCO schedules and school circulars before planning travel or attendance.
+**Note:** Weather alerts, school/college holiday decisions by district Collectors, power cuts and political developments can change quickly. Always verify with official IMD bulletins, district Collector announcements, TANGEDCO schedules and school circulars before planning travel or attendance.
