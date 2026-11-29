@@ -1,104 +1,104 @@
 **Chennai / Tamil Nadu Condensed News Update**
-**Generated: 2026-11-29 06:15 IST**
-**Coverage: Last 12-24 hours (approx. Nov 28 morning – Nov 29 early morning)**
+**Generated: 2026-11-29 18:10 IST**
+**Coverage: Last 12-24 hours (approx. Nov 28 evening – Nov 29 evening)**
 
 ---
 
 **a. Schools and Colleges** (include AI/education technology)
 
-1. **Half-Yearly Exams and Holiday Schedule Finalised**
-   Classes 1-12 half-yearly exams scheduled roughly 14-23 December 2026. Working day on 23 Dec; 11-day holiday break from 24 December to 3 January 2027. Schools reopen 4 January. Special classes banned during the break.
-   Source: Oneindia / Live Chennai. https://www.oneindia.com/chennai/tamil-nadu-half-yearly-exam-dates-2026-when-will-schools-close-and-reopen-after-christmas-vacation-8272739.html
+1. **Half-Yearly Exams and Holiday Schedule Confirmed**
+   Classes 1-12 half-yearly exams from 14 to 22 December 2026. Working day on 23 Dec; 11-day holiday break from 24 December to 3 January 2027. Schools reopen 4 January. No special classes during the break.
+   Source: DT Next / Oneindia. https://www.dtnext.in/news/tamilnadu/tamil-nadu-schools-to-remain-closed-for-11-days-after-half-yearly-exams-from-december-14
 
-2. **IIT Madras to Build Compact Thirukkural-Centred AI Language Model**
-   Director V. Kamakoti announces a new model (<1 billion parameters, transformer architecture) at Pravartak Technologies Foundation. Trained on Tamil corpus plus Thirukkural and commentaries to help people understand and apply the text daily. Supports AI-for-education and Indian languages.
-   Source: New Indian Express. https://www.newindianexpress.com/states/tamil-nadu/2026/Nov/28/iit-madras-to-develop-language-model-centred-on-thirukkural
+2. **Ongoing SCERT AI & ICT Teacher Training in Chennai**
+   Residential training for maths and science teachers (around 152 resource persons in recent batch) on AI tools, teaching aids, quizzes (Gimkit), and digital content. Cascades to train ~2,000 teachers statewide.
+   Source: ET Education / Times of India (recent phases). https://education.economictimes.indiatimes.com/news/industry/tamil-nadu-to-train-2000-teachers-in-ai-ict-based-teaching-methods/136118299
 
-3. **Ongoing Statewide SCERT AI & ICT Teacher Training**
-   Programme training around 2,000 government and aided teachers. Recent Chennai residential sessions for maths/science resource persons on AI tools, teaching aids, quizzes and digital content creation. Cascades to benefit large numbers of students.
-   Source: ET Education / Times of India (recent phases).
+3. **IIT Madras-Incubated Bodhan AI Scales Teacher AI Literacy**
+   Partnerships to train over 1 million teachers nationwide on AI for lesson planning, assessment and personalised learning. Collaboration with IIT Madras and state bodies.
+   Source: DT Next / The Hindu. https://www.dtnext.in/news/chennai/iit-madras-incubated-bodhan-ai-joins-hands-with-education-bodies-to-train-1-million-teachers
 
-4. **Revature Hosts AI Education Summit in Chennai**
-   National summit on the future of Indian engineering education in the age of AI. Attended by Rajya Sabha MP Harsh Vardhan Shringla (unveiled report), NIELIT DG, NASSCOM and 40+ institutions. Aims to position India as a global hub for AI-native engineers.
-   Source: Live Chennai. https://www.livechennai.com/detailnews.asp?catid=83&newsid=82078&nav=p
+4. **Revature AI Education Summit in Chennai (Recent)**
+   National summit focused on making India a hub for AI-native engineers. Attended by policymakers, NASSCOM, NIELIT and 40+ institutions; report on engineering education unveiled.
+   Source: Live Chennai. https://www.livechennai.com/detailnews.asp?catid=30&newsid=82078&nav=p
 
-5. **Knowledge City Phase-1 Infrastructure Works Underway Near Chennai**
-   TN Industries Minister updates on the 872-acre Knowledge City in Tiruvallur. Universities (including IIT Madras engagement), research labs and industries; tower targeted later 2028. Linked to India Global Education Summit 2027.
-   Source: The Hindu (Nov 26).
+5. **Model Schools Using Premium AI Tools**
+   Chennai model schools (e.g., CoAE Saidapet) subscribing to Claude/Gemini for performance dashboards, question generation and remedial teaching. Tablets for student online assessments.
+   Source: Times of India. https://timesofindia.indiatimes.com/city/chennai/model-schools-turn-to-premium-ai-models-to-teach-students-better/articleshow/135839670.cms
 
 ---
 
 **b. Chennai / Tamil Nadu Politics**
 
-1. **DMK Formally Backs Delimitation Bill After Demands Met**
-   At an MPs meeting chaired by MK Stalin at Anna Arivalayam (Nov 28), the party resolved to support the Centre’s revised 132nd Constitutional Amendment Bill. Key provisions include 50% seat increase, freeze on inter-state proportions until 2051 (1971 Census basis), and TN’s Lok Sabha share rising slightly to ~7.21% (seats from 39 to 59). Stalin calls it a victory protecting TN interests.
-   Source: Multiple reports including News Today, The Hindu, NDTV. https://newstodaynet.com/2026/11/28/dmk-backs-delimitation-bill/
+1. **INDIA Bloc Leaders Meet Stalin in Chennai Over Delimitation**
+   Sonia Gandhi, Rahul Gandhi, Mallikarjun Kharge, Mamata Banerjee and others met MK Stalin at his Alwarpet residence. Last-ditch effort to reverse DMK support for the Centre’s Delimitation Bill (seats to ~850). Stalin firm: TN interests first, history will judge as Kattabommans not Ettappans. Separate media interactions planned; no joint press conference.
+   Source: The Tribune / Indian Express / India Today. https://www.tribuneindia.com/news/india/india-bloc-leaders-meet-stalin-in-chennai-amid-row-over-dmks-delimitation-stance/
 
-2. **Karthigai Deepam Lit at Thiruparankundram Deepathoon Under SC Order**
-   Supreme Court ordered lighting of the lamp on the stone pillar; former judges appointed as receivers and CRPF provided security. The traditional Deepam was lit on Nov 28 amid political reactions and public presence under restrictions.
-   Source: Oneindia / DT Next / The Hindu (live updates).
+2. **Stalin’s X Response to Rahul Gandhi**
+   Thanked Rahul for acknowledging DMK’s role in protecting Constitution and states’ rights, but reiterated decisions prioritise Tamil Nadu. DMK had resolved support after safeguards (TN share ~7.21%, 1971 census freeze 25 years, seats 39 to 59).
+   Source: Multiple outlets / X posts.
 
-3. **TVK MLA C. Arul Vignesh Arrested on Harassment Charges**
-   Kallakurichi MLA of the ruling Tamilaga Vettri Kazhagam was arrested on Nov 27 evening on charges of harassing a woman IAS officer (inappropriate advances and messages). Remanded to judicial custody.
-   Source: The Hindu / multiple outlets.
+3. **DMK Stand Defended; BJP Welcomes Decision**
+   TN BJP chief Nainar Nagenthran welcomed DMK support. Internal Congress rift noted locally. Meeting concluded with DMK remaining firm.
+   Source: Hans India / local reports.
 
-4. **Political Reactions and Ally Divisions Over DMK Stance**
-   Congress and some allies criticise the DMK decision; hashtags and campaigns highlight the shift from earlier opposition. DMK leaders insist no dilution of the state’s representation share.
-   Source: Times of India / News18 / X discussions.
+4. **Trending Political Hashtags and Local Reactions**
+   #DelimitationBill, #MKStalin, “Go Back Congress”, Kattabommans/Ettappans references dominate Chennai and India trends on X.
 
 ---
 
 **c. Weather in India / Chennai**
 
-1. **Chennai: Partly Cloudy, Mild Temperatures, Light Rain Possible**
-   Current conditions ~24°C early morning, partly cloudy, high humidity. Today’s forecast: high 30°C, low 23°C, partly cloudy skies. Light rain possible in some areas; no significant heavy rain expected over the city.
-   Source: RMC Chennai / weather services.
+1. **Chennai: Partly Cloudy, Light Rain Possible, Temps 23-30°C**
+   Current ~26-28°C, partly cloudy, high humidity. IMD RMC forecast: partly cloudy skies, light rain likely in some areas today and tomorrow. Max 30-31°C, min 22-24°C. No heavy rain alert for city.
+   Source: RMC Chennai / weather services. https://mausam.imd.gov.in/chennai/
 
-2. **Isolated Heavy Rain Alerts for Southern and Ghat Districts (Previous Day)**
-   IMD had warned of isolated heavy rainfall with thunderstorms and gusty winds over Nilgiris, Coimbatore, Tenkasi, Thoothukudi, Tirunelveli and Kanyakumari on Nov 28. Light-to-moderate rain pockets elsewhere.
-   Source: IMD RMC Chennai bulletins.
+2. **Isolated Moderate/Heavy Rain in Southern and Ghat Districts**
+   Light to moderate rain with thunderstorms possible in Nilgiris, Coimbatore, Theni, Tenkasi and pockets of north coastal TN including Chennai suburbs. Moisture from Bay of Bengal.
+   Source: RMC Chennai bulletins / local media.
 
-3. **Northeast Monsoon Influence Continues Mildly; Monitor Local Conditions**
-   Some residual rain bands affecting parts of north TN and coast. Rainfall remains below normal in the Chennai region this season. Check IMD updates for any short-term alerts.
-   Source: RMC Chennai / local nowcasts.
+3. **Broader India: Mild Conditions, Fog in North**
+   Delhi sees moderate fog; most of country relatively clear. Chennai rainfall below seasonal normal so far.
 
 ---
 
 **d. Current / trending on X and high-readership social platforms**
 
-1. **#DMKBetrayedTN and Delimitation / #DelimitationBill**
-   Intense discussion on DMK’s decision to support the bill; critics accuse a U-turn while the party defends protection of Tamil Nadu’s seat share.
+1. **#DelimitationBill / #MKStalin / Chennai Politics**
+   Dominant topics as INDIA leaders visit and DMK holds firm. High engagement on political posts, videos of arrivals and reactions.
 
-2. **Thiruparankundram Deepam / CRPF / Deepathoon / #KarthigaiDeepam**
-   SC order, security deployment and actual lighting of the lamp dominate local trends with videos and reactions.
+2. **“Go Back Congress” and Alliance Tensions**
+   Local posts and banners reflecting friction between DMK and Congress over the bill.
 
-3. **TVK / Vijay Related Political Commentary**
-   Reactions to the MLA arrest and broader governing-party developments.
+3. **Entertainment and Other Trends**
+   #RishabShetty / Kantara related, cricket (Mitchell Marsh, Sam Curran), #MannKiBaat residuals, and general viral content.
 
-4. **Other Active Topics**
-   Mix of entertainment (#GMMTVStarlympics2026), national politics, cricket and residual weather posts.
+4. **Local Chennai Chatter**
+   Mix of political live updates, weather mentions and daily life posts.
 
 ---
 
 **e. AI-related and Technology news** (India focus, education, infrastructure)
 
-1. **IIT Madras Thirukkural Language Model (cross-listed)**
-   Compact indigenous model focused on classical Tamil text for education and language support.
+1. **India Doubles GenAI Learning Pace: Coursera Report**
+   Enrolments at 12 per minute (up from 6). AI security skills +296%, agentic workflows +238%. India 40th globally in AI-Human Skills Synergy Index; gap in critical thinking noted.
+   Source: India Today. https://www.indiatoday.in/education-today/news/story/ai-security-skills-surge-296-in-india-as-genai-learning-doubles-3049507-2026-11-29
 
-2. **L&T / Vyoma.AI Large Order for NVIDIA B300 GPUs in Chennai**
-   Multi-year engagement (classified “Large”, ₹2,500–5,000 crore range) to deploy additional B300 GPUs at the Chennai AI Factory campus for an inference provider. Builds on earlier mega order; campus planned as gigawatt-scale hub (Phase 1 ~250 MW).
-   Source: Business Standard / CNBC TV18 (announced ~Nov 23). https://www.business-standard.com/companies/news/l-t-bags-large-order-worth-5-000-crore-to-deploy-ai-cluster-in-chennai-126112300275_1.html
+2. **Intel + BHASHINI Offline Multilingual AI for Classrooms**
+   Real-time translation and transcription on Intel AI PCs (Core Ultra) without internet. Supports regional languages, privacy and rural/semi-urban access.
+   Source: 91mobiles. https://www.91mobiles.com/updates/intel-and-bhashini-bring-offline-multilingual-ai-to-classrooms-across-india/
 
-3. **Intel and BHASHINI Bring Offline Multilingual AI to Classrooms**
-   Partnership enables real-time translation and transcription on Intel AI PCs without internet, supporting regional-language learning and bridging gaps to higher education.
-   Source: 91mobiles (Nov 28).
+3. **MSDE & Google MoU for First AI-Led University**
+   Partnership for AI-enabled state university at CCS University, Meerut. Google.org ₹85 crore grant to Wadhwani AI for 75 million students; JEE practice tests in Gemini.
+   Source: BW Education.
 
-4. **IndiaAI Mission Evaluating Expanded Compute Support for Inferencing**
-   MeitY Secretary indicates focus shifting beyond training to national inferencing needs; priority for government, research and academic institutions.
-   Source: Communications Today (Nov 28).
+4. **IndiaAI Mission and Indigenous Models**
+   Ongoing focus on compute for training and potential expansion to inferencing. Chariot-1 foundation model launched for Indian languages. Knowledge City infrastructure progressing near Chennai.
+   Source: Recent MeitY / media reports.
 
-5. **Broader India AI Education and Infrastructure Push**
-   Ongoing teacher training, model-school use of premium AI tools, Knowledge City development, and private-public partnerships for AI talent and data-centre capacity.
+5. **Cognizant Immersive Learning Center (Chennai)**
+   Phase 1 operational at Siruseri: 165,000 sq ft, 58 classrooms for AI skills scaling toward Frontier-certified workforce.
+   Source: People Matters / company announcements (mid-Nov).
 
 ---
 
