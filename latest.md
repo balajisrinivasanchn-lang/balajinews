@@ -1,122 +1,134 @@
 **Chennai / Tamil Nadu Condensed News Update**
-**Generated: 2026-12-01 06:15 IST**
-**Coverage: Last 12-24 hours (approx. Nov 30 evening – Dec 1 early morning)**
+**Generated: 2026-12-01 18:07 IST**
+**Coverage: Last 12-24 hours (approx. Nov 30 evening – Dec 1 afternoon)**
 
 ---
 
 **a. Schools and Colleges** (include AI/education technology)
 
-1. **Half-Yearly Exams and Holiday Schedule Confirmed**
-   Classes 1-12 half-yearly exams scheduled 14-22 December 2026. Working day on 23 Dec; 11-day break from 24 December to 3 January 2027. All schools reopen 4 January. No special classes during vacation.
-   Source: DT Next, Oneindia, school circulars.
-   https://www.dtnext.in/news/tamilnadu/tamil-nadu-schools-to-remain-closed-for-11-days-after-half-yearly-exams-from-december-14
+1. **Ongoing SCERT AI/ICT Teacher Training Programme**
+   Tamil Nadu SCERT continues training postgraduate and graduate teachers in Physics, Chemistry, Maths and other subjects to use AI tools (ChatGPT, Claude, Gemini, NotebookLM, Google Vids) for creating animated videos, interactive quizzes, simulations and digital resources. Resource persons trained in Chennai are cascading sessions statewide. Teachers expected to apply materials in classrooms.
+   Source: Times of India, BW Education, ET Education.
+   https://education.economictimes.indiatimes.com/news/industry/tamil-nadu-to-train-2000-teachers-in-ai-ict-based-teaching-methods/136118299
 
-2. **No Rain-Related Holiday Today in Chennai**
-   Schools and colleges operating normally on 1 December. No district Collector order for closure linked to weather. Parents advised to monitor local announcements.
-   Source: Education department calendars and local updates.
+2. **AI Self-Learning Programme in 500 Government Schools**
+   Thannilai Katral Thittam (Self-Learning Scheme) active for Classes 6-8 students in 500 middle schools across 15 districts, covering ~25,000 students. Focuses on personalised AI-based learning to address gaps. Inaugurated earlier in Kancheepuram.
+   Source: Digital Learning Network, Indian Express Tamil.
+   https://digitallearning.eletsonline.com/2026/11/tamil-nadu-ai-learning-schools/
 
-3. **Scheduled Power Shutdowns Continue in Select Areas**
-   Maintenance cuts reported in Guindy Industrial Estate and Velachery Main Road areas on 1 Dec (timings typically morning-afternoon). Residents should check TANGEDCO portal or Minnagam helpline.
-   Source: Spirit of Chennai, TANGEDCO schedules.
-   https://spiritofchennai.com/power-shutdown/
+3. **Model Schools Using Premium AI Tools**
+   Government model schools (e.g., Centre for Academic Excellence, Saidapet) piloting paid subscriptions to Claude and Gemini for performance dashboards, question generation, illustrations and remedial teaching. Headmasters spending up to ₹1 lakh annually; tablets available for students.
+   Source: Times of India.
+   https://timesofindia.indiatimes.com/city/chennai/model-schools-turn-to-premium-ai-models-to-teach-students-better/articleshow/135839670.cms
 
-4. **Ongoing SCERT AI/ICT Teacher Training**
-   Tamil Nadu SCERT continues district-level training for postgraduate teachers in Physics, Chemistry and Maths to create AI-generated teaching materials (animated videos, interactive quizzes, simulations). Resource persons trained earlier are cascading the programme.
-   Source: Times of India, BW Education (recent phases).
+4. **IIT Madras Developing Compact Thirukkural AI Language Model**
+   New transformer-based model (<1B parameters) centred on Thirukkural and Tamil corpus to help users understand and apply its teachings. Part of broader AI for education and Indian languages efforts. Engineered at IIT Madras Pravartak.
+   Source: New Indian Express.
+   https://www.newindianexpress.com/states/tamil-nadu/2026/Nov/28/iit-madras-to-develop-language-model-centred-on-thirukkural
 
-5. **Hindustan Institute Future Skills Centre (AI Focus)**
-   New centre launched in Chennai with NSDC and Ethnotech Academy partnership, offering certifications in AI, cybersecurity, cloud, data analytics and industrial automation for higher-education students.
+5. **New Future Skills Centre in Chennai (AI/Cyber Focus)**
+   Hindustan Institute of Technology and Science launching Hindustan Centre for Future Skills with NSDC and Ethnotech Academy. Offers hands-on training, certifications, internships in AI, ML, cybersecurity, cloud, data analytics, robotics, IoT etc.
    Source: BW Education.
    https://www.bweducation.com/article/new-future-skills-centre-to-focus-on-ai-cybersecurity-industry-training-609911
+
+6. **Cognizant Immersive Learning Center Phase 1 in Siruseri**
+   165,000 sq ft facility with 58 classrooms (1,822 seats) focused on AI skills for workforce. Supports instructor-led learning and collaboration for AI-powered solutions.
+   Source: People Matters.
+   https://www.peoplematters.in/news/ai-and-emerging-tech/cognizant-unveils-immersive-learning-center-in-chennai-to-build-ai-skills-at-scale-53457
+
+7. **TN Announces ₹1 Crore Scholarship for Transgender Students**
+   Scheme for 50 transgender students in government colleges/universities (Rs 2 lakh each for 2026-27) to cover education, medical and living expenses. Overseen by TANSCHE.
+   Source: NDTV Profit.
+   https://www.ndtvprofit.com/education/beyond-barriers-tamil-nadu-announces-rs-1-crore-scholarship-scheme-for-transgender-students-12400886
 
 ---
 
 **b. Chennai / Tamil Nadu Politics**
 
-1. **Delimitation Bills Tabled; Voting Scheduled Today**
-   Lok Sabha special session: Constitution (132nd Amendment) Bill, Delimitation (Second) Bill and related UT Bill tabled on 30 Nov. 14-16 hours allotted for debate. Voting expected around 4 pm on 1 December. Package raises Lok Sabha maximum to 850 seats (uniform ~50% increase per state) and enables women’s reservation after delimitation.
-   Source: Business Standard, India TV, The Statesman, News9live.
-   https://www.business-standard.com/india-news/delimitation-bill-constitution-amendment-women-reservation-parliament-session-126113000226_1.html
+1. **CM Vijay Launches Elderly Health Insurance Scheme**
+   Chief Minister C Joseph Vijay (TVK) launched Muthalamaicharin Muthiyor Kaappittu Thittam on 1 Dec in Tiruchy. Covers all TN residents aged 70+ (~38 lakh) with no income limit. Cashless treatment for 2,054 procedures (cancer, cardiac, transplants, diagnostics) at 2,168 empanelled hospitals. Enrol via e-Sevai or www.cmchistn.com. Also inaugurated 600-bed hospital block.
+   Source: The Hindu, India Today, New Indian Express.
+   https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-launches-health-insurance-scheme-for-the-elderly/article71764419.ece
 
-2. **DMK Stands Firm; INDIA Bloc Outreach Unsuccessful**
-   DMK confirmed support for the revised bills, citing protection of Tamil Nadu’s seat share (~7.18% → projected rise from 39 to ~51-59 seats) and freeze until 2051. Sonia Gandhi, Rahul Gandhi, Kharge and others met Stalin in Chennai; stance unchanged. Party emphasises “Tamil Nadu First.”
-   Source: The News Minute, Deccan Herald, multiple reports.
+2. **DMK/Stalin Defends Support for Delimitation Bill**
+   MK Stalin reiterated “Tamil Nadu First,” saying DMK secured safeguards: TN’s ~7.18% Lok Sabha share protected and 1971 Census basis extended ~20-25 years. Bill proposes ~50% seat increase across states. INDIA bloc leaders (Sonia, Rahul, Kharge etc.) met him in Chennai but failed to change stance. Stalin ruled out alliances with BJP or INDIA bloc. Voting on bills expected today in Lok Sabha.
+   Source: Business Standard, India Today, The Print, Indian Express.
+   https://www.business-standard.com/politics/dmk-prevented-major-danger-to-tamil-nadu-mk-stalin-on-delimitation-bill-126120100072_1.html
 
-3. **DMK Sacks Mano Thangaraj as District Secretary**
-   Former minister removed after publicly criticising the party’s delimitation position.
-   Source: The News Minute, DT Next.
+3. **CM Vijay Silent on Delimitation Amid DMK Backing**
+   TVK/CM Vijay, previously vocal against dilution of TN seats, has gone quiet as revised formula maintains share while increasing absolute numbers. TVK IT wing criticised Stalin; political divide evident post-election.
+   Source: India Today.
+   https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-delimitation-bill-cm-vijay-silent-dmk-demand-revised-formula-lok-sabha-share-itspc-3050358-2026-12-01
 
-4. **Opposition Divided; Some Support Expected**
-   NCP(SP), YSRCP and possible TMC elements indicated support or non-opposition. INDIA bloc remains split. Centre aims for two-thirds majority in Lok Sabha.
-   Source: South First, CNBC-TV18, live session coverage.
+4. **Intuitive Surgical Signs ₹820 Cr MoU for Da Vinci Plant**
+   US medtech firm to invest over ₹820 crore over 5 years at SIPCOT Medical Devices Park, Oragadam, for first India (and first outside-US surgical systems) manufacturing facility. Initial focus: da Vinci 5 robotic surgical systems. MoU exchanged in presence of CM Vijay and Industries Minister S. Keerthana. Expected to create skilled jobs in robotics/precision engineering.
+   Source: Business Standard, The Hindu, India Today, Moneycontrol.
+   https://www.business-standard.com/companies/news/intuitive-surgical-to-invest-820-crore-in-tamil-nadu-robotics-unit-126113000468_1.html
 
-5. **Local Political Reactions Continue**
-   Seeman (Naam Tamilar) questioned the Centre’s urgency. CPM and others urged Stalin to reconsider. Barbs exchanged over alliance loyalty.
-   Source: DT Next, The News Minute.
+5. **Local Reactions and Other Updates**
+   Debates continue on delimitation fairness (e.g., comparisons with other states). Chennai Corporation discussions on funds, roads, drug menace. By-elections possible in some seats.
+   Source: DT Next, local reports.
 
 ---
 
 **c. Weather in India / Chennai**
 
-1. **Chennai Today: Mostly Cloudy with Light Drizzle Possible**
-   Current conditions ~24°C, high humidity (~90%), wind 10 km/h. Forecast: Drizzle, max 30°C, min 24°C. Light rain chances through the day, higher later evening. No heavy-rain red/orange alert for the city.
-   Source: Weather forecast data (RMC/IMD equivalent).
+1. **Moderate Rain Possible in Chennai and 12 Districts Today**
+   IMD RMC Chennai forecasts isolated to moderate rain in Chennai, Tiruvallur, Chengalpattu, Villupuram, Cuddalore, Thanjavur, Tiruvarur, Nagapattinam, Mayiladuthurai, Pudukkottai, Ramanathapuram, Thoothukudi + Puducherry/Karaikal. Partly cloudy skies, max ~29-30°C, min ~23-24°C. Light drizzle chances; no major alert for city currently.
+   Source: IMD RMC Chennai, Asianet, ABP Tamil, Spirit of Chennai.
+   https://newsable.asianetnews.com/india/chennai-weather-latest-update-rain-alert-for-chennai-12-tamil-nadu-districts-today-articleshow-rnl55xw
 
-2. **Light Rain Outlook for Coastal Tamil Nadu**
-   Isolated light to moderate rain possible in Chennai, Tiruvallur, Chengalpattu and nearby districts. Northeast monsoon continues but remains deficit overall. Thunderstorms possible in pockets.
-   Source: IMD RMC Chennai forecasts.
+2. **Heavy Rain Warnings for Delta/Southern Districts from Dec 2**
+   Isolated heavy rain likely over Mayiladuthurai, Nagapattinam, Karaikal (Dec 2); expanding to Cuddalore, Thanjavur, Thiruvarur, Pudukkottai, Sivaganga, Ramanathapuram etc. (Dec 3-5). Thunderstorms/lightning possible. Fresh low-pressure influence from Andaman Sea.
+   Source: IMD forecasts, Hindu BusinessLine.
+   https://www.thehindubusinessline.com/economy/agri-business/imd-fresh-andaman-sea-low-signals-four-day-spell-of-heavy-rain-to-tamil-nadu/article71763949.ece
 
-3. **No Major Cyclone Threat Currently**
-   Earlier cyclone-related school closures (from previous years) not applicable. Monitor IMD bulletins for any sudden intensification.
-   Source: Current weather models.
+3. **Current Chennai Conditions**
+   Around 27°C, partly cloudy, humidity ~76%, light winds. Precipitation chance low-moderate. Northeast monsoon active but overall deficit noted earlier.
+   Source: Weather forecast data.
 
-4. **National Context**
-   Variable conditions across India; no major widespread alerts affecting Tamil Nadu at present.
+4. **School/College Impact Advice**
+   No statewide closure confirmed for 1 Dec; some older reports of precautionary holidays in select districts. Local Collectors may decide based on intensity. Monitor official announcements.
 
 ---
 
 **d. Current / trending on X and high-readership social platforms**
 
-1. **#DelimitationBill / Parliament Special Session / Stalin / DMK**
-   Dominant national and Tamil Nadu conversation. Live debate coverage, reactions to DMK’s support, and voting countdown.
-   Source: X posts from news handles and political accounts (Times Now, News Arena India etc.).
+1. **#DelimitationBillDebate / #RejectDelimitationBill / Stalin / DMK**
+   Dominant topics across India and TN. Live coverage of Lok Sabha special session, reactions to DMK support vs INDIA bloc pressure, CM Vijay silence, and seat-share calculations.
+   Source: X trends (Endless, trends24, Rattibha), political handles.
 
-2. **Opposition Confusion Narrative**
-   BJP voices highlighting divided opposition stance; Congress leaders’ comments on the bills.
-   Source: Recent X posts and video clips.
+2. **Supriya Sule / Opposition Dynamics**
+   Related discussions during delimitation debates; Congress chants and responses.
 
-3. **Local Chennai Chatter**
-   Mix of political updates, power-cut notices, gold-price discussions and daily city life.
-   Source: Local accounts (@UpdatesChennai and others).
+3. **Local Chennai/TN Chatter**
+   Mix of political updates, GST figures, infrastructure, and daily life. @UpdatesChennai and news handles active.
 
-4. **Broader India Trends**
-   Political keywords around the special session dominate over other topics this morning.
+4. **Other Trends**
+   Sports (Gautam Gambhir), World AIDS Day, BSF Raising Day, penny stocks — but politics leads.
 
 ---
 
 **e. AI-related and Technology news** (India focus, education, infrastructure)
 
-1. **FedEx Inaugurates Data & AI GCC in Chennai**
-   New Global Capability Centre focused on data, AI and digital logistics solutions opened on 30 Nov. Strengthens FedEx’s technology footprint in the city (builds on earlier Velachery presence).
-   Source: BW People, local updates.
-   https://www.bwpeople.in/article/fedex-inaugurates-new-data-ai-gcc-office-in-chennai-635856
+1. **Intuitive Surgical ₹820 Cr Robotics Investment in Chennai**
+   Landmark for medtech manufacturing; first da Vinci 5 production outside US. Boosts TN advanced manufacturing ecosystem.
+   Source: Multiple (see Politics section).
 
-2. **L&T / Vyoma.AI Large NVIDIA GPU Order for Chennai Campus**
-   Multi-year engagement (₹2,500-5,000 crore range) to deploy additional NVIDIA B300 GPUs as part of a planned 10,000-GPU cluster. Supports AI training/inference; campus envisioned as gigawatt-scale AI factory (Phase 1: 250 MW).
-   Source: Economic Times, BusinessLine, Financial Express (late Nov).
+2. **IIT Madras Thirukkural AI Model + Bodhan AI Teacher Training**
+   Compact LLM for classical Tamil text; national AI Literacy for Teachers initiative (targeting 1M teachers by 2027) incubated at IIT-M.
+   Source: New Indian Express, BW Education.
 
-3. **Cognizant Immersive Learning Center Phase 1 Operational**
-   Siruseri campus centre with 58 classrooms and 1,822 seats focused on building AI skills across the workforce.
-   Source: Industry reports (recent).
+3. **Ongoing Classroom AI Integration in TN**
+   SCERT, model schools, 500-school programme, Cognizant ILC, and Future Skills Centre advancing AI skills for students and teachers.
+   Source: Education reports (see Schools section).
 
-4. **Continued AI-in-Education Push**
-   SCERT and model-school initiatives using premium AI tools (Claude, Gemini) for dashboards, question generation and personalised teaching. IIT-M incubated Bodhan AI targeting teacher training at scale.
-   Source: Times of India, DT Next.
+4. **National Context**
+   Broader pushes: Google/MSDE AI university efforts, NVIDIA partnerships, Accenture-Google AI labs in schools, Quantum-AI university in AP. TN positioned strongly via education + manufacturing.
 
-5. **Chennai Strengthens as AI/Data Infrastructure Hub**
-   Growing GCC and data-centre activity (Siruseri, Ambattur corridors) positions the city strongly for AI workloads.
-   Source: Industry analyses and recent announcements.
+5. **Chennai as Growing AI/Medtech Hub**
+   Recent GCCs, learning centres, and medtech investments reinforce infrastructure and talent pipeline.
 
 ---
 
-**Note:** Weather alerts, school/college holiday decisions by district Collectors, power cuts, and political developments (including today’s Lok Sabha voting) can change quickly. Always verify with official IMD bulletins, district Collector announcements, TANGEDCO schedules, and school circulars before planning travel or attendance.
+**Note:** Weather alerts, school/college holiday decisions by district Collectors, and political developments (including Lok Sabha voting outcomes) can change quickly. Always verify with official IMD bulletins, district Collector announcements, and school circulars before planning travel or attendance.
