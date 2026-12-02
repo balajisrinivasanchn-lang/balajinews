@@ -1,123 +1,123 @@
 **Chennai / Tamil Nadu Condensed News Update**
-**Generated: 2026-12-02 06:15 IST**
-**Coverage: Last 12-24 hours (approx. Dec 1 afternoon – Dec 2 early morning)**
+**Generated: 2026-12-02 18:15 IST**
+**Coverage: Last 12-24 hours (approx. Dec 1 evening – Dec 2 evening)**
 
 ---
 
 **a. Schools and Colleges** (include AI/education technology)
 
-1. **Half-Yearly Exams and Winter Vacation Schedule**
-   Half-yearly examinations for Classes 1-12 run from December 14-22. Schools remain open on Dec 23 as a working day, followed by an 11-day vacation from Dec 24 to January 3, 2027 (including Christmas and New Year). Reopening on January 4. No special classes during the break.
-   Source: DT Next, Jagran Josh, SelfStudys.
-   https://www.dtnext.in/news/tamilnadu/tamil-nadu-schools-to-remain-closed-for-11-days-after-half-yearly-exams-from-december-14
+1. **Rain-related school/college holidays on Dec 2–3**
+   Schools and colleges in Chennai, Tiruvallur and Kanchipuram remained closed on Dec 2 due to residual heavy rain from Cyclone Ditwah’s depression. Collectors have also declared holidays for Dec 3 in Chennai, Tiruvallur, Kanchipuram (schools & colleges) and Chengalpattu (schools only).
+   Sources: DT Next, Live Chennai, NDTV Profit, Economic Times.
+   https://www.livechennai.com/detailnews.asp?catid=24&newsid=77074&nav=p
 
-2. **Model Schools Adopting Premium AI Tools**
-   Government model schools (e.g., Centre for Academic Excellence, Saidapet) continue piloting Claude and Gemini subscriptions for dashboards analysing test results, generating questions, illustrations, and remedial materials. Headmasters investing up to ₹1 lakh annually; students access tablets for assessments.
-   Source: Times of India.
-   https://timesofindia.indiatimes.com/city/chennai/model-schools-turn-to-premium-ai-models-to-teach-students-better/articleshow/135839670.cms
+2. **Half-yearly exam schedule and winter break**
+   Half-yearly exams for Classes 1–12 run 14–22 December. Dec 23 is a working day; schools then close 24 Dec–3 Jan 2027 (11 days, including Christmas and New Year). Reopen 4 January. No special classes allowed.
+   Sources: Spirit of Chennai, Oneindia, Jagran Josh.
+   https://spiritofchennai.com/tamil-nadu-half-yearly-exam-vacation-december-2026/
 
-3. **Hindustan Centre for Future Skills Launching in Chennai**
-   HITS, with NSDC and Ethnotech Academy, is establishing a centre offering industry-aligned training, certifications, and internships in AI/ML, cybersecurity, cloud, data analytics, robotics, IoT, and related fields.
-   Source: BW Education.
-   https://www.bweducation.com/article/new-future-skills-centre-to-focus-on-ai-cybersecurity-industry-training-609911
+3. **NSDC + Eros AIVidya AI creative skilling**
+   National Skill Development Corporation partnered with Eros AIVidya; 37 courses approved (15 launching first phase) for joint certification in AI filmmaking, animation, VFX, AR/VR, creator economy and related fields. Miranda House (Delhi University) already rolling out 15 certificate programmes.
+   Source: The Hindu Education.
+   https://www.thehindu.com/education/news-from-the-world-of-education-december-2-2026/article71758663.ece
 
-4. **Cognizant Immersive Learning Center Phase 1 Operational**
-   The 165,000 sq ft facility at Siruseri (58 classrooms, 1,822 seats plus collaborative spaces) focuses on building AI skills for associates to deliver client solutions. Expansion planned in phases.
-   Source: People Matters / Times of India.
-   https://www.peoplematters.in/news/ai-and-emerging-tech/cognizant-unveils-immersive-learning-center-in-chennai-to-build-ai-skills-at-scale-53457
+4. **Anthropic–Karnataka AI student training**
+   Anthropic and Karnataka government to train 1,000 students (hands-on Claude skills in prompting, research, data analysis) free of charge, with focus on women; expanding to more colleges and public-service AI use cases.
+   Source: CNBC-TV18.
+   https://www.cnbctv18.com/education/anthropic-karnataka-to-partner-to-train-students-in-ai-skills-boost-citizen-services-20046264.htm
 
-5. **IIT Madras Bodhan AI Teacher Training Initiative**
-   Incubated Centre of Excellence aims to train over 1 million teachers by 2027 in AI for lesson planning, assessments, content generation, and classroom support. National rollout building on pilots.
-   Source: BW Education.
+5. **Shivaji University AI & robotics ecosystem**
+   MoU with STEMLearn.AI for AI and Robotics R&D Centre, 10 Centres of Excellence in affiliated colleges, and AI/robotics education in 100 schools across Kolhapur, Sangli and Satara.
+   Source: The Hindu Education.
 
-6. **SDNB Vaishnav College Agentic AI Campus**
-   First in Tamil Nadu to adopt Gemini Enterprise and Digital Campus on Google Cloud (Agentic Premier Tier) for learning materials, research, student support, and admin tasks. Partnerships with Deloitte and others.
-   Source: ANI PR / local reports.
+6. **Power cuts affecting some Chennai areas today**
+   Scheduled 9 am–2 pm outages in parts of Alamathy, Koduvalli, Magaral, Kandigai, Thirumudivakkam and nearby localities for maintenance.
+   Sources: Indian Express Tamil, Oneindia.
+   https://www.oneindia.com/chennai/chennai-power-cut-on-dec-2-here-are-the-affected-areas-8275547.html
 
 ---
 
 **b. Chennai / Tamil Nadu Politics**
 
-1. **Lok Sabha Passes Delimitation (Second) Bill 2026**
-   The revised bill (proposing ~50% seat increase across states) passed with DMK support. Tamil Nadu’s share protected near 7.2% with absolute seats rising (reports of 39→51–59). Stalin emphasised “Tamil Nadu First” after INDIA bloc leaders (including Rahul Gandhi) failed to alter the stance in Chennai meetings.
-   Sources: Multiple (The News Minute, Scroll, Business Standard, Newstodaynet, Deccan Herald).
-   https://theprint.in/india/tamil-nadu-first-stalin-backs-delimitation-bill-after-talks-with-india-bloc-leaders/3112578/
+1. **Stalin defends DMK support for Delimitation Bill**
+   DMK president M.K. Stalin said the party backed the revised Delimitation (Second) Bill because it incorporates written safeguards: Tamil Nadu’s ~7.18% representation will not fall and 1971 Census basis continues for 25 years (seats expected to rise toward 59). He rejected claims it was to settle scores with Congress.
+   Sources: The Hindu, Times of India, Business Standard, The Print.
+   https://www.thehindu.com/news/national/tamil-nadu/dmk-president-stalin-video-message-on-the-passage-of-delimitation-bills/article71767767.ece
 
-2. **DMK Internal Fallout and Opposition Reactions**
-   Ex-minister Mano Thangaraj removed as Kanniyakumari West district secretary after criticising the support. Kanimozhi and others responded to Congress jibes; Tagore called the move a “surrender.” BJP welcomed the decision. No alliance shift with BJP or INDIA bloc.
-   Sources: The News Minute, Deccan Herald, New Indian Express.
+2. **Youth Congress protests and arrests in Chennai**
+   Youth Congress workers staged road blockades and protests against DMK’s support for the bill; several arrested. Separately, IYC workers defaced DMK MP Kanimozhi’s Delhi residence with “gaddar” graffiti; Stalin condemned the vandalism.
+   Sources: Oneindia Tamil, DT Next.
+   https://tamil.oneindia.com/news/chennai/youth-congress-stages-protest-at-chennai-against-dmks-support-for-delimitation-bill-850297.html
 
-3. **Seat-Share and Federalism Debates Continue**
-   Discussions focus on safeguards under the 1971 Census basis extension versus population-based risks for southern states. Civil society and opposition voices in Chennai demanded withdrawal of support ahead of the vote.
-   Sources: The News Minute, local political coverage.
+3. **Stalin: “Tamil Nadu First” – would have supported even in INDIA bloc**
+   He stressed the decision was driven solely by state interest and that DMK would still oppose any later attempt to redraw boundaries to favour BJP.
+   Sources: ANI, Deccan Herald.
 
-4. **Local Chennai Corporation and Infrastructure Notes**
-   Ongoing coverage of council matters including vendor drives, road transfers, and service issues; power-cut schedules issued for select areas on Dec 2.
-   Sources: The Hindu, ABP Tamil.
+4. **Local civic and crime notes**
+   Greater Chennai Police filed chargesheets in six of nine cases linked to the Veeramani POCSO matter. Over 10,600 potholes repaired across 15 zones. Fortified wheat flour to be supplied via Chennai ration shops.
+   Sources: DT Next, The News Minute.
 
 ---
 
 **c. Weather in India / Chennai**
 
-1. **Chennai Today (Dec 2): Rain and Drizzle**
-   Current conditions ~25°C with drizzle, humidity ~93%. High ~30°C, low ~25°C. Partly to mostly cloudy; precipitation chance high (~86%). Moderate rain possible in parts of the city with thunderstorms/lightning risk.
-   Source: Weather forecast data + IMD RMC.
+1. **Chennai today (2 Dec)**
+   Mostly cloudy, temperature around 28°C (max ~31°C / min ~25°C), humidity ~79%. Light to moderate rain possible in parts of the city with thunderstorm/lightning risk. About 8–9 mm precipitation expected.
+   Source: Weather forecast + IMD RMC.
 
-2. **IMD Isolated Heavy Rain Alert for TN (Dec 2-6)**
-   Isolated heavy rainfall likely over Tamil Nadu, Puducherry and Karaikal (especially Mayiladuthurai, Nagapattinam, Karaikal on Dec 2). Thunderstorms, lightning, and gusty winds (30-40 kmph) possible. Yellow “be aware” alerts in force. Fresh low-pressure influence from south Andaman Sea.
-   Sources: IMD, NDTV Profit, Hindu BusinessLine, Asianet, ABP Tamil, Times of India.
-   https://www.ndtvprofit.com/india/imd-forecasts-isolated-heavy-rain-in-tamil-nadu-puducherry-and-karaikal-from-dec-2-6-12400904
+2. **Tomorrow (3 Dec)**
+   Cloudy to drizzle, similar temperatures (max 31°C / min 25°C). Lower precipitation chance (~45%). Gusty winds possible.
+   Source: Weather forecast.
 
-3. **Broader December Outlook**
-   Below-normal December rainfall expected overall for Chennai and TN (south peninsular India <69% of LPA). Northeast monsoon deficit persists in northern coastal and reservoir districts. No major cyclone signal currently.
-   Source: Times of India / IMD.
+3. **IMD heavy-rain alert for delta and south districts**
+   Isolated heavy rainfall likely over Nagapattinam, Mayiladuthurai, Karaikal and parts of the delta/south (Thanjavur, Tiruvarur, Pudukkottai, Ramanathapuram, Thoothukudi etc.) through the next few days. Thunderstorms and gusty winds (30–40 kmph) possible. Chennai mainly light-to-moderate.
+   Sources: TV9 Tamil, ABP Tamil, Economic Times.
+   https://www.tv9tamilnews.com/tamil-nadu/tamil-nadu-weather-update-december-2-chennai-imd-issues-heavy-rainfall-alert-for-next-4-days-124555.html
 
-4. **School/College Impact**
-   No statewide rain-related closures reported for Dec 2. District Collectors may issue local advisories if intensity rises. Monitor official IMD and Collector announcements.
+4. **School impact**
+   Rain holidays already in force for Dec 2 and 3 in Chennai and neighbouring districts. Further local closures possible if intensity increases—check Collector announcements.
 
 ---
 
 **d. Current / trending on X and high-readership social platforms**
 
-1. **Delimitation Bill and #TamilNaduFirst / #DMKbetraysTN**
-   Dominant local and national conversation around the Lok Sabha vote, DMK’s “Tamil Nadu First” position, seat calculations, and INDIA bloc tensions.
-   Sources: trends24.in, X posts from @UpdatesChennai and political handles.
+1. **Delimitation Bill and “Tamil Nadu First”**
+   Dominant conversation around Stalin’s defence, seat calculations, Congress protests, and accusations of “betrayal.”
+   Sources: X keyword/semantic searches, local Tamil media handles.
 
-2. **Chennai Rain and Weather Updates**
-   Active discussion of moderate showers, delta heavy-rain warnings, and radar nowcasts from weather accounts (@ChennaiRains, @TNW_2020).
-   Sources: X semantic and keyword results.
+2. **Chennai rain and weather nowcasts**
+   Active posts from weather bots and accounts about moderate spells over Chennai and delta heavy-rain warnings.
+   Sources: @chennairainsbot, @TNW_2020 and others.
 
-3. **Power Cut Schedules**
-   Local alerts circulating for Dec 2 outages in areas including Kodungaiyur, Madhavaram, and surrounding zones (typically 10 am–3 pm).
-   Source: ABP Tamil / social shares.
+3. **Power-cut alerts**
+   Local shares of today’s (and tomorrow’s) scheduled outages in specific Chennai localities.
 
-4. **Other Mentions**
-   Mix of metro ridership figures, GST collections (TN up ~10% YoY), and occasional cinema or local civic topics. Politics and weather lead.
+4. **Other**
+   Gold price movements, metro ridership, civic works (potholes, restrooms), and occasional cinema or music-season posts. Politics and weather lead.
 
 ---
 
 **e. AI-related and Technology news** (India focus, education, infrastructure)
 
-1. **Google + MSDE AI-Enabled University and Education Push**
-   MoU for India’s first AI-enabled state university (Chaudhary Charan Singh University, Meerut). ₹85 crore Google.org grant to Wadhwani AI targeting 75 million students via platforms like Swayam; JEE practice tools in Gemini.
-   Source: BW Education.
-   https://www.bweducation.com/article/msde-google-to-establish-first-ai-led-university-ink-mou-591136
+1. **Google expands Andhra Pradesh AI partnership**
+   Google to set up AI hardware assembly/logistics hub in Visakhapatnam (rack-scale systems, cooling, networking) as part of its ~$15 billion investment. Also Gemini training for Andhra teachers and doctors, plus MSME AI platform.
+   Sources: The Hindu, Times of India.
+   https://www.thehindu.com/news/national/andhra-pradesh/google-to-assemble-the-hardware-behind-its-ai-in-visakhapatnam-train-andhra-teachers-on-gemini/article71768012.ece
 
-2. **Anthropic–Karnataka Discussions**
-   Talks on AI skilling for 1,000 students (Claude platform), women’s upskilling, and AI labs at a proposed AI University, plus government use cases.
-   Source: Economic Times.
+2. **Anthropic–Karnataka student AI skilling**
+   Free hands-on Claude training for 1,000 students initially; focus on women and later public-service applications (see Schools section).
+   Source: CNBC-TV18.
 
-3. **IIT Madras / Bodhan AI and National Teacher Literacy**
-   National AI Literacy for Teachers programme (1M+ teachers by 2027) incubated at IIT-M, covering lesson planning and classroom AI.
-   Source: BW Education.
+3. **India–Switzerland AI infrastructure talks**
+   Roundtable at IISc Bengaluru on public/trustworthy AI infrastructure, data-sharing, computing access and sustainable data centres ahead of a possible 2027 summit.
+   Source: BW Businessworld.
+   https://www.businessworld.in/article/india-switzerland-explore-joint-ai-infrastructure-development-ahead-of-2027-summit-636265
 
-4. **Chennai AI Infrastructure and Skills Centres**
-   Cognizant Immersive Learning Center, Hindustan Future Skills Centre, and college-level Agentic AI campuses advancing local talent pipelines for AI/ML and Industry 4.0.
-   Sources: Multiple education and tech reports (see Schools section).
+4. **NSDC + Eros AIVidya creative-economy courses**
+   37 jointly certified courses for AI-driven film, animation, VFX and creator skills (see Schools section).
 
-5. **IndiaAI Mission and Indigenous Models**
-   Ongoing work on indigenous models (e.g., Chariot-1), education reforms showcased at India AI Impact Summit, and state-level AI hubs (including TN collaborations such as Digital Sangam discussions).
-   Sources: Telangana Today, BW Education, Daily Pioneer.
+5. **Broader India AI education momentum**
+   Ongoing Microsoft Elevate for Educators, Google/MSDE AI university plans, and IIT-linked teacher AI literacy programmes continue to expand nationwide.
 
 ---
 
