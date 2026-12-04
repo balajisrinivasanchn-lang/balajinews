@@ -1,120 +1,118 @@
 **Chennai / Tamil Nadu Condensed News Update**
-**Generated: 2026-12-04 06:15 IST**
-**Coverage: Last 12-24 hours (approx. Dec 3 evening – Dec 4 morning)**
+**Generated: 2026-12-04 18:07 IST**
+**Coverage: Last 12-24 hours (approx. Dec 3 evening – Dec 4 evening)**
 
 ---
 
 **a. Schools and Colleges** (include AI/education technology)
 
-1. **School and college holidays on Dec 3 due to rain**
-   District Collectors declared holidays for schools and colleges in Chennai, Tiruvallur, and related areas on December 3 because of residual heavy rain, waterlogging, and the low-pressure system linked to the Cyclone Ditwah remnant. Chengalpattu had school holidays. Madras and Anna Universities postponed some exams.
-   Sources: Live Chennai, Zee News, Economic Times, Oneindia Tamil.
-   https://www.livechennai.com/detailnews.asp?catid=163&newsid=77074&nav=p
-   https://zeenews.india.com/india/chennai-schools-closed-today-cyclone-ditwah-orange-alert-2991300.html
+1. **‘Vetri Paathai’ scheme launched for govt school students**
+   Tamil Nadu Minister Rajmohan launched the ‘Vetri Paathai’ scheme in Chennai to train 34,000 government school students for NEET, IIT, and IIM entrance exams.
+   Source: Press Trust of India (PTI) video update.
+   https://ptivideos.com (full video)
 
-2. **Uncertainty for December 4 holiday**
-   No official confirmation yet that schools and colleges in Chennai will remain closed on Thursday, December 4. Rain intensity has reduced in the city compared to southern districts. Check local Collector and school notices.
-   Sources: Economic Times, Live Chennai.
+2. **Kashi Tamil Sangamam uses AR/VR for student learning**
+   Central Bureau of Communication organised a multimedia exhibition at Kashi Tamil Sangamam 5.0 featuring AR, VR, digital kiosks, and interactive activities for school students to explore shared Tamil-Kashi heritage.
+   Source: X / official posts.
 
-3. **Half-yearly exams and winter break schedule**
-   Half-yearly examinations for Classes 1–12 are scheduled from around 14–23 December. Schools then close for the half-yearly/winter break from 24 December 2026 to 3 January 2027 (including Christmas and New Year) and reopen on 4 January 2027.
-   Sources: Spirit of Chennai, Live Chennai academic calendar.
+3. **Concerns over political messaging in government schools**
+   Social media videos and posts claim TVK-Congress alliance government is encouraging school children to chant ruling-party slogans; opposition voices raised objections.
+   Source: X posts (multiple users).
 
-4. **Power shutdowns on Dec 3**
-   TNEB scheduled temporary power cuts in parts of Chennai (including T. Nagar areas) on December 3 for maintenance.
-   Sources: Live Chennai, Oneindia.
+4. **Civic complaints near school zones in Mangadu**
+   Residents highlighted garbage dumping and poor maintenance in school zones despite tax collection drives.
+   Source: X (@vomangadu).
 
-5. **AI in education momentum**
-   Intel and BHASHINI launched offline multilingual AI (Vidyalekha) on Intel Core Ultra PCs for real-time transcription and translation in Indian languages in classrooms, useful for regional-language learners and low-connectivity areas.
-   Sources: 91mobiles.
-   https://www.91mobiles.com/updates/intel-and-bhashini-bring-offline-multilingual-ai-to-classrooms-across-india/
-
-6. **IIT Madras and other AI edtech**
-   IIT Madras continues AI-powered learning initiatives including SEL integration with UNESCO MGIEP and EduReach/Bodhan AI for low-infra schools. SCERT is training teachers on AI and ICT tools.
-   Sources: Live Chennai, BW Education, Times of India.
+5. **Ongoing AI education initiatives (context)**
+   Earlier MoU with Google for TamilNaduAILabs under Naan Mudhalvan aims to skill 2 million youth; SCERT continues teacher training on AI/ICT tools. Plans for AI labs in government schools by 2030 have been discussed.
+   Sources: X (Chennai Updates) and prior reports.
 
 ---
 
 **b. Chennai / Tamil Nadu Politics**
 
-1. **Delimitation Bill fallout continues**
-   Tensions persist after DMK MPs supported the Centre’s Delimitation Bill. Youth Congress defaced Kanimozhi’s Delhi residence; over 100 DMK cadres were detained in counter-protests across Tamil Nadu. Security tightened at party offices and residences in Chennai and Delhi. CM Vijay has remained largely silent on the issue.
-   Sources: The Week, DT Next, New Indian Express.
-   https://www.theweek.in/news/india/2026/12/03/vijay-silent-on-delimitation-bill.html
+1. **TTV Dhinakaran attacks TVK government on law and order**
+   AMMK leader T.T.V. Dhinakaran said law and order has collapsed under CM C. Joseph Vijay’s TVK rule. He accused the government of delaying action against Kallakurichi MLA C. Arul Vignesh in a woman IAS officer sexual harassment case until court intervention.
+   Source: The Hindu.
+   https://www.thehindu.com/news/national/tamil-nadu/law-and-order-has-collapsed-in-tamil-nadu-under-tvk-rule-ttv-dhinakaran/article71772284.ece
 
-2. **AIADMK protests against TVK government**
-   AIADMK held district-level protests (including Trichy led by Edappadi K Palaniswami and Mayiladuthurai) against the TVK government over law and order, rising prices, women’s safety, and alleged lack of new schemes nearly seven months into office.
-   Sources: ANI/Devdiscourse, Asianet, The News Mill.
+2. **DMK’s shift on Delimitation Bill explained**
+   The Hindu analysis details why DMK changed its earlier strong opposition to the Delimitation Bills (which Stalin had protested against in April 2026) and now supports the latest version, arguing it benefits Tamil Nadu.
+   Source: The Hindu.
+   https://www.thehindu.com/news/national/tamil-nadu/why-did-the-dmk-change-its-stand-on-delimitation-bill-explained/article71772586.ece
 
-3. **CM Vijay updates**
-   Chief Minister C. Joseph Vijay visited MDMK leader Vaiko in hospital. He is scheduled to visit Norway on December 7 for events related to the Nobel Peace Prize presentation to Navi Pillay.
-   Sources: DT Next, The Hindu Chennai.
+3. **ED searches in Chennai in gold export scam**
+   Enforcement Directorate conducted searches at multiple locations in Chennai (and Rajkot, Kolkata) in a money-laundering probe linked to an alleged gold export scam involving jewellery firms and customs officials.
+   Source: The Hindu.
+   https://www.thehindu.com/news/cities/chennai/ed-conducts-searches-at-various-locations-in-chennai-in-gold-export-scam/article71772357.ece
 
-4. **Other political notes**
-   ED conducted searches in Chennai and Kolkata related to a multi-crore fake gold export scam. Congress and DMK exchanged sharp accusations over delimitation and alliances.
-   Sources: DT Next, New Indian Express.
+4. **24 Tamil Nadu and Karaikal fishermen arrested by Sri Lankan Navy**
+   Fresh arrests of fishermen reported.
+   Source: The Hindu.
 
-5. **Madras HC on X blocking**
-   Madras High Court stayed a Tamil Nadu Cyber Crime Wing omnibus order directing blocking of multiple X URLs, noting political criticism is constitutionally protected.
-   Sources: LawStreet.
+5. **TN government extends financial assistance to kin of TV journalists**
+   Scheme extended to families of TV news journalists who die in service.
+   Source: The Hindu.
+
+6. **CM Vijay distributes welfare assistance**
+   Chief Minister distributed assistance to persons with disabilities at ‘Thiran Thiruvizha’.
+   Source: The Hindu.
 
 ---
 
 **c. Weather in India / Chennai**
 
-1. **Current conditions (morning 4 Dec)**
-   Mostly cloudy in Chennai, temperature around 25°C, high humidity (~87%), light winds. Trace to very light precipitation possible.
-   Source: Weather forecast data (as of ~06:11 IST).
+1. **Current conditions (evening 4 Dec)**
+   Chennai is partly cloudy, temperature around 28°C, humidity ~73%, wind 13 km/h. No significant rain currently.
+   Source: Weather forecast data.
 
-2. **Chennai forecast for Dec 4**
-   Partly cloudy to mostly cloudy with possibility of light rain, thunderstorms, and lightning in some areas. Day max around 29–30°C, night min 24–25°C. Rain intensity expected to remain lighter than in southern districts.
-   Sources: IMD RMC Chennai, Times of India, weather tools.
-   https://timesofindia.indiatimes.com/city/chennai/no-rain-in-the-city-after-two-days/articleshow/136387348.cms
+2. **Today’s forecast**
+   Partly cloudy with low chance of light rain (precipitation chance ~26%, amount 0.32 mm). Day max ~31°C, night min ~25°C. Mostly dry conditions expected overnight.
+   Source: Weather tool / typical IMD pattern.
 
-3. **Tamil Nadu heavy rain alert**
-   Isolated heavy rainfall likely on December 3–4 over southern and delta districts including Thanjavur, Pudukkottai, Sivaganga, Ramanathapuram, Thoothukudi, Tirunelveli, Kanyakumari, and Karaikal, due to low-pressure over southeast Bay of Bengal. Thunderstorms and gusty winds possible.
-   Sources: IMD, Jagran Josh, Saptashwa TV, local weather bloggers.
+3. **No major rain alert for Chennai today**
+   After earlier residual rain activity linked to a low-pressure system, intensity has reduced over northern coastal districts. Southern and delta districts remain under watch for isolated heavier showers.
+   Sources: Local reports and forecast models.
 
-4. **North Tamil Nadu trend**
-   High pressure influence expected to bring drier conditions over northern coastal and interior districts after the recent spell. Southern districts remain the focus of heavier rain.
-   Sources: MasRainman and IMD bulletins on X.
+4. **General advice**
+   Monitor IMD RMC Chennai updates for any sudden changes, especially in southern districts.
 
 ---
 
 **d. Current / trending on X and high-readership social platforms**
 
-1. **#34YearsOfVIJAYism and TVK-related**
-   Celebratory trends around actor-turned-CM Vijay and TVK politics continue alongside discussions of delimitation and government performance.
+1. **Politics and TVK government performance**
+   Active discussion on law and order, delimitation stand of DMK, and opposition criticism of the TVK government. Videos and commentary circulating widely.
 
-2. **Weather and rain nowcasts**
-   Local weather accounts sharing district-wise forecasts: moderate/heavy in southern TN, light or dry in north including Chennai.
+2. **School-related political content**
+   Posts about alleged party messaging in government schools and the new ‘Vetri Paathai’ scheme.
 
-3. **Entertainment and other**
-   Trends include #HappyBirthdayJin / seokjin (BTS), #AliasRukmini, Kathmulla, film-related topics, and national political hashtags.
+3. **Local civic issues**
+   Complaints from areas like Mangadu about garbage and roads, tagged to CM and local officials.
 
-4. **Local Chennai items**
-   Shares of CM Vijay’s hospital visit, political protests, and infrastructure updates. Complaints about metro congestion at Airport station also noted.
+4. **Jobs and opportunities**
+   Lists of AI/tech internships (including Detect Technologies AI Intern in Chennai) shared for students and freshers.
+
+5. **Infrastructure and tech mentions**
+   GE Vernova HVDC facility inauguration in Chennai noted; ongoing talk of AI platforms and skilling.
 
 ---
 
 **e. AI-related and Technology news** (India focus, education, infrastructure)
 
-1. **Intel + BHASHINI offline multilingual AI for classrooms**
-   Partnership brings real-time translation, transcription, and speech features running locally on Intel AI PCs, addressing connectivity gaps in Indian schools.
-   Source: 91mobiles.
-   https://www.91mobiles.com/updates/intel-and-bhashini-bring-offline-multilingual-ai-to-classrooms-across-india/
+1. **SPeED AI & GIS platform for building approvals**
+   Tamil Nadu set to launch SPeED, a ₹75-crore AI- and GIS-driven single-window platform next week. Aims to cut building plan approvals from months to ~21 days and unify CMDA, DTCP, and other departments.
+   Sources: X (Chennai Updates and others).
 
-2. **CBSE AI curriculum and teacher training**
-   Computational Thinking and AI introduced for Classes 3–8 from 2026–27. Multiple programmes (Bodhan AI, SCERT, Google partnerships) focus on training teachers and expanding AI tools in education.
-   Sources: BW Education.
+2. **GE Vernova inaugurates HVDC facility in Chennai**
+   GE Vernova T&D India opened an HVDC Converter Valve Manufacturing Facility at its Pallavaram plant. Trial production from December 2026; commercial production expected April 2027.
+   Source: X / company updates.
 
-3. **AI education events**
-   Digit AI-Ready Education Conclave scheduled for 10 December in New Delhi. Ongoing IIT Madras and other institutional AI-for-education initiatives.
-   Sources: Digit, BW Education.
+3. **AI internships and skilling**
+   Multiple AI-related internships listed for Chennai and other cities (Detect Technologies, IBM Research, etc.). Continued focus on Naan Mudhalvan and Google TamilNaduAILabs for large-scale AI skilling.
 
-4. **Infrastructure notes**
-   AAI conducting feasibility studies for Chennai’s second airport. Continued national push on AI skilling and digital learning platforms.
-   Sources: DT Next.
+4. **Broader AI education push**
+   Offline multilingual AI tools (Intel + BHASHINI) and institutional efforts (IIT Madras, SCERT) continue to expand classroom AI access, especially for regional languages.
 
 ---
 
