@@ -1,121 +1,106 @@
 **Chennai / Tamil Nadu Condensed News Update**
-**Generated: 2026-12-06 06:15 IST**
-**Coverage: Last 12-24 hours (approx. Dec 5 morning – Dec 6 early morning)**
+**Generated: 2026-12-06 18:07 IST**
+**Coverage: Last 12-24 hours (approx. Dec 5 evening – Dec 6 evening)**
 
 ---
 
 **a. Schools and Colleges** (include AI/education technology)
 
-1. **Half-yearly exams and 11-day holiday schedule confirmed**
-   Classes 1–12 half-yearly exams run December 14–22. Schools remain open on Dec 23, then close for an 11-day vacation from Dec 24 to January 3, 2027, reopening January 4. No special classes allowed during the break. Today (Sunday) is a regular weekend holiday.
-   Sources: DT Next, Live Chennai, TV9 Tamil.
-   https://www.dtnext.in/news/tamilnadu/tamil-nadu-schools-to-remain-closed-for-11-days-after-half-yearly-exams-from-december-14
+1. **TN integrates JEE/NEET coaching into regular school hours under Vetri Padhai**
+   Government schools will integrate competitive exam coaching (JEE, NEET) into daily timetables for Classes XI and XII. First phase covers 172 schools with Rs 22 crore allocation. Aimed at increasing govt school students joining IITs, NITs and medical colleges. Launched at Pallavaram school.
+   Source: ET Education / TNN.
+   https://education.economictimes.indiatimes.com/news/government-policies/tamil-nadu-to-integrate-jee-neet-coaching-into-regular-school-hours-under-vetri-padhai/136475950
 
-2. **New Future Skills Centre launching in Chennai focused on AI and cybersecurity**
-   Hindustan Institute of Technology and Science (HITS), with NSDC and Ethnotech Academy, is establishing the Hindustan Centre for Future Skills. It will train students in AI/ML, cybersecurity, cloud, data analytics, robotics, IoT and related Industry 4.0 skills with certifications and internships.
-   Source: BW Education.
-   https://www.bweducation.com/article/new-future-skills-centre-to-focus-on-ai-cybersecurity-industry-training-609911
+2. **No major school holiday for Dec 6-7; winter break starts Dec 24**
+   Today (Sunday) is a regular weekend. No statewide rain-related closures announced for Dec 6 or 7. Half-yearly exams for Classes 1-12 scheduled Dec 14-22, followed by 11-day holiday Dec 24, 2026 to Jan 3, 2027; reopen Jan 4. Parents advised to check district Collector orders.
+   Sources: Jagran Josh, OneIndia, Live Chennai.
 
-3. **SCERT continues training government teachers on AI classroom tools**
-   Tamil Nadu SCERT is training postgraduate teachers (starting with Physics, Chemistry, Maths) to create animated videos, audio, images and interactive resources using AI tools to make lessons more engaging. Rollout into classrooms is underway.
-   Source: BW Education.
-   https://www.bweducation.com/article/tamil-nadu-trains-government-school-teachers-to-use-ai-tools-in-classrooms-630993
+3. **Guindy Children’s Park remains closed due to avian flu**
+   Park shut for at least two more weeks after confirmation of avian influenza. Reopening depends on negative tests on water, soil and feed samples 15 days apart. Second outbreak in eight months.
+   Source: New Indian Express.
+   https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/05/avian-flu-guindy-childrens-park-to-remain-shut-for-two-more-weeks
 
-4. **Model schools expanding use of premium AI platforms**
-   Government model schools (pilot at Saidapet CoAE in Chennai) are using Claude and Gemini for performance dashboards, question generation, illustrations and remedial teaching. Tablets are provided for after-class online assessments.
-   Source: The Times of India / Elets Digital Learning.
-   https://timesofindia.indiatimes.com/city/chennai/model-schools-turn-to-premium-ai-models-to-teach-students-better/articleshow/135839670.cms
-
-5. **IIT Madras EduReach / Bodhan AI supporting low-infrastructure schools**
-   The platform has been used for weekly evaluations across thousands of TN schools and is being expanded under the Centre of Excellence in AI for Education.
-   Source: BW Education.
-   https://www.bweducation.com/article/iit-madras-develops-edureach-to-expand-digital-learning-in-low-infra-schools-597787
+4. **Ongoing AI education initiatives in TN schools**
+   SCERT training teachers on AI tools for content creation; model schools using Claude/Gemini; IIT Madras EduReach and Centre of Excellence supporting digital learning.
+   Sources: BW Education, previous reports.
 
 ---
 
 **b. Chennai / Tamil Nadu Politics**
 
-1. **DMK MLA Vasantham Karthikeyan arrested at Chennai airport**
-   Rishivandiyam DMK MLA was arrested early December 5 by Kallakurichi police over allegations of threatening and harassing a woman TNSRLM official (related to a breakfast scheme appointment). Madras HC had refused anticipatory bail. He was remanded to judicial custody till December 18. MK Stalin called it “political vendetta” by the TVK government.
-   Sources: The Hindu, India Today, The News Minute.
-   https://www.thehindu.com/news/national/tamil-nadu/dmk-mla-vasantham-karthikeyan-arrested-over-threat-to-woman-official/article71780014.ece
+1. **PM Modi visits Madurai, aerial darshan of Deepathoon and prayers at Thirupparankundram**
+   PM offered prayers at Arulmigu Subramania Swamy Temple, performed dandavat pranam, and took helicopter aerial tour showering flowers on the Deepathoon pillar (site of recent Karthigai Deepam lighting after SC order). Described as "deeply moving and divine experience." Visit amid ongoing Deepam row; received traditional honours. Also addressed public meeting. VCK's Thirumavalavan had called for "Go back."
+   Sources: India Today, The Hindu, PTI, X posts.
+   https://www.indiatoday.in/india/story/pm-modi-offers-prayers-at-thiruparankundram-temple-in-madurai-amid-deepam-row-3055284-2026-12-06
 
-2. **AIADMK continues criticism of TVK government**
-   Edappadi K. Palaniswami accused the ruling TVK of failing to deliver on key promises including loan waivers and gas cylinders, calling it a “reels model government.”
-   Source: Local reports / WeRIndia compilation (Dec 5).
+2. **Escaped man-eater tiger T37 from Vandalur Zoo spotted; capture efforts continue**
+   12-year-old male tiger (GFD-22/T37, previously linked to two human deaths in Gudalur) escaped from Rescue Centre on Dec 5 due to suspected latch issue. Spotted within zoo campus / 2 sq km zone. Massive search with 10+ thermal drones, commandos, veterinary teams, goats as bait. Zoo closed; nearby areas alerted. Officials expect safe capture soon.
+   Sources: India Today, DT Next, New Indian Express, The Hindu.
+   https://www.indiatoday.in/cities/chennai/story/vandalur-zoo-man-eating-tiger-escape-t37-spotted-campus-thermal-drone-search-3055081-2026-12-06
 
-3. **Delimitation bill fallout continues**
-   DMK spokesperson T.K.S. Elangovan expressed support for the revised Delimitation and Women’s Reservation Bills, saying Tamil Nadu will gain seats (reported rise from 39 to 59). TVK and Congress continue to criticise DMK’s stance as a betrayal of Tamil interests. Street-level tensions and security measures at party offices persist.
-   Sources: The Hindu, Indian Express, Eurasia Review.
-   https://indianexpress.com/article/political-pulse/tamil-nadu-delimitation-gambit-stalin-dmk-joseph-vijay-silent-10989077/
+3. **Chennai voter list special camps held Dec 5-6**
+   Over 15,000 applications for inclusion/correction in electoral rolls. Special camps at polling stations in 16 Assembly constituencies.
+   Source: The Hindu.
 
-4. **Ongoing post-election political realignment**
-   TVK (under CM C. Joseph Vijay) holds power after the 2026 assembly elections and a successful trust vote. AIADMK faces internal rumours of rebellion; DMK remains in opposition.
-   Sources: DD News, Telangana Today compilations.
+4. **Delimitation bill context and political realignments**
+   DMK supported revised Delimitation Bill protecting TN seats (projected increase). Ongoing discussions on post-2026 election politics with TVK in power.
 
 ---
 
 **c. Weather in India / Chennai**
 
-1. **Current conditions in Chennai (early December 6)**
-   Cloudy skies, temperature around 24°C (apparent ~25°C), humidity ~90%, light northerly winds. No rainfall at present. Day expected to reach a maximum of ~30°C and minimum around 24°C.
+1. **Current conditions in Chennai (evening Dec 6)**
+   Mostly cloudy, temperature around 27°C, humidity ~74%, light winds. No rainfall currently. Max expected ~30°C, min ~24°C.
    Source: Weather forecast data.
 
 2. **Light rain possible in Western Ghats; Chennai mostly dry**
-   IMD / RMC Chennai forecasts light to very light rain in some Western Ghats districts and isolated north coastal areas today and tomorrow. Chennai and suburbs: partly cloudy with possible very light rain in a few parts. Southern districts’ heavier rain activity is easing.
-   Source: Live Chennai / IMD.
-   https://www.livechennai.com/detailnews.asp?catid=236&newsid=85317
+   IMD forecasts very light rain in some Western Ghats districts and isolated north coastal areas today/tomorrow. Chennai: partly cloudy, possible very light rain in a few parts. No widespread heavy rain alerts. Southern districts' earlier heavy activity easing.
+   Sources: Live Chennai, Asianet, IMD.
+   https://www.livechennai.com/detailnews.asp?catid=85&newsid=85317
 
-3. **Fishermen advisory**
-   Caution advised along southern Tamil Nadu coast and Gulf of Mannar for winds 40–50 km/h (gusting higher) through December 7.
-   Source: IMD regional bulletin.
-
-4. **General outlook**
-   Mostly dry weather expected across most of Tamil Nadu and Puducherry after today. No widespread heavy rain alerts for Chennai.
+3. **General outlook**
+   Predominantly dry weather across most of Tamil Nadu and Puducherry. Monitor official IMD updates for any changes.
 
 ---
 
 **d. Current / trending on X and high-readership social platforms**
 
-1. **#VasanthamKarthikeyan and DMK MLA arrest**
-   Political discussion and criticism around the early-morning arrest at Chennai airport and Stalin’s “vendetta” remarks.
+1. **#Vandalur #Tiger and zoo escape**
+   High discussion on the man-eater tiger escape, search operations with drones, and public safety alerts in Chennai suburbs.
 
-2. **National/India trends visible in Chennai**
-   #WorldSoilDay, #NitinNabinInLko, #WilliamEstConcertD1, #RightToHealth, religious/YouTube debates (Sant Rampal Ji), and sports-related topics (Liverpool, cricket players).
+2. **PM Modi Madurai visit / Deepathoon / Thirupparankundram**
+   Trending with videos of aerial darshan, temple prayers, and political reactions from parties.
 
-3. **Local political and entertainment mix**
-   Continued posts on delimitation, TVK vs DMK/AIADMK, and Tamil cinema/entertainment hashtags.
+3. **Other local and national trends**
+   Mix of political commentary (delimitation, TVK/DMK), entertainment (Tamil cinema, concerts), and general India topics. Some religious/cultural hashtags.
 
-4. **AI and education mentions**
-   Ongoing shares of TN teacher AI training, skills centres and national AI skilling programmes.
+4. **Madras HC stay on TN Cyber Crime Wing X blocking order**
+   Court stayed omnibus blocking notice, affirming political criticism is constitutionally protected.
 
 ---
 
 **e. AI-related and Technology news** (India focus, education, infrastructure)
 
-1. **Microsoft Elevate for Educators launched in India**
-   Programme aims to train 2 million teachers in AI skills by 2030 (first in Asia). Partnerships with CBSE, NCERT, AICTE and state departments; being rolled out in CM Shri schools.
-   Source: BW Education.
-   https://www.bweducation.com/article/microsoft-launches-elevate-for-educators-ai-skilling-programme-in-india-594587
-
-2. **India AI Impact Summit infrastructure pledges**
-   Union Minister Ashwini Vaishnaw stated the summit secured over USD 250 billion in AI infrastructure investment commitments (data centres, semiconductors, HPC). Education Ministry highlighted AI reforms including the IIT Madras Centre of Excellence.
+1. **India AI Impact Summit secures over $250 Bn infrastructure pledges**
+   Union Minister Ashwini Vaishnaw announced major investment commitments for data centres, semiconductors, HPC. Education Ministry showcased AI-led reforms; Centre of Excellence in AI for Education at IIT Madras.
    Sources: BW Disrupt, BW Education.
    https://www.bwdisrupt.com/article/india-ai-impact-summit-secures-over-250-bn-in-infrastructure-investment-pledges-says-ashwini-vaishnaw-594647
 
-3. **IIT Kharagpur to establish India’s first Physical AI School**
-   ₹35 crore Benjamin Gupta School of Physical AI focusing on intelligent robotics, digital twins and autonomous systems.
+2. **Intel and BHASHINI bring offline multilingual AI to classrooms**
+   Real-time translation and transcription on Intel AI PCs (Core Ultra) without internet, supporting regional languages for better access in rural/semi-urban schools.
+   Source: 91mobiles.
+   https://www.91mobiles.com/updates/intel-and-bhashini-bring-offline-multilingual-ai-to-classrooms-across-india/
+
+3. **Sarvam AI and TN collaborations**
+   Indigenous models (30B/105B parameters, 22 languages); partnership with Tamil Nadu govt and IIT Madras for Digital Sangam AI research hub with 20MW data centre.
    Source: BW Education.
-   https://www.bweducation.com/article/iit-kharagpur-to-establish-india-s-first-physical-ai-school-630601
 
-4. **Tamil Nadu SPEED AI platform for building approvals**
-   Single Platform for Efficient Expedited Development (AI-based) to integrate CMDA, DTCP, local bodies and NOC departments; aimed at cutting approval times significantly. Rollout expected in coming months.
-   Sources: DT Next, The Hindu.
-   https://www.dtnext.in/news/tamilnadu/tamil-nadu-set-to-introduce-ai-based-planning-approval-software
+4. **Broader AI education push**
+   MoE embedding AI from foundational learning to research; teacher training for 1 crore educators; Google and other partnerships for school AI tools and Atal Tinkering Labs.
 
-5. **Chennai Future Skills Centre and ongoing TN AI education push**
-   New HITS centre (see section a) plus continued expansion of AI labs, teacher training and self-learning programmes in government schools.
+5. **Maharashtra sets up three AI Centres of Excellence**
+   In Navi Mumbai, Pune, Nagpur (part of national 58 CoEs), focusing on region-specific applications in agriculture, health, education.
 
 ---
 
-**Note:** Weather alerts, school/college holiday decisions by district Collectors, and political developments can change quickly. Always verify with official IMD bulletins, district Collector announcements, and school circulars before planning travel or attendance.
+**Note:** Weather alerts, school/college holiday decisions by district Collectors, and political/tech developments can change quickly. Always verify with official IMD bulletins, district Collector announcements, and school circulars before planning travel or attendance.
