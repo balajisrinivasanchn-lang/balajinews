@@ -1,123 +1,106 @@
 **Chennai / Tamil Nadu Condensed News Update**
-**Generated: 2026-12-07 06:11 IST**
-**Coverage: Last 12-24 hours (approx. Dec 6 evening – Dec 7 morning)**
+**Generated: 2026-12-07 18:10 IST**
+**Coverage: Last 12-24 hours (approx. Dec 6 evening – Dec 7 evening)**
 
 ---
 
 **a. Schools and Colleges** (include AI/education technology)
 
-1. **GCC resumes road-cutting and stormwater drain works from December 7**
-   Restrictions on road cuts by service agencies lifted as Northeast monsoon rainfall has subsided. Greater Chennai Corporation to resume pending road and storm-water drain works with adequate barricades and safety measures to minimize public inconvenience. Works near schools and residential areas expected to restart.
-   Source: The Hindu.
-   https://www.thehindu.com/news/national/tamil-nadu/gcc-to-resume-road-cutting-stormwater-drain-works-from-december-7/article71783774.ece
+1. **AI & IT Minister inaugurates academic block at Hindustan Institute**
+   Dr. Kumar R., Minister for Artificial Intelligence, IT and Digital Services, inaugurated the Dr. T. G. Chacko Academic Block at Hindustan Institute of Technology and Science (HITS), Chennai. Event included Christmas celebrations with students from various institutions. Minister highlighted role of educational infrastructure in shaping youth and society.
+   Source: India Education Diary.
+   https://indiaeducationdiary.in/ai-and-it-minister-dr-kumar-r-inaugurates-dr-t-g-chacko-block-as-hgi-celebrates-christmas/
 
-2. **Scheduled power cuts on Dec 7 in parts of Chennai and other districts**
-   TANGEDCO announces 5-hour maintenance outages from 10 AM to 3 PM in Korattur, parts of Ambattur Industrial Estate and surrounding areas in Chennai, plus sections of Coimbatore, Ariyalur, Pudukkottai and Salem. Schools and colleges in affected localities may face power issues.
-   Source: The Daily Jagran.
-   https://www.thedailyjagran.com/india/news/tamil-nadu-power-cut-on-dec-7-several-areas-to-face-5hour-electricity-outage-on-monday-check-affected-localities-10338878
+2. **IIT Madras launches ₹30-crore Centre for Leadership in AI era**
+   Gopalakrishnan-Suresh Centre for Leadership inaugurated on Dec 7 by Director V. Kamakoti, with support from alumni Kris Gopalakrishnan (Infosys co-founder) and Subra Suresh. Focuses on technology, human-AI collaboration, systems thinking, experiential learning and preparing leaders for rapid tech advances.
+   Sources: Indian Express, The Hindu BusinessLine, ET Education.
+   https://indianexpress.com/article/education/iit-madras-launches-rs-30-crore-gopalakrishnan-suresh-centre-produce-future-leaders-10994984/
 
-3. **No major rain-related school or college holidays for December 7**
-   Educational institutions open as usual today (Monday). Winter/half-yearly break begins December 24 after exams (approx. Dec 14-23), lasting about 11 days until early January. No statewide closures; check local Collector orders.
-   Sources: Academic calendar reports, Live Chennai.
-
-4. **Guindy Children’s Park remains closed due to avian influenza**
-   Park shut for at least two more weeks after national lab confirmation of avian flu in deceased birds. Reopening only after two rounds of negative tests on samples. Second outbreak in eight months.
-   Source: The New Indian Express.
-   https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/05/avian-flu-guindy-childrens-park-to-remain-shut-for-two-more-weeks
-
-5. **Ongoing AI education push in Tamil Nadu schools**
-   Model schools continue using premium AI tools like Claude and Gemini for student performance dashboards and remedial teaching. SCERT trains teachers on AI for creating animated videos, quizzes and interactive content. IIT Madras Bodhan AI supports multilingual education models.
-   Sources: Times of India, BW Education.
-
-6. **New Future Skills Centre in Chennai focusing on AI and emerging tech**
-   Hindustan Institute of Technology and Science collaborating with NSDC and Ethnotech to launch centre for AI, cybersecurity, cloud, data analytics training, with industry projects and certifications.
+3. **Future Skills Centre at HITS for AI, cybersecurity and industry training**
+   Hindustan Institute collaborating with NSDC and Ethnotech Academy to establish centre offering practical training, certifications, projects and internships in AI/ML, cloud, data analytics, robotics, IoT and more to bridge academia-industry gap.
    Source: BW Education.
+
+4. **No rain-related school/college holidays on Dec 7; winter break from Dec 24**
+   Institutions open as usual. Half-yearly exams around mid-December; winter/half-yearly vacation typically Dec 24 to early January. Check individual school notices and Collector orders for any local changes.
+   Sources: Academic calendar reports.
+
+5. **Ongoing AI integration in TN government schools**
+   Model schools using premium AI tools (Claude, Gemini) for performance tracking and remedial teaching. SCERT teacher training on AI content creation continues; Bodhan AI (IIT Madras incubated) aims to train large numbers of teachers nationally.
+   Sources: Times of India, BW Education.
 
 ---
 
 **b. Chennai / Tamil Nadu Politics**
 
-1. **PM Modi offers prayers at Thirupparankundram temple and aerial darshan of Deepathoon**
-   Prime Minister visited Arulmigu Subramaniaswamy Temple in Madurai on Dec 6, performed deeparathana, prostrated, and took helicopter aerial tour showering flowers on the Deepathoon pillar (site of recent Karthigai Deepam lighting after Supreme Court order). Described experience as deeply moving and divine. Addressed public meeting, thanked DMK for delimitation support, and vowed to protect TN traditions. Visit coincided with Babri demolition anniversary amid ongoing Deepam row.
-   Sources: The Hindu, The Indian Express, India Today.
-   https://www.thehindu.com/news/cities/Madurai/prime-minister-offers-prayers-at-subramaniaswamy-temple/article71784113.ece
+1. **PM Modi visits Thiruparankundram temple; aerial Deepathoon darshan**
+   On Dec 6, PM offered prayers at Subramaniaswamy Temple, Madurai, performed deeparathana, and showered petals from helicopter over the Deepathoon pillar (site of recent Karthigai Deepam after SC order). Praised DMK for supporting delimitation bill protecting state seat proportions; criticized Congress. Some protests with “Go back Modi” chants. Visit continues to draw reactions.
+   Sources: The Indian Express, Telegraph India, DT Next, The Hindu.
+   https://indianexpress.com/article/india/pm-narendra-modi-madurai-thirupparankundram-temple-deepathoon-congress-dmk-delimitation-10994138/
 
-2. **Escaped man-eater tiger T37 from Vandalur Zoo still eludes capture; search continues**
-   12-year-old male tiger (GFD-22/T37, previously linked to two human deaths in Gudalur Nilgiris) escaped Rescue Centre on Dec 5 due to suspected latch failure. Sighted within 2 sq km campus area near Advanced Institute for Wildlife Conservation. Intensive operations with thermal drones, commandos, veterinary teams and bait ongoing. Zoo closed; nearby educational institutions and villages on alert. Officials expect safe capture soon.
-   Sources: Indian Express, India Today, Deccan Herald, New Indian Express.
-   https://indianexpress.com/article/india/tamil-nadu-escaped-tiger-t37-traced-wildlife-campus-vandalur-zoo-search-drones-10993768/
+2. **Escaped tiger T37 still inside Vandalur Rescue Centre; search on Day 3**
+   12-year-old male tiger (GFD-22/T37) escaped enclosure on Dec 5. Sighted again early Dec 7 via camera traps/ground teams within campus. Operations with drones, thermal imaging, trackers, vet teams and cages ongoing. Zoo closed; nearby areas alerted. Officials confident of safe capture soon.
+   Sources: The Tribune, The Week, News Minute, New Indian Express.
+   https://www.theweek.in/news/india/2026/12/07/escaped-tiger-spotted-again-inside-vandalur-rescue-centre-as-search-enters-third-day.html
 
-3. **Ambedkar Mahaparinirvan Diwas tributes and related controversies**
-   TN ministers paid floral tributes. Debate continues over CBFC muting Ambedkar’s name in the film ‘Makkal Kavalan’, with mixed reactions from parties.
-   Source: DT Next.
+3. **Chennai electoral roll revision: last date Dec 11**
+   Special Summary Revision underway; tens of thousands of applications for inclusion, correction, deletion received. Draft roll has over 29 lakh voters. Final roll expected early January 2027. Apply via BLOs, EROs or online portals.
+   Sources: Live Chennai, The Hindu.
+   https://www.livechennai.com/detailnews.asp?catid=37&newsid=85344
 
-4. **Delimitation bill support and political positioning**
-   PM thanked DMK for backing delimitation/women’s reservation bills. Ongoing discussions on TN’s Lok Sabha strength and post-election dynamics involving TVK, DMK, AIADMK and others.
-   Sources: DT Next, news reports.
+4. **Delimitation bill and Centre-state dynamics**
+   DMK support for bill ensures uniform seat increase while protecting proportions until 2051 (TN from 39 to 59 Lok Sabha seats). Stalin has framed it as protecting TN interests. Ongoing political positioning among parties.
+   Sources: Indian Express, Economic Times.
 
 ---
 
 **c. Weather in India / Chennai**
 
-1. **Current conditions in Chennai (morning Dec 7)**
-   Partly cloudy, temperature around 23°C, high humidity (~90%), light winds. No rainfall. Daytime max expected ~30°C, min ~23°C. Partly to mostly cloudy skies.
+1. **Current conditions in Chennai (evening Dec 7)**
+   Mostly cloudy, around 27°C, humidity ~70%, light to moderate winds. No rainfall. Daytime max ~30°C, overnight min ~23°C. Similar conditions expected tomorrow (partly cloudy, dry).
    Source: Weather forecast data.
 
-2. **Dry spell to persist in Chennai and north Tamil Nadu till December 16**
-   Well-marked low-pressure area over Southwest Bay of Bengal drifting westwards, reducing rain chances for Chennai and northern districts. Light rainfall possible in some Western Ghats and south coastal areas. Concerns over water situation ahead of summer due to monsoon deficit.
-   Source: DT Next.
-   https://www.dtnext.in/news/chennai/system-drifts-westwards-dry-spell-to-persist-in-chennai-till-december-16
+2. **IMD: Light rain possible in parts of TN; Chennai largely dry**
+   Low-pressure system over southwest Bay of Bengal intensifying and moving westwards. Very light rainfall in isolated Western Ghats, northern coastal and southern coastal areas over next 1-2 days. Chennai and suburbs generally cloudy with limited rain. Dry spell likely to continue in north TN.
+   Sources: NewKerala, Daily Jagran, hiINDiA, TNSDMA.
+   https://www.newkerala.com/news/a/low-pressure-system-intensify-today-light-rain-likely-parts-235.htm
 
-3. **General outlook**
-   Predominantly dry weather across most of Tamil Nadu. No major heavy rain alerts currently. Monitor official IMD bulletins for updates.
+3. **No major heavy rain or flood alerts for Chennai**
+   Predominantly dry weather across most of the state. Monitor IMD and TNSDMA for any updates, especially if system develops further.
 
 ---
 
 **d. Current / trending on X and high-readership social platforms**
 
-1. **Vandalur tiger escape dominates local discussion**
-   High engagement on search operations, thermal drone footage, public safety alerts in Chennai suburbs, and debates around wildlife enclosure security. Recent posts from news channels like Polimer.
+1. **#ModiWorshipsDeepathoon and PM’s Madurai visit**
+   Top trend in Chennai related to PM’s temple visit, aerial petal shower over Deepathoon, prayers and political reactions. Videos and commentary circulating widely.
 
-2. **PM Modi Thirupparankundram / Deepathoon visit**
-   Trending with videos of aerial flower shower, temple prayers, roadshow and political reactions from various parties on the Deepam row.
+2. **Vandalur tiger escape updates**
+   Ongoing discussion of search operations, camera-trap footage, public safety in suburbs, and enclosure security. Local news channels amplifying.
 
-3. **Local politics, TVK focus and development calls**
-   Discussions on maintaining cordial Centre-state relations for investments, TN governance priorities, and avoiding polarising politics.
+3. **Delimitation and TN politics**
+   Reactions to DMK’s support for the bill, Centre-state relations, and broader political positioning involving major parties.
 
-4. **Other**
-   Mix of infrastructure updates (metro, power), entertainment and general India topics.
+4. **Other India trends**
+   Mix of political hashtags (women’s reservation related, state assemblies), entertainment and celebrity topics.
 
 ---
 
 **e. AI-related and Technology news** (India focus, education, infrastructure)
 
-1. **MeitY delays AI consultation paper due to rapid frontier model advances**
-   Ministry revising paper on AI regulation amid global concerns over advanced models and post-quantum cryptography impacts on encryption. Timeline extended beyond initial one-month promise.
-   Source: Hindustan Times.
-   https://www.hindustantimes.com/india-news/meity-cites-developments-in-advanced-ai-models-as-consultation-paper-delayed-101796550934485.html
+1. **Ashwini Vaishnaw on India’s AI and semiconductor progress**
+   Union Minister says India making good progress; path to homegrown AI GPUs visible. Emphasizes learning from global players for Semicon 2.0; work ongoing toward frontier models and sovereign AI capabilities.
+   Source: India Today (Dec 7).
+   https://www.indiatoday.in/technology/news/story/no-shortcuts-ashwini-vaishnaw-says-india-making-good-progress-in-ai-path-to-homegrown-ai-gpu-visible-3055876-2026-12-07
 
-2. **Anthropic to set up applied frontier AI lab in India by early 2027**
-   Small local team to collaborate with government, research institutions and non-profits on AI for citizen services, healthcare, agriculture, education and cybersecurity using Claude models.
-   Sources: ET Now, Inc42 and others.
-   https://www.etnownews.com/technology/claude-maker-anthropic-to-set-up-ai-lab-in-india-operations-to-begin-in-early-2027-article-156608193
+2. **IIT Madras Gopalakrishnan-Suresh Centre (see a.2)**
+   Major education-tech initiative for AI-era leadership training and research.
 
-3. **Intel and BHASHINI enable offline multilingual AI on AI PCs for classrooms**
-   Real-time speech recognition, translation and transcription in Indian languages on Intel Core Ultra devices without internet, aiding rural and low-connectivity schools.
-   Source: 91mobiles.
-   https://www.91mobiles.com/updates/intel-and-bhashini-bring-offline-multilingual-ai-to-classrooms-across-india/
+3. **HITS Future Skills Centre (see a.3)**
+   Practical AI and emerging tech skilling hub in Chennai with industry and NSDC partnership.
 
-4. **Chennai Metro Phase II completes pre-casting for Corridor 5 package**
-   Final I-girder casting completed at Voyalanallur yard for ECV02 package (Koyambedu Market Metro to Ullagaram Metro). Major milestone for elevated corridor construction.
-   Source: DT Next.
-   https://www.dtnext.in/news/chennai/chennai-metro-rail-completes-pre-casting-for-phase-ii-corridor-5
-
-5. **IIT Madras Bodhan AI launches open models for multilingual education**
-   Four open-weight models (speech recognition, generation, translation, OCR) supporting 22-27 Indian languages as digital public goods, plus TutorBot and Teacher Assistant.
-   Source: Live Chennai.
-
-6. **Finance Minister notes AI investment rush has peaked; focus turning to India**
-   Nirmala Sitharaman says FPIs shifting from pure frontier AI plays to opportunities integrating AI into Indian manufacturing and solutions.
-   Source: News18.
+4. **Broader national AI in education momentum**
+   Continued focus via Centres of Excellence (including IIT Madras), teacher training programs, and integration into curricula. Google and others supporting large-scale student and civil servant AI literacy initiatives.
+   Sources: BW Education and related reports.
 
 ---
 
