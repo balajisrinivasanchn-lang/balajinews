@@ -1,106 +1,107 @@
 **Chennai / Tamil Nadu Condensed News Update**
-**Generated: 2026-12-07 18:10 IST**
-**Coverage: Last 12-24 hours (approx. Dec 6 evening – Dec 7 evening)**
+**Generated: 2026-12-08 06:15 IST**
+**Coverage: Last 12-24 hours (approx. Dec 7 evening – Dec 8 morning)**
 
 ---
 
 **a. Schools and Colleges** (include AI/education technology)
 
-1. **AI & IT Minister inaugurates academic block at Hindustan Institute**
-   Dr. Kumar R., Minister for Artificial Intelligence, IT and Digital Services, inaugurated the Dr. T. G. Chacko Academic Block at Hindustan Institute of Technology and Science (HITS), Chennai. Event included Christmas celebrations with students from various institutions. Minister highlighted role of educational infrastructure in shaping youth and society.
-   Source: India Education Diary.
-   https://indiaeducationdiary.in/ai-and-it-minister-dr-kumar-r-inaugurates-dr-t-g-chacko-block-as-hgi-celebrates-christmas/
+1. **TN drafts AI vision policy targeting $1.5 trillion GDP by 2036**
+   AI & IT Minister R. Kumar announced the draft policy at CII Connect 2026 in Chennai. Focus on Tamil LLMs in tier-2/3 cities, ethical human-centric AI as “third eye,” institutions-industries-investments triad, and AI education starting at school level. Over 300 deep-tech startups already in TN tech hub.
+   Source: The Hindu.
+   https://www.thehindu.com/news/cities/chennai/tn-has-drafted-an-ai-vision-policy-to-help-it-achieve-150-trillion-gdp-by-2036-it-minister/article71787113.ece
 
-2. **IIT Madras launches ₹30-crore Centre for Leadership in AI era**
-   Gopalakrishnan-Suresh Centre for Leadership inaugurated on Dec 7 by Director V. Kamakoti, with support from alumni Kris Gopalakrishnan (Infosys co-founder) and Subra Suresh. Focuses on technology, human-AI collaboration, systems thinking, experiential learning and preparing leaders for rapid tech advances.
-   Sources: Indian Express, The Hindu BusinessLine, ET Education.
+2. **IIT Madras launches ₹30-crore Gopalakrishnan-Suresh Centre for Leadership**
+   Inaugurated Dec 7 by Director V. Kamakoti. Named after alumni Kris Gopalakrishnan and Subra Suresh. Pillars include technology/human judgement, systems thinking, human-AI collaboration research, experiential programmes and mentorship for future leaders amid tech disruption.
+   Sources: Indian Express, The Hindu BusinessLine, DT Next.
    https://indianexpress.com/article/education/iit-madras-launches-rs-30-crore-gopalakrishnan-suresh-centre-produce-future-leaders-10994984/
 
-3. **Future Skills Centre at HITS for AI, cybersecurity and industry training**
-   Hindustan Institute collaborating with NSDC and Ethnotech Academy to establish centre offering practical training, certifications, projects and internships in AI/ML, cloud, data analytics, robotics, IoT and more to bridge academia-industry gap.
-   Source: BW Education.
+3. **Minister inaugurates academic block at HITS, Chennai**
+   Dr. Kumar R. inaugurated Dr. T.G. Chacko Academic Block at Hindustan Institute of Technology and Science amid Christmas celebrations. Emphasised educational institutions’ role in youth development and society.
+   Source: India Education Diary / Deccan Chronicle.
 
-4. **No rain-related school/college holidays on Dec 7; winter break from Dec 24**
-   Institutions open as usual. Half-yearly exams around mid-December; winter/half-yearly vacation typically Dec 24 to early January. Check individual school notices and Collector orders for any local changes.
-   Sources: Academic calendar reports.
+4. **Half-yearly exams mid-Dec; winter break Dec 24–Jan 3**
+   Exams for Classes 1-12 roughly Dec 14-22. Schools open Dec 23, then closed Dec 24 to Jan 3, 2027; reopen Jan 4. No special classes during vacation. No rain-related closures expected today.
+   Sources: DT Next, Oneindia, academic calendar reports.
 
-5. **Ongoing AI integration in TN government schools**
-   Model schools using premium AI tools (Claude, Gemini) for performance tracking and remedial teaching. SCERT teacher training on AI content creation continues; Bodhan AI (IIT Madras incubated) aims to train large numbers of teachers nationally.
-   Sources: Times of India, BW Education.
+5. **Ongoing AI teacher training and Vetri Padhai JEE/NEET coaching**
+   SCERT continues training government teachers on AI tools for content creation. Vetri Padhai integrates competitive exam coaching into school hours in 172 government schools for Classes 11-12.
+   Sources: Multiple education reports.
 
 ---
 
 **b. Chennai / Tamil Nadu Politics**
 
-1. **PM Modi visits Thiruparankundram temple; aerial Deepathoon darshan**
-   On Dec 6, PM offered prayers at Subramaniaswamy Temple, Madurai, performed deeparathana, and showered petals from helicopter over the Deepathoon pillar (site of recent Karthigai Deepam after SC order). Praised DMK for supporting delimitation bill protecting state seat proportions; criticized Congress. Some protests with “Go back Modi” chants. Visit continues to draw reactions.
-   Sources: The Indian Express, Telegraph India, DT Next, The Hindu.
-   https://indianexpress.com/article/india/pm-narendra-modi-madurai-thirupparankundram-temple-deepathoon-congress-dmk-delimitation-10994138/
+1. **Madras High Court orders crackdown on North Chennai encroachments**
+   Justice V. Lakshminarayanan directed police to act within two weeks against shops/restaurants occupying roads and pavements in Mannady and North Chennai. Rejected police claim of no encroachments as belonging to an “imaginary world.” Highlighted inconvenience to pedestrians and schoolchildren.
+   Source: The Hindu, DT Next, Times of India.
+   https://www.thehindu.com/news/cities/chennai/crack-down-on-encroachments-in-north-chennai-madras-high-court-directs-city-police/article71786311.ece
 
-2. **Escaped tiger T37 still inside Vandalur Rescue Centre; search on Day 3**
-   12-year-old male tiger (GFD-22/T37) escaped enclosure on Dec 5. Sighted again early Dec 7 via camera traps/ground teams within campus. Operations with drones, thermal imaging, trackers, vet teams and cages ongoing. Zoo closed; nearby areas alerted. Officials confident of safe capture soon.
-   Sources: The Tribune, The Week, News Minute, New Indian Express.
-   https://www.theweek.in/news/india/2026/12/07/escaped-tiger-spotted-again-inside-vandalur-rescue-centre-as-search-enters-third-day.html
+2. **Chennai electoral roll revision: last date Dec 11**
+   Special Summary Revision ongoing. Over 45,000 applications received across 16 Assembly constituencies. Draft has ~29.15 lakh voters. Final roll expected early January 2027. Apply by Dec 11 via BLOs or online.
+   Source: Live Chennai, The Hindu.
 
-3. **Chennai electoral roll revision: last date Dec 11**
-   Special Summary Revision underway; tens of thousands of applications for inclusion, correction, deletion received. Draft roll has over 29 lakh voters. Final roll expected early January 2027. Apply via BLOs, EROs or online portals.
-   Sources: Live Chennai, The Hindu.
-   https://www.livechennai.com/detailnews.asp?catid=37&newsid=85344
+3. **DMK support for delimitation bill continues to shape politics**
+   DMK backed bill protecting state seat proportions (TN 39→59 seats until 2051). BJP acknowledges support; Stalin frames as “Tamil Nadu first.” Ongoing discussions on alliances and positioning ahead of future polls.
+   Sources: Indian Express, The Hindu, Economic Times.
 
-4. **Delimitation bill and Centre-state dynamics**
-   DMK support for bill ensures uniform seat increase while protecting proportions until 2051 (TN from 39 to 59 Lok Sabha seats). Stalin has framed it as protecting TN interests. Ongoing political positioning among parties.
-   Sources: Indian Express, Economic Times.
+4. **PM Modi’s recent TN visit still generating reactions**
+   Follow-up commentary on Thiruparankundram temple visit, Deepathoon aerial darshan, and political messaging around delimitation and women’s reservation.
+
+5. **DMK Puducherry unit eyes next Assembly polls**
+   Convenor R. Siva says party will focus on forming government in Puducherry after recent results; no longer allied with Congress there.
 
 ---
 
 **c. Weather in India / Chennai**
 
-1. **Current conditions in Chennai (evening Dec 7)**
-   Mostly cloudy, around 27°C, humidity ~70%, light to moderate winds. No rainfall. Daytime max ~30°C, overnight min ~23°C. Similar conditions expected tomorrow (partly cloudy, dry).
-   Source: Weather forecast data.
+1. **Current conditions (early morning Dec 8): Mostly cloudy, dry**
+   Temperature ~23°C, high humidity (~88%), light winds. No rainfall. Daytime max expected ~30°C, overnight min ~23°C. Similar dry, partly to mostly cloudy conditions through the week.
 
-2. **IMD: Light rain possible in parts of TN; Chennai largely dry**
-   Low-pressure system over southwest Bay of Bengal intensifying and moving westwards. Very light rainfall in isolated Western Ghats, northern coastal and southern coastal areas over next 1-2 days. Chennai and suburbs generally cloudy with limited rain. Dry spell likely to continue in north TN.
-   Sources: NewKerala, Daily Jagran, hiINDiA, TNSDMA.
-   https://www.newkerala.com/news/a/low-pressure-system-intensify-today-light-rain-likely-parts-235.htm
+2. **No significant rain alerts for Chennai**
+   Forecast shows zero precipitation probability for Chennai over next several days. Isolated light rain possible in some interior or southern TN districts from low-pressure system, but city largely dry. Monitor IMD/TNSDMA for updates.
 
-3. **No major heavy rain or flood alerts for Chennai**
-   Predominantly dry weather across most of the state. Monitor IMD and TNSDMA for any updates, especially if system develops further.
+3. **Fishermen advisory and broader systems**
+   Some reports of developing systems in Bay of Bengal warranting caution for sea areas further south; local Chennai weather remains settled.
 
 ---
 
 **d. Current / trending on X and high-readership social platforms**
 
-1. **#ModiWorshipsDeepathoon and PM’s Madurai visit**
-   Top trend in Chennai related to PM’s temple visit, aerial petal shower over Deepathoon, prayers and political reactions. Videos and commentary circulating widely.
+1. **North Chennai encroachments and High Court order**
+   Local discussion around court rebuke of police claims and calls for action on public spaces.
 
-2. **Vandalur tiger escape updates**
-   Ongoing discussion of search operations, camera-trap footage, public safety in suburbs, and enclosure security. Local news channels amplifying.
+2. **AI policy and CII Connect 2026**
+   Posts from Minister and CII highlighting Tamil Nadu’s AI vision, Connect 2026 theme “Intelligence to Impact,” and $1.5T GDP goal.
 
-3. **Delimitation and TN politics**
-   Reactions to DMK’s support for the bill, Centre-state relations, and broader political positioning involving major parties.
+3. **Delimitation and political positioning**
+   Continued commentary on DMK’s support, seat increases, and inter-party dynamics involving TVK, AIADMK, Congress.
 
-4. **Other India trends**
-   Mix of political hashtags (women’s reservation related, state assemblies), entertainment and celebrity topics.
+4. **Dry weather and fog mentions**
+   Local weather accounts noting dry spell, cooler nights, and possible early morning fog in TN/Chennai belt.
+
+5. **Education and higher admission rates**
+   Reports of strong higher-education enrolment in districts like Ramanathapuram circulating.
 
 ---
 
 **e. AI-related and Technology news** (India focus, education, infrastructure)
 
-1. **Ashwini Vaishnaw on India’s AI and semiconductor progress**
-   Union Minister says India making good progress; path to homegrown AI GPUs visible. Emphasizes learning from global players for Semicon 2.0; work ongoing toward frontier models and sovereign AI capabilities.
-   Source: India Today (Dec 7).
-   https://www.indiatoday.in/technology/news/story/no-shortcuts-ashwini-vaishnaw-says-india-making-good-progress-in-ai-path-to-homegrown-ai-gpu-visible-3055876-2026-12-07
+1. **TN AI Vision Policy draft (see a.1)**
+   Core state initiative linking AI to GDP target, Tamil LLMs, school-level education, and deep-tech ecosystem.
 
-2. **IIT Madras Gopalakrishnan-Suresh Centre (see a.2)**
-   Major education-tech initiative for AI-era leadership training and research.
+2. **IIT Madras Leadership Centre (see a.2)**
+   Focused research on human-AI collaboration and tech-era leadership.
 
-3. **HITS Future Skills Centre (see a.3)**
-   Practical AI and emerging tech skilling hub in Chennai with industry and NSDC partnership.
+3. **MeitY Secretary on AI compute at Connect 2026**
+   S. Krishnan noted limited success of voucher model for AI compute; emphasised need for assured demand and publicly provided facilities. Offered collaboration with Tamil Nadu.
+   Source: The Hindu.
 
-4. **Broader national AI in education momentum**
-   Continued focus via Centres of Excellence (including IIT Madras), teacher training programs, and integration into curricula. Google and others supporting large-scale student and civil servant AI literacy initiatives.
-   Sources: BW Education and related reports.
+4. **National AI education momentum**
+   Initiatives including teacher training (Bodhan AI aiming for large-scale coverage), school AI literacy programmes, and industry partnerships for AI labs continue across India, with strong TN participation.
+
+5. **CII Connect 2026 ongoing in Chennai**
+   Two-day event (7-8 Dec) on AI from intelligence to impact, with government, industry and academia participation; awards and sessions on GPU infrastructure, ethical AI, and talent.
 
 ---
 
