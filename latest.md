@@ -1,112 +1,127 @@
 **Chennai / Tamil Nadu Condensed News Update**
-**Generated: 2026-12-09 18:10 IST**
-**Coverage: Last 12-24 hours (approx. Dec 8 evening – Dec 9 evening)**
+**Generated: 2026-12-10 06:15 IST**
+**Coverage: Last 12-24 hours (approx. Dec 9 evening – Dec 10 morning)**
 
 ---
 
 **a. Schools and Colleges** (include AI/education technology)
 
-1. **Vandalur tiger search keeps schools closed (Dec 9)**  
-   Schools and colleges in Vandalur taluk (Chengalpattu) remain closed on December 9 as the hunt for escaped Bengal tiger T-37 (from Arignar Anna Zoological Park) enters its fifth day. District Collector ordered the holiday as a precaution; traffic diversions continue on Vandalur–Kelambakkam Road. Institutions outside the taluk function normally.  
-   Sources: Careerindia, The Daily Jagran, Live Chennai.  
-   https://www.careerindia.com/news/vandalur-schools-colleges-closed-today-latest-updates-on-tiger-search-operation-and-safety-alerts-2026-011-69879.html
+1. **Vandalur tiger search keeps schools closed (Dec 10)**  
+   Schools and colleges in Vandalur taluk (Chengalpattu) remain closed on December 10 as the search for escaped Bengal tiger T-37/GFD-22 (from Arignar Anna Zoological Park rescue centre) continues into its sixth day. Zoo also closed. Kumki elephants, NSG commandos, drones and camera traps deployed; Madras HC ordered live capture only. Traffic diversions continue on Vandalur–Kelambakkam Road.  
+   Sources: DT Next, Live Chennai, The Hindu.  
+   https://www.dtnext.in/news/chennai/live-vandalur-man-eating-tiger-escape-10-drones-commandos-deployed-in-search-op-vandalur-zoo-closed
 
-2. **Half-yearly exams from 14 Dec; winter break 24 Dec–3 Jan**  
-   Classes 1–12 half-yearly exams scheduled 14–22 December. Schools close from 24 December to 3 January 2027 (reopen 4 January). No special classes during the break. Christmas falls inside the vacation.  
-   Source: DT Next / Spirit of Chennai.
+2. **TN-SPARK draft AI, robotics & digital curriculum released**  
+   School Education Minister released the draft TN-SPARK curriculum for Classes 6–10 on Dec 9 at Anna Centenary Library, Chennai. Focuses on computational thinking, AI, robotics and digital learning. Public feedback invited on tnschools.gov.in before finalisation. TN-ARIVU knowledge curriculum planned for 2027-28.  
+   Source: Careers360.  
+   https://news.careers360.com/tamil-nadu-releases-tn-spark-ai-robotics-digital-learning-draft-curriculum-schools-classes-6-to-10-public-feedback-tn-arivu-in-2027
 
-3. **TN model schools adopt premium AI tools**  
-   Government model schools (including Saidapet CoAE) subscribe to tools such as Claude and Gemini for dashboards, question generation, and data analysis. Teachers trained in prompts and data trends; tablets used for after-class assessments. Initiative shared across 38 model schools.  
+3. **New Future Skills Centre planned in Chennai**  
+   Hindustan Institute of Technology and Science (HITS) with NSDC and Ethnotech Academy to launch Hindustan Centre for Future Skills focusing on AI, cybersecurity, cloud, data analytics, robotics, IoT and Industry 4.0 skills with practical projects and certifications.  
+   Source: BW Education.
+
+4. **Model schools continue using premium AI tools**  
+   Government model schools (e.g., Saidapet CoAE) use Claude, Gemini and dashboards for analysis, question generation and personalised support. Tablets available after hours; training shared across districts.  
    Source: Times of India.  
    https://timesofindia.indiatimes.com/city/chennai/model-schools-turn-to-premium-ai-models-to-teach-students-better/articleshow/135839670.cms
 
-4. **New Future Skills Centre planned in Chennai**  
-   Hindustan Institute of Technology and Science (HITS) with NSDC and Ethnotech to launch Hindustan Centre for Future Skills focusing on AI, cybersecurity, cloud, data analytics, robotics and Industry 4.0 skills, with practical projects and certifications.  
-   Source: BW Education.
-
-5. **SCERT continues AI/ICT teacher training**  
-   Ongoing training for Class 11–12 postgraduate teachers on AI tools (simulations, quizzes, Gemini Notebook, prompt engineering) to maximise smartboards. First phase in Chennai; expansion planned.  
-   Sources: Times of India, BW Education.
+5. **Half-yearly exams and winter break schedule**  
+   Classes 1–12 half-yearly exams from 14–22 December. Schools close 24 December to 3 January 2027 (reopen 4 January). No special classes during the break.
 
 ---
 
 **b. Chennai / Tamil Nadu Politics**
 
 1. **AIADMK demands special Assembly session for delimitation bill**  
-   Edappadi K. Palaniswami (EPS) called on CM C. Joseph Vijay to convene a special session immediately to ratify the 132nd Constitutional Amendment Bill (delimitation + women’s reservation). Claims TN gains ~20 Lok Sabha seats; other states have already moved.  
+   Edappadi K. Palaniswami called on CM C. Joseph Vijay to convene a special session immediately to ratify the 132nd Constitutional Amendment Bill (delimitation + women’s reservation). Claims TN gains ~20 Lok Sabha seats; other states have already moved.  
    Source: Times of India.  
    https://timesofindia.indiatimes.com/city/chennai/aiadmk-demands-tn-assembly-ratify-delimitation-bill/articleshow/136571975.cms
 
-2. **VCK to protest delimitation bill on Dec 10**  
-   Thol Thirumavalavan announced a state-wide demonstration on 10 December (World Human Rights Day) and plans legal challenge. Alleges the bill was passed undemocratically and carries a political agenda.  
+2. **VCK protest against delimitation bill today (Dec 10)**  
+   Thol Thirumavalavan leading a demonstration in Chennai on World Human Rights Day against the bill, alleging it was passed undemocratically with a political agenda. Plans legal challenge and statewide protests.  
    Source: The Hindu.  
    https://www.thehindu.com/news/national/tamil-nadu/vck-to-launch-legal-battle-protests-against-passing-of-delimitation-bill/article71793063.ece
 
-3. **TVK government dynamics and alliance meetings**  
-   Ruling TVK (Vijay as CM) holds alliance coordination meetings amid tensions with Congress and Left partners. Ongoing discussions on Common Minimum Programme; reports of horse-trading concerns and floor-test readiness.  
-   Sources: Telangana Today coverage, local reports.
+3. **Ministers meet fishermen over proposed Secretariat at Foreshore Estate**  
+   Ministers including N. Anand and Aadhav Arjuna met leaders from nine coastal hamlets along Marina Loop Road. Assured views will be taken to CM Vijay; fishers expressed concerns over displacement citing past incidents.  
+   Source: The Hindu.  
+   https://www.thehindu.com/news/cities/chennai/ministers-fishers-meet-over-proposed-secretariat-at-foreshore-estate/article71796723.ece
 
-4. **Chennai voter list revision nearing deadline**  
-   Special Summary Revision continues; ~45,732 applications received across 16 constituencies. Last date around 11 December. Draft shows ~29.15 lakh voters.  
+4. **CM Vijay in Norway for Nobel events**  
+   Chief Minister C. Joseph Vijay is in Oslo attending the 2026 Nobel Prize Award Ceremony (Dec 10) and related events. Criticised by opposition for absence amid local issues.  
+   Sources: Local reports, X posts.
+
+5. **Chennai voter list revision deadline approaching**  
+   Special Summary Revision continues with ~45,732 applications received across 16 constituencies. Last date around 11 December. Draft shows ~29.15 lakh voters.  
    Source: Live Chennai.
+
+6. **DMK signals possible flexibility on FCRA Amendment Bill**  
+   DMK MP A. Raja said the party opposes the bill in present form but could support it if Centre accepts proposed amendments.  
+   Source: Outlook India.
 
 ---
 
 **c. Weather in India / Chennai**
 
-1. **Chennai dry and partly cloudy; no rain alert**  
-   Current conditions (evening of 9 Dec): ~28°C, partly cloudy, humidity ~68%, northeast winds. Day high ~30°C, night low ~23°C. IMD district forecast shows dry conditions for Chennai, Chengalpattu, Kancheepuram and nearby districts through at least 12 Dec.  
+1. **Chennai dry and partly cloudy today**  
+   Current conditions (early morning 10 Dec): ~23°C, cloudy, humidity ~85%, light winds. Day high expected ~30°C, night low ~23–25°C. No rain forecast.  
    Sources: IMD Chennai, live forecast data.
 
-2. **No significant rainfall expected**  
-   Earlier systems over the Bay remain distant; only isolated very light rain possible in far south coastal areas. Early morning mist/haze possible in interiors. Fishermen advised to check southern sea warnings separately.
+2. **Cyclone Kaani intensifying but moving away**  
+   Cyclonic Storm Kaani (now severe) over equatorial Indian Ocean is moving west-southwest towards Maldives (expected crossing ~11 Dec with 110–120 kmph winds). Tamil Nadu, Puducherry and Karaikal expected to remain mostly dry for the next 4 days. Isolated light rain possible in far southern districts later.  
+   Sources: IMD, TV9 Tamil, The Hindu.  
+   https://www.thehindu.com/news/national/cyclone-kaani-how-storm-got-its-name-current-path-imd-forecast-indian-ocean-bay-of-bengal/article71794106.ece
 
-3. **Reservoirs and water supply context**  
-   Deficient northeast monsoon continues to affect storage; alternate-day supply measures reported in some coverage for Chennai from around 10 Dec.
+3. **Fishermen warning for southern coasts**  
+   Squally winds (40–60 kmph) and rough seas expected over Gulf of Mannar, Comorin area and south Tamil Nadu coast until ~11 Dec. Fishermen advised to avoid sea.
+
+4. **No school closures due to rain**  
+   Current IMD district forecasts show dry conditions for Chennai, Chengalpattu, Kancheepuram and nearby districts. Holidays only linked to tiger search in Vandalur.
 
 ---
 
 **d. Current / trending on X and high-readership social platforms**
 
-1. **Escaped Vandalur tiger (T-37 / “Tiger Kumar”) memes and updates**  
-   High engagement with sighting videos, school-closure posts, and humorous “on the run” memes. Search operations and stay-indoors advisories dominate local timelines.
+1. **Cyclone Kaani updates dominate local timelines**  
+   Posts on possible path, fishermen warnings and confirmation of dry weather for Tamil Nadu.  
+   Example: Times Now Seithi and IMD-related posts.
 
-2. **Chennai Founders Club launch**  
-   Local founder announces first event on 20 December focusing on AI, fundraising and building Chennai’s startup ecosystem.
+2. **Vandalur tiger (T-37) search continues**  
+   Sighting videos, school-closure updates, kumki elephants and HC orders generating high engagement.
 
-3. **GITEX proposal for Tamil Nadu 2028**  
-   StartupTN chairman proposes a major GITEX tech event in TN covering AI, robotics, advanced manufacturing and deep tech, highlighting the state’s electronics and MSME strength.
+3. **Delimitation bill and VCK protest**  
+   Active discussion on AIADMK demand for special session, VCK demo today and party positions.
 
-4. **Delimitation bill and TVK government commentary**  
-   Active political discussion on ratification, protests and alliance dynamics under the Vijay-led government.
+4. **CM Vijay’s Norway visit**  
+   Mix of coverage on Nobel invitation and criticism over absence from state issues.
 
-5. **Parandur airport and infrastructure mentions**  
-   Occasional posts on high-speed rail realignment and airport decisions under the new government.
+5. **Local politics and infrastructure mentions**  
+   Ongoing commentary on TVK government dynamics, Foreshore Estate secretariat and occasional Parandur/infra posts.
 
 ---
 
 **e. AI-related and Technology news** (India focus, education, infrastructure)
 
-1. **TN expands AI compute beyond Chennai; Tamil LLMs in focus**  
-   AI & IT Minister Dr R. Kumar at CII Connect 2026 outlined plans to give startups and researchers in Madurai, Salem and other cities access to AI computing. State developing Tamil large language models and leveraging the central IndiaAI Mission.  
+1. **TN-SPARK AI curriculum draft (detailed above)**  
+   Major education push for Classes 6–10.
+
+2. **TN plans to expand AI computing access beyond Chennai**  
+   AI & IT Minister Dr R. Kumar at CII Connect 2026 outlined access for startups/researchers in Madurai, Salem etc., Tamil LLMs, and leveraging IndiaAI Mission.  
    Source: New Indian Express.  
    https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/08/tn-mulls-expanding-ai-computing-access-beyond-chennai
 
-2. **CII Connect 2026: TN aims to become India’s AI capital**  
-   Conference highlighted Rs 1,860 crore AI allocation, dedicated AI ministry, 54 government use-cases opened to startups, and talent advantage of ~4 lakh engineers annually.  
-   Source: Passionate in Marketing / event coverage.
-
-3. **AI-powered 21-day building plan approvals (SPEED)**  
-   Tamil Nadu tendering for Single Platform for Efficient Expedited Development using AI to cut plan scrutiny from hours to minutes. Rs 75 crore sanctioned; CMDA nodal agency. Bids open until mid-January.  
-   Source: DT Next.  
-   https://www.dtnext.in/news/tamilnadu/tamil-nadu-to-employ-ai-to-fulfil-21-day-building-approval-promise
+3. **CII Connect 2026: TN aims to become India’s AI capital**  
+   Rs 1,860 crore AI allocation, dedicated AI ministry, 54 government use-cases opened to startups, talent pool of ~4 lakh engineers annually.  
+   Source: Event coverage.
 
 4. **Intel + BHASHINI offline multilingual AI for classrooms**  
-   Vidyalekha on Intel Core Ultra AI PCs enables real-time lecture translation/transcription in Indian languages without internet, supporting rural and semi-urban schools.  
-   Source: 91mobiles.
+   Vidyalekha on Intel Core Ultra AI PCs enables real-time lecture translation/transcription in Indian languages without internet.  
+   Source: 91mobiles.  
+   https://www.91mobiles.com/updates/intel-and-bhashini-bring-offline-multilingual-ai-to-classrooms-across-india/
 
-5. **India AI Impact Summit momentum**  
-   Ongoing reports of large infrastructure pledges (>$250 bn cited in related coverage), Google/MSDE AI university initiatives, and Sarvam AI’s indigenous models receiving attention. Tamil Nadu’s earlier Sovereign AI Park MoU with Sarvam continues as a reference point.
+5. **IIT Madras–UNESCO MGIEP AI learning partnership**  
+   Collaboration to develop open-source AI-powered tools integrating Social and Emotional Learning into curricula.  
+   Source: Live Chennai.
 
 ---
 
