@@ -1,123 +1,119 @@
 **Chennai / Tamil Nadu Condensed News Update**
-**Generated: 2026-12-11 06:15 IST**
-**Coverage: Last 12-24 hours (approx. Dec 10 afternoon – Dec 11 morning)**
+**Generated: 2026-12-11 18:07 IST**
+**Coverage: Last 12-24 hours (approx. Dec 10 afternoon – Dec 11 evening)**
 
 ---
 
 **a. Schools and Colleges** (include AI/education technology)
 
 1. **Vandalur tiger search: Schools & colleges closed on Dec 11**  
-   Chengalpattu Collector M Veerappan declared holiday for all schools and colleges in Vandalur taluk on Friday, December 11, citing student safety. Escaped 12-year-old tiger GFD22/T-37 from Vandalur rescue centre (escaped Dec 5) still at large; search in sixth day with kumki elephants, wall-height increase (~75% done), camera traps and drones. Zoo remains closed.  
-   Sources: DT Next, Edex Live, Maalaimalar.  
+   Chengalpattu Collector M Veerappan declared a one-day holiday for all schools and colleges in Vandalur taluk on Friday, December 11, citing student safety. The 12-year-old male tiger GFD22/T-37 escaped from the Vandalur animal rescue centre on Dec 5 and remains at large (search day 7). Tranquiliser dart fired this morning; two kumki elephants deployed; compound wall height increase ~75% complete. Zoo remains closed.  
+   Sources: DT Next, Times of India, Careerindia.  
    https://www.dtnext.in/news/chennai/vandalur-tiger-escape-schools-colleges-to-remain-closed-on-december-11
 
-2. **Educational tour for 3,800 government school students flagged off**  
-   School Education Minister Rajmohan flagged off one-day tours in Chennai on Dec 10 for Classes IX-XII students from all districts to archaeological sites (Keeladi, Adichanallur etc.) and higher education institutions. Cost: ₹1.14 crore. Focus on experiential learning and college exposure.  
-   Source: The Hindu.  
-   https://www.thehindu.com/news/cities/chennai/minister-flags-off-one-day-educational-tour/article71799690.ece
+2. **Former School Education Minister Anbil Mahesh Poyyamozhi granted conditional bail**  
+   Madras High Court (Justice V Lakshminarayanan) granted bail on Dec 11 in the alleged ₹100-crore/₹400-crore private schools recognition bribery case. Conditions: stay in Yanam (Puducherry) for 8 weeks, no entry into Tamil Nadu without special court permission, surrender passport, ₹10 lakh bond. Released from Puzhal prison.  
+   Sources: The Hindu, DT Next, Bar & Bench.  
+   https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-grants-conditional-bail-to-anbil-mahesh-poyyamozhi-in-400-crore-private-schools-fraud-case/article71802683.ece
 
-3. **TN government school admissions for 2026-27 underway**  
-   Admissions for 2026-27 academic year have started early (from March pattern) across 37,554 government schools. Minister Anbil Mahesh Poyyamozhi inaugurated in Chennai; hundreds already enrolled in districts like Coimbatore, Madurai.  
-   Source: Live Chennai.
+3. **TN on course to become India’s AI capital – CII Connect 2026**  
+   Industry, government and academia at the CII conference emphasised execution of AI programmes, skills, partnerships and Tamil Nadu’s strengths in talent and manufacturing. Minister R. Kumar earlier outlined AI vision policy targeting $1.5 trillion GDP by 2036.  
+   Sources: News Today, City Air News.  
+   https://newstodaynet.com/2026/12/11/tn-on-course-to-become-indias-ai-capital-cii/
 
-4. **Half-yearly exams and winter break schedule**  
-   Classes 1–12 half-yearly exams from 14–22 December. Schools close 24 December to 3 January 2027 (reopen 4 January). No special classes during the break. Christmas on 25 Dec falls within the vacation.  
-   Sources: Spirit of Chennai, DT Next, Jagran Josh.
+4. **Ongoing AI education initiatives**  
+   TN SCERT training government school teachers on AI tools for content creation; model schools using premium AI (Claude, Gemini) for dashboards and remedial teaching; IIT Madras Pravartak aiming to train 10 lakh students; new Future Skills Centre (HITS + NSDC) in Chennai focusing on AI, cybersecurity.  
+   Sources: BW Education, Live Chennai, Times of India.
 
-5. **Digit AI-Ready Education Conclave 2026 held in Delhi**  
-   Over 100 institutions discussed AI in assessment, teacher training and campus infrastructure. UP Deputy CM Brajesh Pathak called AI an opportunity (not competition) if controlled. Intel showcased AI-ready classroom solutions.  
-   Source: Digit, Times Now.  
-   https://www.digit.in/news/general/digit-ai-ready-education-conclave-2026-puts-assessment-and-teacher-training-in-focus.html
+5. **Half-yearly exams and winter break**  
+   Classes 1–12 half-yearly exams scheduled 14–22 December. Schools close 24 December to 3 January 2027 (reopen 4 January). No special classes during the break.
 
 ---
 
 **b. Chennai / Tamil Nadu Politics**
 
-1. **AIADMK internal turbulence continues**  
-   EPS sacked SP Velumani and Natham R Viswanathan from key posts; rebel camp exploring legal options and consolidating support. Further appointments of loyalists to executive committee. Opposition questions handling of local issues.  
-   Source: Times of India.  
-   https://timesofindia.indiatimes.com/city/chennai/eps-purge-unsettle-rivals-but-dissent-camp-is-not-giving-up/articleshow/136602857.cms
+1. **Stalin defends DMK support for delimitation bill**  
+   In letter to cadres ahead of statewide explanatory meetings (Dec 12–13), DMK president MK Stalin said the revised bill protects TN’s 7.18% share and increases Lok Sabha seats from 39 to 59, with freeze until 2051. Criticised CM C. Joseph Vijay/TVK for silence. INDIA bloc MPs seminar on delimitation planned Dec 14 in Chennai.  
+   Sources: New Indian Express, ANI, News Today.  
+   https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/11/stalin-defends-dmks-delimitation-stand-says-state-to-get-20-more-mps
 
-2. **Fishermen oppose proposed Secretariat at Foreshore Estate / Pattinapakkam**  
-   Representatives of 12 coastal villages met five ministers (including Aadhav Arjuna, N. Anand) on Dec 9. Demanded scrapping of project citing rehabilitation land and past incidents. Ministers assured representations would go to CM Vijay.  
-   Source: News Today.  
-   https://newstodaynet.com/2026/12/10/foreshore-estate-fishermen-fight/
+2. **AIADMK to hold annual executive committee and general council on Dec 27**  
+   Amid growing dissent after removal of posts from legislators including SP Velumani. Meeting to be presided by A Tamil Magan Hussain.  
+   Source: Hindustan Times.  
+   https://www.hindustantimes.com/india-news/aiadmk-to-hold-annual-executive-committee-general-council-meeting-on-dec-27-amid-growing-dissent-101796967721875.html
 
-3. **Vandalur tiger search turns political**  
-   Opposition leaders including Udhayanidhi Stalin (DMK), EPS (AIADMK) and K Annamalai criticised government response and delays in capturing the tiger.  
+3. **Madras HC dismisses PIL against new Secretariat complex at Pattinapakkam**  
+   Dismissed as withdrawn; petition challenged in-principle approval for Assembly-cum-Secretariat on 25.55 acres at Foreshore Estate, citing CRZ and fishermen livelihood. Court said too preliminary.  
+   Source: The Hindu.  
+   https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-dismisses-as-withdrawn-pil-against-tamil-nadu-new-assembly-secretariat-complex-at-pattinapakkam/article71802842.ece
+
+4. **TN govt approves digital platforms for public participation**  
+   ‘Vetri Tamil Nadu’ and ‘Makkal Arangam’ (People’s Forum) to allow citizens to submit demands; proposals with 5 lakh signatures eligible for Assembly discussion. ₹2 crore allocation; three-phase rollout over 300 days.  
+   Source: Punjab Kesari / IANS.
+
+5. **CMDA approves 40 land-use change applications**  
+   At 290th meeting chaired by Housing Minister B. Rajkumar; also disposed administrative files. Minister inspected Outer Ring Road parcels and MTC bus depot.  
+   Source: The Hindu.
+
+6. **Tributes to Subramania Bharati on 144th birth anniversary**  
+   CM C. Joseph Vijay and MK Stalin paid tributes; emphasis on women’s education and social equality.  
    Source: News Today.
-
-4. **Delimitation bill debates continue**  
-   BJP leader Tamilisai Soundararajan defended the bill, questioning VCK’s Thirumavalavan protest and highlighting potential gains in seats and women’s reservation.  
-   Source: Hindustan Times.
-
-5. **CM Vijay in Norway; criticism on X**  
-   Chief Minister C Joseph Vijay attending Nobel-related events in Oslo. Social media posts question priorities amid local issues like tiger search and governance.  
-   Sources: Local reports, X.
-
-6. **Chennai voter list revision deadline today**  
-   Special Summary Revision: ~45,732 applications received across 16 constituencies. Last date Dec 11. Draft roll ~29.15 lakh voters.  
-   Source: Live Chennai.
 
 ---
 
 **c. Weather in India / Chennai**
 
-1. **Chennai dry and partly cloudy today (Dec 11)**  
-   Current (early morning): ~23°C, cloudy, humidity ~90%, light winds. Day high expected ~30°C, night low ~23°C. No rain forecast. Partly cloudy skies.  
-   Sources: IMD Chennai, live forecast data.
+1. **Chennai partly cloudy, dry and mild**  
+   Current conditions (evening): ~27°C, partly cloudy, humidity ~68%, light winds. Day high ~30°C, night low ~23°C. No precipitation expected today.  
+   Sources: Live forecast data, IMD.
 
-2. **Tamil Nadu mostly dry; isolated light rain possible later**  
-   IMD forecasts mainly dry weather for next few days across TN, Puducherry and Karaikal. Very light rain at isolated places possible in south coastal areas. Early morning light fog possible in northern interior districts.  
-   Sources: IMD, TV9 Tamil.
+2. **No significant rain alerts for Chennai/TN**  
+   Mainly dry weather forecast for next few days. Older cyclone Kaani concerns largely past; no major impact on Tamil Nadu coast expected at present. Fishermen advised to check IMD bulletins.
 
-3. **Cyclone Kaani update**  
-   Cyclonic Storm Kaani intensifying over equatorial Indian Ocean, moving west-southwest towards Maldives. No major impact expected on Tamil Nadu; fishermen advised to avoid certain southern sea areas due to squally winds.  
-   Sources: IMD, Asianet Newsable.
-
-4. **No rain-related school closures in Chennai region**  
-   Holidays currently only due to Vandalur tiger search in Chengalpattu. Reservoirs low; alternate-day water supply in some Chennai wards earlier noted.
+3. **School holidays not weather-related**  
+   Current closures limited to Vandalur taluk due to tiger search, not rain.
 
 ---
 
 **d. Current / trending on X and high-readership social platforms**
 
-1. **Vandalur tiger (GFD22) and school holidays**  
-   High engagement on school/college closures, search updates, kumki elephants and wall-height work. Posts from Polimer News, Maalaimalar, local accounts.  
-   Example: https://x.com/polimernews (holiday announcement)
+1. **Vandalur tiger escape and school holidays**  
+   Dominant local topic – search updates, kumki elephants, wall work, and holiday announcements. High engagement from news accounts.  
+   Example: DT Next and local media posts.
 
-2. **CM Vijay in Norway / Nobel events**  
-   Mixed reactions: coverage of visit vs criticism over absence from state issues. Trends include Norway, Oslo.
+2. **Delimitation bill and Stalin’s defence**  
+   Discussions on DMK support, seat increase to 59, and criticism of TVK/Vijay silence. Statewide meetings planned.
 
-3. **AIADMK internal politics and delimitation**  
-   Discussions on EPS actions, rebel camp and delimitation bill positions (Tamilisai, VCK).
+3. **Anbil Mahesh bail**  
+   Rapid coverage of conditional bail and restrictions (stay in Yanam).
 
-4. **India-wide trends**  
-   Gukesh (chess), ELVISH X GODLIKE, #LoveAndWar, #HumanRightsDay, Czech Republic / Prague related, and local politics.  
+4. **India-wide / other trends**  
+   #CMKamalYojana, Netanyahu/Israel related, chess (Gukesh/Harmanpreet Kaur mentions), entertainment hashtags. Chennai trends include local politics and civic issues.  
    Sources: trends24.in, Endless.
 
-5. **Local civic and infrastructure mentions**  
-   Occasional posts on water, roads and Foreshore Estate fishermen protest.
+5. **CM Vijay Norway visit echoes**  
+   Continued mentions of Nobel-related events alongside local governance questions.
 
 ---
 
 **e. AI-related and Technology news** (India focus, education, infrastructure)
 
-1. **Intel + BHASHINI: Offline multilingual AI for classrooms**  
-   Vidyalekha on Intel Core Ultra AI PCs enables real-time lecture transcription and translation into Indian languages without internet. Aimed at bridging language barriers for students from regional-medium backgrounds.  
-   Source: 91mobiles.  
-   https://www.91mobiles.com/updates/intel-and-bhashini-bring-offline-multilingual-ai-to-classrooms-across-india/
+1. **CII Connect 2026: TN as India’s AI capital**  
+   Emphasis on converting IT talent to AI talent, execution of programmes, dedicated AI ministry, ₹1,860 crore allocation, 54 government use cases. Strong manufacturing + talent base highlighted.  
+   Sources: News Today, City Air News.
 
-2. **Digit AI-Ready Education Conclave 2026**  
-   Focus on responsible AI adoption, teacher training, assessment reform and campus infrastructure. Intel highlighted multi-user desktops, AI teaching assistants and edge AI.  
-   Sources: Digit, Times Now.
+2. **Anna Nagar AI parking monitoring trial**  
+   CUMTA to pilot AI on existing cameras for 100 spaces (then expand to 2,100) to detect six violation types (double parking, footpath blocking etc.). Edge processing.  
+   Source: NYOOOZ / local reports.
 
-3. **BHASHINI expansions**  
-   Voice prescription tool expanding at AIIMS Delhi and other hospitals; earlier MoU with NIELIT for multilingual technical education.  
-   Sources: Business Standard, PIB.
+3. **IIT Madras and education AI efforts**  
+   Partnerships for AI-powered learning (UNESCO MGIEP SEL focus); Pravartak training scale-up; model schools adopting premium AI tools for personalised learning.
 
-4. **TN education tech context**  
-   Ongoing AI curriculum efforts and model school use of premium AI tools noted in prior updates; current focus remains on practical classroom deployments like BHASHINI.
+4. **National context**  
+   Digit AI-Ready Education Conclave (Delhi) stressed responsible adoption and teacher training; Kohler AI lab opened at MIT-WPU Pune; ongoing Google/Microsoft skilling programmes.
+
+5. **Infrastructure angle**  
+   TN AI vision policy linked to $1.5 trillion GDP target; focus on compute, talent and industry partnerships.
 
 ---
 
