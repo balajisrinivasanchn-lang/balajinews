@@ -1,119 +1,126 @@
 **Chennai / Tamil Nadu Condensed News Update**
-**Generated: 2026-12-11 18:07 IST**
-**Coverage: Last 12-24 hours (approx. Dec 10 afternoon – Dec 11 evening)**
+**Generated: 2026-12-12 06:15 IST**
+**Coverage: Last 12-24 hours (approx. Dec 11 afternoon – Dec 12 morning)**
 
 ---
 
 **a. Schools and Colleges** (include AI/education technology)
 
-1. **Vandalur tiger search: Schools & colleges closed on Dec 11**  
-   Chengalpattu Collector M Veerappan declared a one-day holiday for all schools and colleges in Vandalur taluk on Friday, December 11, citing student safety. The 12-year-old male tiger GFD22/T-37 escaped from the Vandalur animal rescue centre on Dec 5 and remains at large (search day 7). Tranquiliser dart fired this morning; two kumki elephants deployed; compound wall height increase ~75% complete. Zoo remains closed.  
-   Sources: DT Next, Times of India, Careerindia.  
-   https://www.dtnext.in/news/chennai/vandalur-tiger-escape-schools-colleges-to-remain-closed-on-december-11
+1. **Vandalur tiger search continues: Schools & colleges closed on Dec 12**  
+   Chengalpattu Collector M Veerappan has declared a holiday for all schools and colleges in Vandalur taluk on Saturday, December 12 (5th consecutive day / search day 8). The 12-year-old male tiger GFD22/T-37 escaped from the Vandalur animal rescue and rehabilitation centre on Dec 5 and remains at large. A tranquilliser dart was fired on Dec 11; the animal entered dense vegetation. Kumki elephants and teams continue tracking. Zoo remains closed. Madras HC clarified that “hunt” permission includes live capture.  
+   Sources: Oneindia, Dinamani, Minnambalam, The Hindu, Careerindia.  
+   https://tamil.oneindia.com/news/chennai/vandalur-taluk-schools-colleges-remains-closed-on-saturday-due-to-vandaluru-tiger-escape-852623.html
 
-2. **Former School Education Minister Anbil Mahesh Poyyamozhi granted conditional bail**  
-   Madras High Court (Justice V Lakshminarayanan) granted bail on Dec 11 in the alleged ₹100-crore/₹400-crore private schools recognition bribery case. Conditions: stay in Yanam (Puducherry) for 8 weeks, no entry into Tamil Nadu without special court permission, surrender passport, ₹10 lakh bond. Released from Puzhal prison.  
-   Sources: The Hindu, DT Next, Bar & Bench.  
-   https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-grants-conditional-bail-to-anbil-mahesh-poyyamozhi-in-400-crore-private-schools-fraud-case/article71802683.ece
+2. **Chennai Corporation special intensive cleaning in all schools on Dec 12**  
+   Greater Chennai Corporation conducting special intensive cleaning operations across all schools in its 15 zones on December 12, covering classrooms, kitchens, toilets, playgrounds and related facilities.  
+   Source: Daily Thanthi.
 
-3. **TN on course to become India’s AI capital – CII Connect 2026**  
-   Industry, government and academia at the CII conference emphasised execution of AI programmes, skills, partnerships and Tamil Nadu’s strengths in talent and manufacturing. Minister R. Kumar earlier outlined AI vision policy targeting $1.5 trillion GDP by 2036.  
-   Sources: News Today, City Air News.  
-   https://newstodaynet.com/2026/12/11/tn-on-course-to-become-indias-ai-capital-cii/
+3. **School Education Minister flags off educational tours**  
+   Minister Rajmohan flagged off buses for 3,800 government school students (Classes IX–XII) on one-day tours to archaeological sites (Keeladi, Adichanallur etc.) and higher education institutions. Cost: ₹1.14 crore. Focus on heritage and experiential learning about college opportunities.  
+   Sources: The Hindu, New Indian Express.
 
-4. **Ongoing AI education initiatives**  
-   TN SCERT training government school teachers on AI tools for content creation; model schools using premium AI (Claude, Gemini) for dashboards and remedial teaching; IIT Madras Pravartak aiming to train 10 lakh students; new Future Skills Centre (HITS + NSDC) in Chennai focusing on AI, cybersecurity.  
-   Sources: BW Education, Live Chennai, Times of India.
+4. **No-Bag Day extended to private schools from January 2027**  
+   Minister Rajmohan announced extension of the No-Bag Day initiative to all private schools to reduce academic stress and promote activity-based learning uniformly.  
+   Source: News Today.
 
-5. **Half-yearly exams and winter break**  
-   Classes 1–12 half-yearly exams scheduled 14–22 December. Schools close 24 December to 3 January 2027 (reopen 4 January). No special classes during the break.
+5. **Monitoring committee against political events on school premises**  
+   State-level monitoring committee to be formed to prevent non-academic/political activities on school premises. Shift towards assessing critical thinking over rote learning.  
+   Source: Dinamalar.
+
+6. **University of Western Australia opens Chennai campus**  
+   First foreign university campus in Tamil Nadu inaugurated. Offers UG programmes in Business Management, Computer Science, Data Science and Advanced CS (AI); PG in IT and MBA. Investment ~₹125 crore, 200+ jobs.  
+   Source: Deccan Chronicle.
+
+7. **GCC school students interact with Australian BBL cricketers**  
+   20 students from Kodambakkam zone GCC schools shared the field with Big Bash League players at Chepauk Stadium ahead of the historic BBL match in Chennai on Dec 12.  
+   Source: The Hindu.
 
 ---
 
 **b. Chennai / Tamil Nadu Politics**
 
-1. **Stalin defends DMK support for delimitation bill**  
-   In letter to cadres ahead of statewide explanatory meetings (Dec 12–13), DMK president MK Stalin said the revised bill protects TN’s 7.18% share and increases Lok Sabha seats from 39 to 59, with freeze until 2051. Criticised CM C. Joseph Vijay/TVK for silence. INDIA bloc MPs seminar on delimitation planned Dec 14 in Chennai.  
-   Sources: New Indian Express, ANI, News Today.  
+1. **Stalin defends DMK support for Delimitation Bill**  
+   MK Stalin said the bill secures a 50% increase in seats for states while protecting TN’s share at 7.18% until 2051; TN seats rise from 39 to 59. Statewide explanatory meetings underway; INDIA bloc MPs seminar on delimitation in Chennai on Dec 14.  
+   Sources: New Indian Express, ANI.  
    https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/11/stalin-defends-dmks-delimitation-stand-says-state-to-get-20-more-mps
 
-2. **AIADMK to hold annual executive committee and general council on Dec 27**  
-   Amid growing dissent after removal of posts from legislators including SP Velumani. Meeting to be presided by A Tamil Magan Hussain.  
-   Source: Hindustan Times.  
-   https://www.hindustantimes.com/india-news/aiadmk-to-hold-annual-executive-committee-general-council-meeting-on-dec-27-amid-growing-dissent-101796967721875.html
+2. **AIADMK annual meetings on Dec 27 amid dissent**  
+   Executive committee and general council meeting scheduled in Chennai. Comes after removal of posts from legislators including SP Velumani.  
+   Source: Hindustan Times.
 
-3. **Madras HC dismisses PIL against new Secretariat complex at Pattinapakkam**  
-   Dismissed as withdrawn; petition challenged in-principle approval for Assembly-cum-Secretariat on 25.55 acres at Foreshore Estate, citing CRZ and fishermen livelihood. Court said too preliminary.  
-   Source: The Hindu.  
-   https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-dismisses-as-withdrawn-pil-against-tamil-nadu-new-assembly-secretariat-complex-at-pattinapakkam/article71802842.ece
-
-4. **TN govt approves digital platforms for public participation**  
-   ‘Vetri Tamil Nadu’ and ‘Makkal Arangam’ (People’s Forum) to allow citizens to submit demands; proposals with 5 lakh signatures eligible for Assembly discussion. ₹2 crore allocation; three-phase rollout over 300 days.  
-   Source: Punjab Kesari / IANS.
-
-5. **CMDA approves 40 land-use change applications**  
-   At 290th meeting chaired by Housing Minister B. Rajkumar; also disposed administrative files. Minister inspected Outer Ring Road parcels and MTC bus depot.  
+3. **Madras HC dismisses PIL against new Secretariat complex**  
+   PIL challenging in-principle approval for Assembly-cum-Secretariat at Pattinapakkam (Foreshore Estate) withdrawn as premature; statutory approvals still pending.  
    Source: The Hindu.
 
-6. **Tributes to Subramania Bharati on 144th birth anniversary**  
-   CM C. Joseph Vijay and MK Stalin paid tributes; emphasis on women’s education and social equality.  
-   Source: News Today.
+4. **CMDA approves 40 land-use change applications**  
+   At 290th meeting chaired by Housing Minister B. Rajkumar. Minister inspected Outer Ring Road development proposals and MTC bus depot.  
+   Source: The Hindu.
+
+5. **Digital platforms for public participation approved**  
+   ‘Vetri Tamil Nadu’ and ‘Makkal Arangam’ to enable citizens to submit demands; proposals with 5 lakh signatures eligible for Assembly discussion. Three-phase rollout over ~300 days.  
+   Source: The Hans India.
+
+6. **TN AI capital push at CII Connect 2026**  
+   State has allocated ₹1,860 crore for AI projects, created a dedicated AI ministry, and opened 54 government use cases for start-ups. Focus on converting IT talent pool into AI talent.  
+   Source: MediaBrief.
 
 ---
 
 **c. Weather in India / Chennai**
 
-1. **Chennai partly cloudy, dry and mild**  
-   Current conditions (evening): ~27°C, partly cloudy, humidity ~68%, light winds. Day high ~30°C, night low ~23°C. No precipitation expected today.  
-   Sources: Live forecast data, IMD.
+1. **Chennai dry and partly cloudy on Dec 12**  
+   Current conditions: ~23°C, mostly cloudy to partly cloudy, high humidity (~90%), light winds. Day maximum expected around 30–31°C, minimum ~23°C. No precipitation expected today.  
+   Sources: Live weather data, IMD district forecasts.
 
-2. **No significant rain alerts for Chennai/TN**  
-   Mainly dry weather forecast for next few days. Older cyclone Kaani concerns largely past; no major impact on Tamil Nadu coast expected at present. Fishermen advised to check IMD bulletins.
+2. **Mainly dry forecast for Chennai and surrounding districts**  
+   IMD indicates dry conditions for Chennai, Chengalpattu, Tiruvallur and Kancheepuram over the next few days. Some light to moderate rain possible in southern Tamil Nadu from Dec 13–16.  
+   Northeast monsoon deficit in Chennai has widened to ~42%.
 
-3. **School holidays not weather-related**  
-   Current closures limited to Vandalur taluk due to tiger search, not rain.
+3. **No rain-related school holidays currently**  
+   Closures limited to Vandalur taluk due to the tiger search operation, not weather.
 
 ---
 
 **d. Current / trending on X and high-readership social platforms**
 
-1. **Vandalur tiger escape and school holidays**  
-   Dominant local topic – search updates, kumki elephants, wall work, and holiday announcements. High engagement from news accounts.  
-   Example: DT Next and local media posts.
+1. **Rajinikanth’s 76th birthday (#HBDSuperstarRajinikanth / #HappyBirthdayThalaivaa)**  
+   Superstar turns 76 on December 12. Fans organising events, film re-releases, cycle rides; makers of upcoming film *Dharman* released special posters. Actor reportedly celebrating outside Chennai. Strongly trending in Chennai and India.  
+   Sources: trends24, X trends, Outlook, The Hindu.
 
-2. **Delimitation bill and Stalin’s defence**  
-   Discussions on DMK support, seat increase to 59, and criticism of TVK/Vijay silence. Statewide meetings planned.
+2. **Vandalur tiger escape and school holidays**  
+   Continued high local engagement on search updates, tranquiliser attempts, kumki elephants, and repeated holiday announcements for Vandalur taluk.
 
-3. **Anbil Mahesh bail**  
-   Rapid coverage of conditional bail and restrictions (stay in Yanam).
+3. **Delimitation bill discussions**  
+   Ongoing conversations around Stalin’s defence, seat increases, and planned INDIA bloc seminar on Dec 14.
 
-4. **India-wide / other trends**  
-   #CMKamalYojana, Netanyahu/Israel related, chess (Gukesh/Harmanpreet Kaur mentions), entertainment hashtags. Chennai trends include local politics and civic issues.  
-   Sources: trends24.in, Endless.
+4. **Other India trends**  
+   Astra (AI-related), #HBDSidharthShukla, Punch (celebrity monkey), political hashtags, Bigg Boss Tamil discussions. Chennai-specific: local politics, civic issues, BBL cricket at Chepauk.
 
-5. **CM Vijay Norway visit echoes**  
-   Continued mentions of Nobel-related events alongside local governance questions.
+5. **BBL cricket in Chennai**  
+   Historic Big Bash League match scheduled at Chepauk; school student interactions and related buzz on social media.
 
 ---
 
 **e. AI-related and Technology news** (India focus, education, infrastructure)
 
-1. **CII Connect 2026: TN as India’s AI capital**  
-   Emphasis on converting IT talent to AI talent, execution of programmes, dedicated AI ministry, ₹1,860 crore allocation, 54 government use cases. Strong manufacturing + talent base highlighted.  
-   Sources: News Today, City Air News.
+1. **Tamil Nadu’s ₹1,860 crore AI push and dedicated ministry**  
+   At CII Connect 2026, officials highlighted allocation, 54 government use cases open to start-ups, and goal to become India’s AI capital leveraging large engineering talent pool.  
+   Source: MediaBrief.
 
-2. **Anna Nagar AI parking monitoring trial**  
-   CUMTA to pilot AI on existing cameras for 100 spaces (then expand to 2,100) to detect six violation types (double parking, footpath blocking etc.). Edge processing.  
-   Source: NYOOOZ / local reports.
+2. **University of Western Australia Chennai campus includes AI programmes**  
+   First foreign university in TN offers Advanced Computer Science (Artificial Intelligence) among other courses. Strengthens international collaboration.  
+   Source: Deccan Chronicle.
 
-3. **IIT Madras and education AI efforts**  
-   Partnerships for AI-powered learning (UNESCO MGIEP SEL focus); Pravartak training scale-up; model schools adopting premium AI tools for personalised learning.
+3. **NCERT requires disclosure of AI use in learning content**  
+   Agencies developing digital learning resources for schools must disclose AI use, ensure human review, and hand over project-specific prompts and workflows.  
+   Source: ThePrint.
 
-4. **National context**  
-   Digit AI-Ready Education Conclave (Delhi) stressed responsible adoption and teacher training; Kohler AI lab opened at MIT-WPU Pune; ongoing Google/Microsoft skilling programmes.
+4. **Kohler opens first AI research lab in India at MIT-WPU Pune**  
+   Industry-academia partnership focused on computer vision, generative AI, VR/AR for product design and manufacturing.  
+   Sources: Express Computer, The Machine Maker.
 
-5. **Infrastructure angle**  
-   TN AI vision policy linked to $1.5 trillion GDP target; focus on compute, talent and industry partnerships.
+5. **Broader education AI skilling efforts**  
+   Ongoing national programmes including Microsoft Elevate for Educators, Google initiatives, and conclaves stressing responsible AI adoption, teacher training and campus infrastructure.
 
 ---
 
