@@ -1,120 +1,130 @@
 **Chennai / Tamil Nadu Condensed News Update**
-**Generated: 2026-12-13 18:07 IST**
-**Coverage: Last 12-24 hours (approx. Dec 12 evening – Dec 13 evening)**
+**Generated: 2026-12-14 06:11 IST**
+**Coverage: Last 12-24 hours (approx. Dec 13 evening – Dec 14 morning)**
 
 ---
 
 **a. Schools and Colleges** (include AI/education technology)
 
-1. **Vandalur schools and colleges to reopen from Monday after tiger recapture**  
-   Chengalpattu District Collector Veerappan announced on Sunday that schools and colleges in Vandalur taluk will function as usual starting Monday (Dec 14). Restrictions lifted after the escaped tiger T-37 was tranquillised and captured early Sunday morning after a nine-day search. Vandalur-Kelambakkam road reopened.  
-   Sources: Dinamani, Madhyamam, DT Next.  
-   https://www.dinamani.com/tamilnadu/2026/Dec/13/schools-and-colleges-in-vandalur-will-function-as-usual
+1. **Half-yearly exams underway from Dec 14; 11-day vacation from Dec 24**  
+   Examinations for Classes 1-12 run from December 14 to 22. Schools open on Dec 23; vacation Dec 24 to January 3/4, 2027. No special classes during the break. Schools in Vandalur reopened after tiger recapture.  
+   Sources: DT Next, Live Chennai, Spirit of Chennai.  
+   https://www.dtnext.in/news/tamilnadu/tamil-nadu-schools-to-remain-closed-for-11-days-after-half-yearly-exams-from-december-14
 
-2. **Half-yearly exams start Dec 14; 11-day vacation from Dec 24**  
-   Half-yearly examinations for Classes 1-12 run from December 14 to 22. Schools remain open on Dec 23; vacation from Dec 24 to January 3/4, 2027. No special classes during the break.  
-   Sources: DT Next, Spirit of Chennai, Live Chennai.
+2. **TN model schools using premium AI tools like Claude and Gemini**  
+   Headmasters investing up to ₹1 lakh on annual subscriptions for dashboards tracking student performance and remedial teaching. Tablets for after-class assessments. Pilot at Saidapet CoAE.  
+   Source: Times of India.  
+   https://timesofindia.indiatimes.com/city/chennai/model-schools-turn-to-premium-ai-models-to-teach-students-better/articleshow/135839670.cms
 
-3. **GCC clears 45 metric tonnes of waste from 417 corporation schools**  
-   During a special cleanliness drive on Dec 12 across 15 zones, 40 MT garbage and 5 MT C&D waste removed from schools, mid-day meal centres and related facilities. 669 shops fined Rs 6.69 lakh for poor waste segregation.  
-   Source: DT Next.  
-   https://www.dtnext.in/news/chennai/45-metric-tonne-waste-cleared-from-417-chennai-corporation-schools-669-shops-fined-for-poor-waste-segregation
+3. **New Future Skills Centre in Chennai focusing on AI and industry training**  
+   Hindustan Institute of Technology and Science launching HCFS with NSDC and Ethnotech Academy for AI, cybersecurity, cloud, data analytics, robotics etc. Announced around Dec 13.  
+   Source: BW Education.  
+   https://www.bweducation.com/article/new-future-skills-centre-to-focus-on-ai-cybersecurity-industry-training-609911
 
-4. **Clarke School for the Deaf receives Tamil Nadu Best NGO Award**  
-   The Mylapore school won the 2026 Best NGO Award in the PwD category for skill development and employment (nearly 70% placement rate). Sign language choir to perform at Margazhi Matram.  
-   Source: The Hindu.
+4. **University of Western Australia campus in Chennai for AI and Data Science courses**  
+   First foreign university campus in TN at Velachery, offering UG/PG in AI, CS, Data Science, Management. Inaugurated by Industries Minister.  
+   Source: Dinamalar.  
+   https://www.dinamalar.com/news/kalvimalar-news-en/oz-varsity-campus-in-chennai-to-offer-global-courses-in-ai-data-science-and-management/62727
 
-5. **Ongoing AI tools in TN model schools and teacher training**  
-   Model schools continue using premium AI platforms (Claude, Gemini) for dashboards and remedial teaching. SCERT training teachers on AI/ICT tools including simulations and prompt engineering. IIT Madras EduReach supports digital learning in low-infrastructure schools.  
-   Sources: Times of India, BW Education.
+5. **Draft AI syllabus for Classes 9-10 under TNSPARK**  
+   Covers Python, ML, generative AI, LLMs, digital literacy. From guided in Class 9 to independent in Class 10. Feedback ongoing.  
+   Source: Careers360.  
+   https://news.careers360.com/tamil-nadu-draft-ai-syllabus-class-9-10-school-tnspark-machine-learning-python-coding-course-digital-literacy-tool-cybersecurity
+
+6. **SCERT training teachers on AI and ICT tools**  
+   Training for PG teachers in Physics, Chemistry, Maths on creating animated videos, simulations, quizzes using AI tools.  
+   Sources: BW Education, TOI.
 
 ---
 
 **b. Chennai / Tamil Nadu Politics**
 
-1. **Escaped Vandalur tiger recaptured after nine-day hunt; inquiry ordered**  
-   Male tiger T-37 tranquillised at ~4:31 AM and caged by ~5:18 AM on Sunday. Roads reopened, schools to resume. Forest Minister ordered probe into escape; security upgrades planned. Public and stakeholders welcomed the safe capture.  
-   Sources: DT Next, Madhyamam, NewKerala.  
-   https://madhyamamonline.com/india/vandalur-tiger-back-in-custody-after-nine-day-hunt-roads-schools-to-reopen-1581457
+1. **INDIA bloc seminar on delimitation today in Chennai**  
+   'What Happened in Parliament' at Kamarajar Arangam, Teynampet, 10 AM. Led by TNCC president Manickam Tagore. Participants: CPM, CPI, VCK, IUML, MDMK leaders. To flag risks to TN representation.  
+   Source: DT Next.  
+   https://www.dtnext.in/news/tamilnadu/indias-d-ebate-on-december-14-to-flag-tamil-nadus-risk
 
-2. **Effigies of Udhayanidhi Stalin hung near Anna Arivalayam and other Chennai locations**  
-   Effigies found hanging near DMK headquarters, Murasoli office and statues of Periyar, Annadurai and Karunanidhi. Police launched probe. Incident amid delimitation debate; DMK seeks investigation.  
-   Sources: News18, DT Next.  
+2. **DMK defends support for Delimitation Bill: seats from 39 to 59**  
+   Stalin: "For us, Tamil Nadu is first." Udhayanidhi reiterates benefit. Statewide meetings held. Congress/Rahul Gandhi criticise as betrayal.  
+   Sources: TOI, India Today, News18.  
+   https://timesofindia.indiatimes.com/city/chennai/for-us-tamil-nadu-is-first-stalin/articleshow/136688385.cms
+
+3. **Effigies of Udhayanidhi Stalin hung in Chennai**  
+   Near Anna Arivalayam, Murasoli office, statues of Periyar etc. Police probe. Amid delimitation row.  
+   Source: News18.  
    https://www.news18.com/india/udhayanidhi-stalin-effigies-found-hanging-chennai-ws-l-10464743.html
 
-3. **Rahul Gandhi criticises delimitation as attack on 'soul of Tamils'; DMK defends support**  
-   Rahul Gandhi said delimitation seeks to crush Tamil rights and that DMK's support betrays Tamil people. He shared views in Dina Thanthi. DMK (Stalin) maintains the revised bill protects TN's share (39 to 59 seats, freeze until 2051). Statewide meetings continue. Protests reported in Chennai.  
-   Sources: DT Next, India Today, X posts.  
-   https://www.dtnext.in/
+4. **Kolathur by-election in focus**  
+   Seat vacated after death of TVK MLA V.S. Babu who defeated Stalin in 2026. Discussions on DMK prospects in changed landscape.  
+   Source: National Herald.  
+   https://www.nationalheraldindia.com/politics/kolathur-assembly-by-election-mk-stalin-dmk-congress
 
-4. **CM C. Joseph Vijay returns to Chennai after Nobel Peace Prize ceremony in Oslo**  
-   Tamil Nadu CM returned Sunday after attending the ceremony and congratulating laureate Navanethem Pillay. Second overseas trip since assuming office.  
-   Sources: DT Next, NewKerala.
-
-5. **TN government amends panchayat poll rules to include EVMs**  
-   Rules updated to allow electronic voting machines in local body elections.  
-   Source: DT Next.
+5. **Vandalur tiger T-37 recaptured; schools/roads reopened**  
+   After 8-9 day hunt. To remain in rehab for life, no public display. Inquiry into escape.  
+   Sources: Multiple, DT Next, India Today.
 
 ---
 
 **c. Weather in India / Chennai**
 
-1. **Chennai mostly cloudy and dry on December 13**  
-   Current conditions: ~27°C, mostly cloudy, humidity ~72%, light winds (easterly ~10 km/h). Day high ~30°C, low ~23°C. No precipitation expected.  
-   Sources: Weather data, IMD.
+1. **Chennai: Dry, mostly cloudy, 23-31°C**  
+   Current ~23°C, high humidity, light winds. Partly to mostly cloudy. No rain expected today. High ~31°C, low ~23°C.  
+   Sources: IMD, weather data.
 
-2. **Isolated light rain possible in southern coastal districts**  
-   IMD: Largely dry for most of Tamil Nadu. Light rain at isolated places in southern coastal districts (Tenkasi to Kanyakumari) on Dec 13-14. Cyclone Kaani continues to weaken after crossing Maldives. Rough seas warning for fishermen in some areas.  
-   Sources: Asianet, Oneindia, IMD Chennai.  
-   https://newsable.asianetnews.com/india/chennai-weather-latest-update-cyclone-kaani-weakens-further-tamil-nadu-receive-light-rain-articleshow-axqlx6v
+2. **Isolated moderate rain possible in southern TN**  
+   Tenkasi, Thoothukudi, Tirunelveli, Kanyakumari: light to moderate at isolated places Dec 13-15. Rest of state dry. Cyclone Kaani weakening.  
+   Sources: IMD Chennai, Oneindia, Asianet.  
+   https://tamil.oneindia.com/weather/chennai-weather-centre-warns-of-moderate-rain-in-four-districts-from-tenkasi-to-kanyakumari-853049.html
 
-3. **No rain-related school holidays; dry outlook continues**  
-   North TN including Chennai, Chengalpattu, Tiruvallur expected to remain dry. Early morning mist possible in some interior areas. Northeast monsoon deficit persists.
+3. **No rain alerts for Chennai or north TN**  
+   Dry outlook continues. Early morning mist possible in interiors.
 
 ---
 
 **d. Current / trending on X and high-readership social platforms**
 
-1. **Delimitation debate and Rahul Gandhi's Tamil Nadu remarks**  
-   High engagement on Rahul Gandhi's posts criticising delimitation and DMK's position. Discussions on seat shares, federalism and southern states' representation. Stalin's defence and public meetings also circulating.  
-   Sources: X posts by Rahul Gandhi and others.
+1. **#VandalurTiger / #T37Tiger: Tiger recapture**  
+   High local engagement on successful capture, relief for residents, school reopening.  
+   Sources: trends24, X.
 
-2. **Udhayanidhi effigies and related political tension**  
-   Images and reports of effigies near key DMK locations widely shared amid the delimitation row.
+2. **Delimitation debate and INDIA seminar**  
+   Posts on Stalin's defence, Udhayanidhi effigies, Congress criticism circulating widely.
 
-3. **Vandalur tiger recapture**  
-   Relief and updates on the successful capture, road reopening and school resumption trending locally.
+3. **Cricket: #INDvSL and related**  
+   India vs Sri Lanka series discussions, players like Siraj, Kohli, Gill, Gambhir trending.
 
-4. **CM Vijay's return from Oslo**  
-   Coverage of the Nobel ceremony visit and return to Chennai.
+4. **Football: Premier League matches**  
+   Maguire, Dalot, Zirkzee, Crystal Palace vs Man Utd related trends.
 
-5. **Weather and low-pressure updates**  
-   Mentions of possible new low-pressure area around Dec 19 and rain prospects in delta regions.
+5. **KING TRAILER DAY and entertainment**  
+   Movie/trailer related trends.
+
+6. **#GeminidsMeteorShower**  
+   Astronomy interest.
 
 ---
 
 **e. AI-related and Technology news** (India focus, education, infrastructure)
 
-1. **Anthropic to set up Applied Frontier AI Lab in India by early 2027**  
-   Small team of local engineers to work with government agencies, research institutions and non-profits on public-benefit applications (citizen services, cybersecurity, multilingual tools for health, farming, education). Builds on existing MeitY/NeGD/CERT-In collaborations.  
-   Sources: BW Disrupt, Deccan Herald, The Hindu.  
-   https://www.bwdisrupt.com/article/anthropic-to-set-up-applied-frontier-ai-lab-in-india-by-early-2027-636516
+1. **Kohler opens first AI lab in India at MIT-WPU Pune**  
+   115 sqm lab with Nvidia H200 servers, RTX 5080. Focus on industry-academia collaboration for product design, manufacturing, customer service using gen AI, CV, VR/AR, agentic AI. Inaugurated Dec 10.  
+   Source: TOI, Express Computer.  
+   https://timesofindia.indiatimes.com/technology/tech-news/kohler-opens-first-ai-lab-in-india-at-mit-wpu-pune-to-drive-industry-academia-ai-eesearch/articleshow/136708229.cms
 
-2. **OpenAI agrees in principle on Telangana partnership**  
-   After CTO Uday Ruddarraju met CM Revanth Reddy, sides to explore Global AI Centre of Excellence at AI City (Bharat Future City), major investment roadmap for AI computing/data centres, digital security suite, and AI (including ChatGPT) in governance and welfare schemes. Next formal meeting planned at Davos.  
-   Sources: Economic Times, The Hindu, Elets.  
-   https://m.economictimes.com/tech/artificial-intelligence/openai-to-finalise-massive-investment-roadmap-for-telangana/articleshow/136698645.cms
+2. **TN AI capital agenda and investments**  
+   ₹1,860 crore for AI projects, dedicated AI ministry, 54 govt use cases. CII Connect 2026 discussions on skills, semiconductors.  
+   Source: MediaBrief.
 
-3. **MeitY draft AI regulation framework under discussion**  
-   Consultation paper outlines principles for future AI law; firms cannot simply blame AI for harm. IndiaAI Safety Institute role expanded. Feedback process ongoing; final version expected soon.  
-   Sources: Elets, related reports.
+3. **Revature AI education summit in Chennai**  
+   Aims to make India global hub for AI engineers. Report unveiled.  
+   Source: Live Chennai.
 
-4. **Salesforce's Arundhati Bhattacharya on AI guardrails**  
-   Clear guardrails build confidence for scaling AI in regulated sectors (banking, healthcare). Agentic AI could add hundreds of billions to India's GDP by 2035.  
-   Source: Economic Times.
+4. **IIT Madras Bodhan AI to train 1 million teachers by 2027**  
+   AI Literacy for Teachers initiative.  
+   Source: BW Education.
 
-5. **Broader India AI infrastructure momentum**  
-   India AI Impact Summit secured large infrastructure investment pledges. Ongoing IndiaAI Mission support for indigenous models, data centres and skilling. Voice-first, multilingual adoption highlighted for India.
+5. **Broader India AI skilling and infrastructure**  
+   Ongoing momentum from India AI Impact Summit pledges, Microsoft Elevate for Educators, Google initiatives.
 
 ---
 
