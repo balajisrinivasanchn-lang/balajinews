@@ -1,134 +1,118 @@
 **Chennai / Tamil Nadu Condensed News Update**
-**Generated: 2026-12-14 18:07 IST**
-**Coverage: Last 12-24 hours (approx. Dec 13 evening – Dec 14 evening)**
+**Generated: 2026-12-15 06:15 IST**
+**Coverage: Last 12-24 hours (approx. Dec 14 morning – Dec 15 early morning)**
 
 ---
 
 **a. Schools and Colleges** (include AI/education technology)
 
-1. **Half-yearly exams start Dec 14; 11-day vacation from Dec 24**  
-   Classes 1-12 exams run Dec 14-22 (staggered timings). Schools open Dec 23; vacation Dec 24 to Jan 3, 2027; reopen Jan 4. No special classes allowed.  
-   Sources: DT Next, Live Chennai.  
+1. **Half-yearly exams underway; 11-day holidays from Dec 24**  
+   Classes 1-12 exams running Dec 14-22 (Classes 1-2 start Dec 15). Dec 23 working day. Vacation Dec 24 to Jan 3, 2027; reopen Jan 4. No special classes.  
+   Sources: DT Next, Oneindia, Live Chennai.  
    https://www.dtnext.in/news/tamilnadu/tamil-nadu-schools-to-remain-closed-for-11-days-after-half-yearly-exams-from-december-14
 
-2. **Vandalur schools/colleges & zoo reopen after tiger recapture**  
-   Institutions in Vandalur/Kelambakkam reopened Monday after week-long closure. Traffic restored on Vandalur-Kelambakkam Road. Students attending half-yearly exams.  
-   Sources: DT Next, New Indian Express.  
-   https://www.dtnext.in/news/chennai/vandalur-schools-colleges-zoo-reopen-after-tiger-is-captured
+2. **Vandalur & Kelambakkam schools/colleges reopen after tiger recapture**  
+   Normal operations resumed from Dec 14 after escaped tiger T-37 was safely captured. Traffic restored on Vandalur-Kelambakkam Road.  
+   Sources: Live Chennai, News Today.  
+   https://www.livechennai.com/detailnews.asp?catid=2&newsid=85550
 
-3. **New Future Skills Centre in Chennai for AI & industry training**  
-   Hindustan Institute of Technology and Science launching HCFS with NSDC and Ethnotech Academy. Focus on AI/ML, cybersecurity, cloud, data analytics, robotics, IoT.  
-   Source: BW Education.  
-   https://www.bweducation.com/article/new-future-skills-centre-to-focus-on-ai-cybersecurity-industry-training-609911
+3. **GCC clears 45 tonnes garbage from 417 corporation schools**  
+   Single-day drive on Dec 12 removed 40 tonnes garbage + 5 tonnes debris. Part of 40-day inspection that fined 669 shops.  
+   Source: Spirit of Chennai.  
+   https://spiritofchennai.com/gcc-417-schools-45-tonnes-669-shops-fined/
 
-4. **University of Western Australia campus opens in Chennai**  
-   First foreign university campus in TN (Velachery). Offers UG/PG programmes in AI, Data Science, Computer Science, Business. Inaugurated by Industries Minister.  
-   Source: Dinamalar.  
-   https://www.dinamalar.com/news/kalvimalar-news-en/oz-varsity-campus-in-chennai-to-offer-global-courses-in-ai-data-science-and-management/62727
+4. **Samsung-Intel launch free AI microlearning for Galaxy Book users**  
+   Nine beginner courses (Responsible AI, GenAI, etc.) in English + 23 Indian languages. Joint certificates. Accessible via Samsung.com Galaxy Book pages.  
+   Sources: Samsung Newsroom, TOI.  
+   https://news.samsung.com/in/samsung-india-and-intel-india-collaborate-to-empower-indian-youth-with-ai-skills-through-galaxy-book
 
-5. **TN model schools using premium AI tools (Claude, Gemini)**  
-   Headmasters spending up to ₹1 lakh/year on subscriptions for performance dashboards, remedial teaching, and question generation. Pilot at Saidapet CoAE; tablets for assessments.  
-   Source: Times of India.  
-   https://timesofindia.indiatimes.com/city/chennai/model-schools-turn-to-premium-ai-models-to-teach-students-better/articleshow/135839670.cms
-
-6. **Draft AI syllabus for Classes 9-10 under TNSPARK**  
-   Covers Python, ML, generative AI, LLMs, digital literacy, coding. Progresses from guided (Class 9) to independent application (Class 10). Project-based assessment.  
-   Source: Careers360.  
-   https://news.careers360.com/tamil-nadu-draft-ai-syllabus-class-9-10-school-tnspark-machine-learning-python-coding-course-digital-literacy-tool-cybersecurity
+5. **Intel & BHASHINI bring offline multilingual AI to classrooms**  
+   Real-time transcription/translation on AI PCs without internet, aiding regional-language students.  
+   Source: 91mobiles.  
+   https://www.91mobiles.com/updates/intel-and-bhashini-bring-offline-multilingual-ai-to-classrooms-across-india/
 
 ---
 
 **b. Chennai / Tamil Nadu Politics**
 
-1. **Udhayanidhi Stalin effigies hung across Chennai; DMK-Congress rift deepens**  
-   Effigies found early Sunday near Anna Arivalayam, Murasoli office, Periyar/Annadurai statues. Linked to delimitation bill support. DMK cadres protested statewide; >118 detained. Udhayanidhi urged cadres to stop protests Monday.  
-   Sources: The News Minute, New Indian Express, ANI.  
+1. **Udhayanidhi effigies hung in Chennai; DMK-Congress tensions escalate**  
+   Effigies found early Dec 14 near Anna Arivalayam, Murasoli, Periyar/Annadurai statues. Linked to delimitation bill. DMK cadres protested statewide; >118 detained. Udhayanidhi asked cadres to stop, called it “free PR”.  
+   Sources: The News Minute, New Indian Express.  
    https://www.thenewsminute.com/tamil-nadu/udhayanidhi-effigies-found-hanging-across-chennai-dmk-cadres-protest
 
-2. **Udhayanidhi calls off protests, questions Congress role**  
-   Said Congress lacked manpower for the act and it amounted to “free PR.” DMK spokesperson Saravanan also urged against counter-protests.  
-   Sources: New Indian Express, ANI.  
-   https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/14/udhayanidhi-asks-dmk-cadres-to-end-protests-over-effigies-takes-dig-at-congress-over-lack-of-manpower
+2. **TNCC chief Manickam Tagore accuses DMK of abetting BJP horse-trading on delimitation**  
+   Alleges 66 MPs flipped after money/CBI/ED pressure. INDIA bloc seminar held in Chennai; TVK (ruling) skipped it. AIADMK mocked empty chairs.  
+   Sources: DT Next, The Week.  
+   https://www.dtnext.in/news/tamilnadu/dmk-abetted-bjps-horse-trading-to-secure-bill-support-tncc-chief-manickam-tagore
 
-3. **Delimitation row continues; INDIA bloc seminar in Chennai**  
-   DMK defends support (TN seats 39→59, freeze till 2051). Congress/Rahul Gandhi call it betrayal. Seminar held today on implications for southern states.  
-   Sources: Multiple (New Indian Express, News Today).
+3. **DMK defends delimitation support**  
+   Claims TN seats rise 39→59 with freeze till 2051. Congress/Rahul Gandhi call it betrayal of southern states.  
+   Sources: Multiple reports.
 
-4. **Vandalur tiger T-37 recaptured; CM Vijay lauds forest team**  
-   12-year-old male captured alive Sunday after 8-9 day operation. To remain in rehab centre for life (no zoo display). Inquiry ordered.  
-   Sources: DT Next, New Indian Express.
-
-5. **Chennai Corporation seizes 323 stray cattle**  
-   Fines of ₹10.30 lakh collected in a month; 2,128 animals seized since Jan 1.  
-   Source: NewKerala.
+4. **Normalcy returns after Vandalur tiger recapture**  
+   CM and officials lauded forest team. Tiger healthy under observation at rehab centre.  
+   Sources: News Today, DT Next.
 
 ---
 
 **c. Weather in India / Chennai**
 
-1. **Chennai: Dry, mostly cloudy, ~28°C**  
-   Current conditions cloudy/mostly cloudy, no rain, high humidity. Max ~30-31°C, min ~21-24°C. No warnings.  
+1. **Chennai: Mostly cloudy, ~25-31°C, very low rain chance**  
+   Current ~25°C, high humidity, partly to mostly cloudy. Max ~31°C, min ~25°C. Isolated light rain possible later; no warnings.  
    Sources: IMD Chennai, weather data.
 
-2. **Isolated light/moderate rain possible in southern TN**  
-   Tenkasi, Thoothukudi, Tirunelveli, Kanyakumari and some delta/western areas may see light showers Dec 14-15. Northern TN (including Chennai) largely dry. No heavy rain alerts.  
-   Sources: IMD RMC Chennai, Asianet, Oneindia.  
+2. **Isolated moderate rain likely in southern districts**  
+   Tenkasi, Thoothukudi, Tirunelveli, Kanyakumari may see moderate showers at isolated places Dec 15. North TN (Chennai) largely dry.  
+   Sources: IMD RMC Chennai, Asianet.  
    https://newsable.asianetnews.com/india/chennai-weather-latest-update-rain-alert-in-4-districts-will-chennai-receive-rain-today-articleshow-57rigzt
 
-3. **Dry outlook continues for north TN**  
-   Partly to mostly cloudy skies expected. Early morning mist possible in interiors/Western Ghats.
+3. **Dry outlook continues across most of Tamil Nadu**  
+   Rainfall activity expected to decrease further. Partly cloudy skies, early morning mist possible in interiors.
 
 ---
 
 **d. Current / trending on X and high-readership social platforms**
 
-1. **WhatsApp / #Meta / Instagram outage**  
-   Major disruption Monday morning affecting WhatsApp (media/sending issues), Instagram, Facebook. Thousands of reports on Downdetector. Meta said technical issue resolved later. Highly trending across India.  
-   Sources: India Today, The Hindu, Downdetector.
+1. **IndiGo Azure outage fallout continues discussion**  
+   Global Microsoft Azure Storage outage cancelled ~287 IndiGo flights (38 at Chennai). ~51,000 passengers affected. Systems restored; operations stabilising.  
+   Sources: The Hindu, Indian Express.  
+   https://www.thehindu.com/news/cities/chennai/microsoft-azure-global-outage-38-indigo-flights-cancelled-at-chennai-airport/article71812721.ece
 
-2. **#VijaySankalpSammelan and related political trends**  
-   Local engagement around Vijay/TVK and political events.
+2. **#VandalurTiger / school reopening**  
+   Strong local conversation on successful capture and return to normalcy.
 
-3. **#Rishikesh4Ayodhya / HBD Rishikesh Upadhyay**  
-   National trending topics.
+3. **Delimitation & DMK-Congress rift**  
+   Ongoing posts on effigies, protests, and alliance friction.
 
-4. **#VandalurTiger / tiger recapture**  
-   Strong local discussion on successful capture, school reopening, and relief.
+4. **#KingTrailer and entertainment trends**  
+   Movie-related topics among top trends in India.
 
-5. **Delimitation & effigy controversy**  
-   Widespread posts on DMK-Congress tensions, Udhayanidhi’s appeal, and alliance friction.
-
-6. **#KingTrailer and entertainment**  
-   Movie-related trends.
+5. **WhatsApp / Meta-related mentions**  
+   Residual discussion around earlier outages and platform issues.
 
 ---
 
 **e. AI-related and Technology news** (India focus, education, infrastructure)
 
-1. **ElevenLabs opens first India office in Bengaluru**  
-   Voice AI firm signs second MoU with Karnataka to support 1,000 startups. Expanding Indian language coverage (plans for all 22 scheduled languages). Strong growth in agent minutes.  
-   Sources: Business Standard, Economic Times.  
-   https://www.business-standard.com/companies/news/elevenlabs-opens-first-india-office-in-bengaluru-to-deepen-ai-presence-126121400756_1.html
+1. **Samsung-Intel AI microlearning hub for Indian youth**  
+   Nine free beginner courses + certificates on Galaxy Book AI PCs. Covers Responsible AI, GenAI, AI for sports/space/entrepreneurship. Available in 24 languages.  
+   Sources: Samsung Newsroom India, TOI.  
+   https://news.samsung.com/in/samsung-india-and-intel-india-collaborate-to-empower-indian-youth-with-ai-skills-through-galaxy-book
 
-2. **IIT Madras Bodhan AI to train 1 million teachers by 2027**  
-   AI Literacy for Teachers initiative for classroom use (lesson planning, assessments, multilingual support).  
-   Source: BW Education.  
-   https://www.bweducation.com/article/iit-madras-incubated-bodhan-ai-to-train-1-million-teachers-by-2027-606000
+2. **Intel + BHASHINI: Offline multilingual AI for classrooms**  
+   Local AI models enable real-time lecture translation/transcription without internet on Core Ultra PCs. Targets rural/semi-urban schools.  
+   Source: 91mobiles.
 
-3. **Kohler opens first AI lab in India at MIT-WPU Pune**  
-   Industry-academia lab with Nvidia servers for gen AI, computer vision, VR/AR, agentic AI in product design and manufacturing.  
-   Source: Times of India.
+3. **Microsoft Azure global outage hits Indian aviation & services**  
+   Storage fault affected multiple regions. Major impact on IndiGo operations; other cloud-dependent services also disrupted. Microsoft restored services.  
+   Sources: The Hindu, Microsoft status reports.
 
-4. **TN AI capital push (₹1,860 crore)**  
-   Dedicated AI ministry, government use cases, skilling for AI-compatible workforce. Discussed at CII Connect 2026.  
-   Source: MediaBrief.
+4. **Govt school students gain AI access via EDUBOT platform (Telangana example)**  
+   AI learning robot with curriculum-aligned content, coding, data science for Classes 6-9. Supports teachers.  
+   Source: The Hindu.
 
-5. **Revature hosts AI education summit in Chennai**  
-   Focus on preparing AI-ready engineering talent; report “Engineering India’s Next Engineer” unveiled.  
-   Source: Live Chennai.
-
-6. **Microsoft Elevate for Educators & broader skilling**  
-   Programme targeting 2 million teachers in AI skills by 2030; India first in Asia. Ongoing India AI infrastructure momentum.
+5. **Ongoing India AI skilling momentum**  
+   Multiple initiatives (Google, IIT Madras, state governments) expanding teacher training and student tools.
 
 ---
 
