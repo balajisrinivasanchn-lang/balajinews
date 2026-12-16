@@ -1,120 +1,109 @@
 **Chennai / Tamil Nadu Condensed News Update**
-**Generated: 2026-12-16 06:11 IST**
-**Coverage: Last 12-24 hours (approx. Dec 15 evening – Dec 16 morning)**
+**Generated: 2026-12-16 18:15 IST**
+**Coverage: Last 12-24 hours (approx. Dec 15 evening – Dec 16 evening)**
 
 ---
 
 **a. Schools and Colleges** (include AI/education technology)
 
-1. **Half-yearly exams continue; holidays from Dec 24**  
-   Classes 1-12 half-yearly exams underway (roughly Dec 14/16-22/23). Dec 23 working day. 11-day vacation Dec 24–Jan 3, 2027; reopen Jan 4. No special classes. Chennai/TN schools open today; no rain holidays.  
-   Sources: Live Chennai, Spirit of Chennai, Schools360.  
-   https://spiritofchennai.com/tamil-nadu-half-yearly-exam-vacation-december-2026/
+1. **TN sanctions Rs 53.75 crore for blue-green campuses**  
+   Tamil Nadu government approved funds to convert 200 government/aided schools and five colleges into blue-green campuses in 2026-27. Includes solar panels, mini forests, water conservation, rainwater harvesting, cool-roofing, and climate innovation facilities. Schools get Rs 25 lakh each; colleges Rs 75 lakh.  
+   Source: Times of India / ET Education.  
+   https://timesofindia.indiatimes.com/city/chennai/tamil-nadu-to-develop-schools-colleges-as-blue-green-campuses-with-rs-53-75-crore/articleshow/136768786.cms
 
-2. **Salesian school leaders discuss AI in education**  
-   ~40 principals/headmasters from Salesian Province of Chennai met in Arakkonam on AI challenges/opportunities in light of papal encyclical Magnifica Humanitas; focus on human-centered education and responsible tech use.  
-   Source: Matters India.  
-   https://mattersindia.com/2026/12/salesian-leaders-weigh-ai-role-in-catholic-schools/
+2. **School association seeks voluntary teacher deployment for Census 2027**  
+   Tamil Nadu private schools’ group urged the Chief Secretary to assign Census duties only to willing teachers, with safety measures and no disruption to academics.  
+   Source: NYOOOZ / Education Post.  
+   https://www.nyoooz.com/chennai/brief/2026-12-16
 
-3. **Revature hosts AI education summit in Chennai**  
-   National summit on future of engineering education in AI age; report “Engineering India’s Next Engineer” unveiled; calls for industry-focused curricula and AI-ready talent as India’s “UPI moment” for AI.  
-   Source: Live Chennai.  
-   https://www.livechennai.com/detailnews.asp?catid=&newsid=82077
-
-4. **TN model schools and broader AI learning push**  
-   Ongoing use of premium AI tools (Claude, Gemini) in model schools for dashboards and remedial teaching; earlier rollouts of self-learning AI in 500 govt schools. SCERT training teachers on AI/ICT tools.  
-   Sources: Times of India, Elets Digital Learning.
-
-5. **Chennai-German AI restores old Tamil manuscripts**  
-   Researchers developed AI system recognizing 125 Tamil characters (97% accuracy), restoring dots/spaces in palm-leaf manuscripts.  
-   Source: New Indian Express.  
-   https://www.magzter.com/stories/newspaper/The-New-Indian-Express-Vellore/CHENNAIGERMAN-TEAM-USES-AI-TO-BRING-ALIVE-OLD-TAMIL-MANUSCRIPTS
-
----
-
-**b. Chennai / Tamil Nadu Politics**
-
-1. **DMK-Congress rift intensifies over delimitation**  
-   Congress (Manickam Tagore) accuses DMK of supporting Centre’s delimitation bills (50% seat increase, TN 39→59, freeze to 2051) via alleged deals with BJP; effigy hangings of Udhayanidhi, street clashes, AI video wars, protests in multiple districts. DMK defends proportional representation.  
-   Sources: New Indian Express, The Hindu, NDTV, Deccan Herald.  
-   https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/15/what-deal-did-you-strike-with-shah-india-rips-into-dmk-over-delimitation
-
-2. **Stalin demands EVM withdrawal for local body polls**  
-   DMK president questions haste in introducing EVMs under TVK government without consultation; cites multi-level voting confusion and higher nomination fees.  
-   Sources: The Hindu, Beloud.  
-   https://www.beloud.com/news/152506262/Tamil-Nadu/Chennai/Stalin-demands-withdrawal-of-EVMs-for-Tamil-Nadu-local-body-elections
-
-3. **Kolathur bypoll preparations underway**  
-   First-level EVM checking begins in Chennai (Chintadripet warehouse) for bypoll after TVK MLA V S Babu’s death; 572 units under verification with party reps present.  
-   Source: X / Omjasvin M D.  
-   https://x.com/omjasvinMD/status/2132818177717305854
-
-4. **TVK functionary expelled over assault video; other local issues**  
-   TVK expels Chennai Central member after video of alleged employee humiliation/assault; transgender protest outside Secretariat over police job appointments since 2017; President’s visit traffic restrictions.  
-   Sources: DT Next, Dynamite News.
-
-5. **Broader alliance strains and TVK positioning**  
-   INDIA bloc seminar criticizes DMK; TVK absence noted. Discussions on federalism and southern states’ representation.
-
----
-
-**c. Weather in India / Chennai**
-
-1. **Chennai: Mostly cloudy to partly cloudy, dry, ~24-30°C**  
-   Today (16 Dec): Max ~30°C, min ~24°C, no precipitation expected, humidity high (~80-87%). Tomorrow similar, mostly clear, min ~22°C. Light NE winds.  
-   Sources: IMD Chennai, weather tools, Spirit of Chennai.
-
-2. **TN largely dry; isolated light rain possible earlier in south**  
-   IMD forecasts mainly dry weather over Tamil Nadu/Puducherry after recent isolated activity. Earlier orange alert for Tirunelveli (Dec 15); north TN including Chennai dry. Early morning fog/mist possible.  
-   Sources: IMD RMC Chennai, Oneindia.  
-   https://mausam.imd.gov.in/chennai/
-
-3. **No major warnings for Chennai; fishermen advisories limited**  
-   Partly cloudy skies, no heatwave or heavy rain alerts. Verify local IMD for any sudden changes.
-
----
-
-**d. Current / trending on X and high-readership social platforms**
-
-1. **Delimitation bill and DMK-Congress feud dominate TN discourse**  
-   Effigies, AI attack videos, horse-trading allegations, and alliance strains heavily discussed.
-
-2. **AI talent and Chennai tech positioning**  
-   Posts noting Chennai lagging Bangalore/Hyderabad/Pune in AI talent recruitment; discussions on foreign campuses and local AI initiatives.
-
-3. **Transit and local infrastructure**  
-   Chennai transit updates (e-buses, metro, auto meters); tourist operators seeking better beaches/ECR development.
-
-4. **Entertainment, trade, and national topics**  
-   Broader India trends including movies, trade deals, and political commentary.
-
-5. **Local crime and viral incidents**  
-   Chain-snatching attempts, TVK functionary issues, and other Chennai/TN stories circulating.
-
----
-
-**e. AI-related and Technology news** (India focus, education, infrastructure)
-
-1. **Intel and BHASHINI bring offline multilingual AI to classrooms**  
-   Real-time translation/transcription on Intel Core Ultra AI PCs via BHASHINI’s Vidyalekha; works without internet for regional language support in schools.  
+3. **Intel + BHASHINI bring offline multilingual AI to classrooms**  
+   Real-time translation and transcription on Intel Core Ultra AI PCs via BHASHINI’s Vidyalekha, running locally without internet. Aimed at low-connectivity schools for Indic language support.  
    Source: 91mobiles.  
    https://www.91mobiles.com/updates/intel-and-bhashini-bring-offline-multilingual-ai-to-classrooms-across-india/
 
-2. **Google India VP: Safety essential infrastructure for scaling AI**  
-   Preeti Lobana stresses moving from pilots to real outcomes in health, agri, education; trust and safety as enablers, not barriers. Workforce skilling critical.  
-   Sources: Mint, Business Standard.  
-   https://www.livemint.com/technology/safetyessential-infra-for-scaling-ai-not-a-barrier-googles-india-vp-preeti-lobana-11797335876167.html
+4. **Ongoing AI push in TN model schools and IIT Madras initiatives**  
+   Model schools using premium tools (Claude, Gemini) for performance dashboards and remedial teaching. IIT Madras Bodhan AI continues teacher training targets; EduReach expands digital learning in low-infrastructure schools.  
+   Sources: Elets Digital Learning, BW Education.
 
-3. **Blue Machines AI opens first university FDE Lab**  
-   Partnership with Karnavati University; 1,400+ students trained in agentic AI, deployment, and enterprise applications.  
-   Sources: CIOL, CXOtoday.
+5. **Clarke School for the Deaf receives state award**  
+   Chennai’s Clarke School won Tamil Nadu Best NGO Award (PwD category) for high employability (near 70%) of differently-abled youth in hospitality and other sectors.  
+   Source: The Hindu.  
+   https://www.thehindu.com/news/cities/chennai/school-for-the-deaf-in-chennai-generates-employment-opportunities-for-the-differently-abled-bags-tamil-nadu-state-award/article71808601.ece
 
-4. **ElevenLabs opens first India office in Bengaluru**  
-   Voice AI firm signs MoU with Karnataka for up to 1,000 startups; NVIDIA takes stake in L&T’s LTN Compute for AI infra.  
-   Sources: Observatory, Analytics India Magazine.
+**b. Chennai / Tamil Nadu Politics**
 
-5. **Ongoing education AI momentum (India/TN)**  
-   IIT Madras Bodhan AI teacher training (1M by 2027), ShikshaNext Rs 170 Cr EdTech-AI, model school AI tools, foreign university campuses, and SCERT ICT/AI training.
+1. **President Murmu visits TN (Rameswaram, Madurai, Chennai)**  
+   President Droupadi Murmu offering prayers at Ramanathaswamy Temple (Rameswaram) and Meenakshi Amman Temple (Madurai) on Dec 16. Overnight in Chennai at Lok Bhavan; attends Kalakshetra 90th year art festival on Dec 17. Traffic diversions and zero-traffic protocol for heavy vehicles on key routes Dec 16-17.  
+   Sources: The Hindu, DT Next, PIB.  
+   https://www.thehindu.com/news/national/tamil-nadu/president-droupadi-murmu-to-visit-tamil-nadu-puducherry-from-december-16-to-18/article71816704.ece
+
+2. **DMK-Congress delimitation row continues**  
+   Congress and allies criticize DMK for supporting revised delimitation bills (TN seats 39→59 with proportional freeze). Accusations of deals, effigy protests, AI video battles, and street clashes in districts. DMK defends larger representation.  
+   Sources: New Indian Express, The News Minute.  
+   https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/15/what-deal-did-you-strike-with-shah-india-rips-into-dmk-over-delimitation
+
+3. **AIADMK prepares for bypolls amid internal absences**  
+   EPS held district secretaries’ meeting for general council and by-elections (including Ambasamudram). Senior leaders SP Velumani and Natham Viswanathan absent after earlier post removals.  
+   Source: DT Next.  
+   https://www.dtnext.in/news/tamilnadu/amid-sp-velumani-natham-viswanathans-absence-eps-resolves-for-bypoll-win
+
+4. **TVK / CM Vijay related developments**  
+   Reports of steps to simplify 30 government services. Ongoing DMK allegations on property NOC; TVK responses. Drone ban announced for Nilgiris ahead of possible Ooty visit.  
+   Sources: DT Next, TamilWire, News18 Tamil Nadu.
+
+5. **Madras HC and local political notes**  
+   HC questions criminal case over online exchange; directs DMK MLA on hospital service. Broader alliance and federalism discussions continue.
+
+**c. Weather in India / Chennai**
+
+1. **Chennai: Mostly cloudy, dry to very light chance of rain, 24–30°C**  
+   Today (16 Dec): Partly to mostly cloudy skies, max around 29–30°C, min 23–24°C. Humidity high. Light rain possible in some areas per some IMD local notes; overall low precipitation. Tomorrow similar.  
+   Sources: IMD RMC Chennai, weather tools, Asianet, TV9 Tamil.  
+   https://mausam.imd.gov.in/chennai/
+
+2. **Tamil Nadu: Isolated light rain in coastal/Western Ghats areas**  
+   IMD forecasts isolated light rain over coastal TN, Puducherry, Karaikal, and some Western Ghats districts. Interior largely dry. Early morning mist possible in interior spots. No heavy rain warnings for Chennai.  
+   Sources: IMD Chennai, TNSDMA.
+
+3. **No school holiday triggers from weather in Chennai**  
+   Dry to light conditions; no major rain alerts impacting city schools/colleges as of latest bulletins.
+
+**d. Current / trending on X and high-readership social platforms**
+
+1. **#IPLAuction2027 and cricket dominate India trends**  
+   IPL 2027 auction, Pathirana, Mumbai Indians, Rohit Sharma, and related cricket topics trending heavily.
+
+2. **President’s visit and TN politics circulating**  
+   Traffic restrictions, temple visits, delimitation feud, and CM Vijay service simplification posts active in Tamil Nadu circles.
+
+3. **#VijayDiwas / Indian Army remembrance**  
+   Earlier strong trends around Vijay Diwas and armed forces continued in recent snapshots.
+
+4. **Entertainment and national topics**  
+   #AvengersDoomsday, movie trailers, and broader India discussions alongside local Chennai news.
+
+5. **Local crime and infrastructure snippets**  
+   Occasional posts on college-related incidents, metro/e-bus updates, and city issues.
+
+**e. AI-related and Technology news** (India focus, education, infrastructure)
+
+1. **MTC awards 1,000 AC e-buses contract at lower rate**  
+   Pune-based Traveltime Mobility emerges lowest bidder at Rs 67.50/km (vs previous ~Rs 80/km) for 1,000 low-floor AC electric buses under GCC model. Includes charging and depot infrastructure; state allocated funds for upgrades.  
+   Sources: DT Next, New Indian Express.  
+   https://www.dtnext.in/news/chennai/lesser-than-existing-contract-rate-mtc-1000-ac-e-buses-tender-traveltime-lowest-bidder-quotes-rs-6750km
+
+2. **Intel-BHASHINI offline multilingual AI for schools**  
+   Device-level AI translation/transcription on affordable AI PCs, enabling Indic language support without constant internet.  
+   https://www.91mobiles.com/updates/intel-and-bhashini-bring-offline-multilingual-ai-to-classrooms-across-india/
+
+3. **Chennai Metro Phase II progress**  
+   Alstom manufacturing additional driverless metro cars for Phase II; earlier deliveries completed. DPR updates for new stations noted in local briefs.
+
+4. **IIT Madras and education AI initiatives ongoing**  
+   Bodhan AI teacher training targets, EduReach for low-infra schools, and partnerships for AI tools in curricula continue. TN blue-green campuses include climate-tech elements.
+
+5. **Second airport site assessment and roads funding**  
+   AAI pre-feasibility on Gummidipoondi and Cheyyur for Chennai’s second airport. Rs 200 crore NABARD assistance cleared for roads in town panchayats.
 
 ---
 
