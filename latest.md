@@ -1,117 +1,115 @@
 **Chennai / Tamil Nadu Condensed News Update**
-**Generated: 2026-12-18 06:11 IST**
-**Coverage: Last 12-24 hours (approx. Dec 17 morning – Dec 18 early morning)**
+**Generated: 2026-12-18 18:15 IST**
+**Coverage: Last 12-24 hours (approx. Dec 17 evening – Dec 18 evening)**
 
 ---
 
 **a. Schools and Colleges** (include AI/education technology)
 
-1. **Half-yearly exams continue; Saturday Dec 19 declared full working day**  
-   Exams for Classes 1-12 run till Dec 22. Dec 23 is a normal working day. All government, aided and private schools to function fully on Dec 19 for exam preparation and practicals. 11-day vacation from Dec 24 to Jan 3, 2027 (reopen Jan 4).  
-   Sources: TamilWire, Kalviseithi, Spirit of Chennai, ET.
+1. **TN schools open on Saturday Dec 19 for half-yearly exams**  
+   School Education Department declares Dec 19 a full working day for all government, aided and private schools. Half-yearly exams for Classes 1-12 (started Dec 14) conclude Dec 22; Dec 23 normal working day. 11-day vacation from Dec 24 to Jan 3, 2027; reopen Jan 4. Extra day for revision and practicals.  
+   Sources: EdexLive, The India Print, Indian Express Tamil, X (@Xpress_edex).  
+   https://www.edexlive.com/news/tn-schools-to-remain-open-on-december-19-amid-half-yearly-examinations-heres-why
 
-2. **Hindustan Institute launches Future Skills Centre in Chennai focusing on AI**  
-   HITS, with NSDC and Ethnotech Academy, sets up Hindustan Centre for Future Skills offering training in AI/ML, cybersecurity, cloud, data analytics, robotics and more, plus internships and certifications.  
+2. **Hindustan Institute launches Future Skills Centre focusing on AI**  
+   HITS with NSDC and Ethnotech Academy opens Hindustan Centre for Future Skills in Chennai for AI/ML, cybersecurity, cloud, data analytics, robotics, IoT and certifications with internships.  
    Source: BW Education.  
    https://www.bweducation.com/article/new-future-skills-centre-to-focus-on-ai-cybersecurity-industry-training-609911
 
-3. **Greater Chennai Corporation surveying tenements for school dropouts**  
-   Survey of ~36,468 TNUHDB households in resettlement colonies to identify children aged 4-18 at risk of dropping out and link them to schemes.  
-   Sources: NewKerala, previous reports.
+3. **IIT Madras and UNESCO MGIEP partner on AI-powered SEL tools**  
+   Collaboration to develop open-source AI, XR and game-based tools embedding Social and Emotional Learning into curricula for personalised, low-bandwidth education.  
+   Sources: Live Chennai, BW Education.  
+   https://www.livechennai.com/detailnews.asp?catid=115&newsid=82753&nav=n
 
-4. **Police-student incident in Mandaveli, Chennai**  
-   College students allege police used abusive language and assaulted youth playing on a ground late at night; students protested.  
-   Source: Oneindia Tamil.  
-   https://tamil.oneindia.com/news/chennai/chennai-police-use-obscene-language-assault-college-students-playing-on-ground-at-midnight-studen-854011.html
+4. **University of Western Australia campus opens in Chennai**  
+   First foreign university campus in TN at Velachery offering AI, Data Science, Computer Science and Management degrees. Industries Minister inaugurates ₹125-crore project.  
+   Source: Dinamalar.  
+   https://www.dinamalar.com/news/kalvimalar-news-en/oz-varsity-campus-in-chennai-to-offer-global-courses-in-ai-data-science-and-management/62727
 
-5. **President Murmu inaugurates Kalakshetra’s 73rd Arts Festival**  
-   Celebrates 90 years of the Chennai institution. Emphasises role of artistic education in building discipline, creativity and responsible citizens.  
-   Sources: NewKerala, X (President of India post).
-
-6. **Ongoing AI teacher training and tools in TN government schools**  
-   SCERT continues training postgraduate teachers on AI tools (ChatGPT, Claude, Gemini, etc.) for content creation. Model schools use premium AI for performance dashboards and remedial teaching. IIT Madras EduReach supports low-infra schools.  
-   Sources: BW Education, Elets Digital Learning.
+5. **Ongoing TN government school AI integration**  
+   SCERT trains teachers on AI tools for content creation; model schools use Claude/Gemini for performance tracking and remedial teaching; EduReach and Bodhan AI support low-infra schools and teacher literacy goals.  
+   Sources: BW Education, Elets Digital Learning, Times of India.
 
 **b. Chennai / Tamil Nadu Politics**
 
-1. **Supreme Court issues notices on AIADMK MLAs who joined TVK**  
-   Notices to TN Speaker, secretary and six MLAs whose resignations were accepted after joining CM C. Joseph Vijay’s Tamilaga Vettri Kazhagam. Madras HC had upheld the decision.  
+1. **Madras HC: AIADMK General Council decisions subject to pending cases**  
+   Court permits Dec 27 General Council but rules all decisions subject to outcome of suits by 47 members challenging removals and Rule 20A. Hearing adjourned post-Christmas.  
+   Sources: The Hindu, DT Next, Deccan Chronicle.  
+   https://www.thehindu.com/news/national/tamil-nadu/aiadmk-general-council-decisions-shall-be-subject-to-outcome-of-pending-cases-madras-high-court/article71830151.ece
+
+2. **Ex-MLA Chakrapani returns to AIADMK from TVK**  
+   Former Vanur MLA M Chakrapani quits ruling TVK and rejoins AIADMK ahead of General Council, meeting EPS.  
    Source: New Indian Express.  
-   https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/17/aiadmk-resignation-row-reaches-sc-notices-issued-to-tn-speaker-six-mlas
+   https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/18/ex-mla-returns-to-aiadmk-from-tvk-2
 
-2. **Delimitation row intensifies: TVK minister attacks DMK**  
-   Aadhav Arjuna alleges DMK is setting a false narrative and surrendered to BJP to protect leaders from ED cases. Claims CM Vijay passed a resolution against seat increase.  
-   Source: DT Next.  
-   https://www.dtnext.in/news/tamilnadu/delimitation-row-dmk-setting-false-narrative-surrendered-to-bjp-alleges-aadhav-arjuna
+3. **Stalin urges CM Vijay to convene special Assembly on Cauvery Delta drought**  
+   DMK chief highlights severe crop losses (6.27 lakh acres fully damaged, >₹4,000 crore revenue loss). Demands water release from Mettur, drought relief, insurance and special session.  
+   Sources: India Today, DT Next, ANI.  
+   https://www.indiatoday.in/india/story/cauvery-delta-drought-stalin-seeks-tamil-nadu-assembly-session-farmer-relief-ptag-3064085-2026-12-18
 
-3. **JP Nadda in Chennai praises TN role in delimitation & women’s reservation**  
-   Union Health Minister thanks DMK for supporting the Bill, says no injustice to southern states and TN has won. Also visited IMH.  
-   Source: The Hindu.  
-   https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-played-a-crucial-role-in-delimitation-issue-jp-nadda/article71824273.ece
+4. **Madras HC issues notice on Parandur airport scrapping plea**  
+   Former DMK Minister TRB Rajaa challenges TVK government’s decision to abandon ₹29,000-crore project (Rs 680 crore spent, 1,700 acres acquired). Court seeks replies; next hearing Jan 28.  
+   Sources: The Hindu BusinessLine, New Indian Express.  
+   https://www.thehindubusinessline.com/news/parandur-airport-project-madras-high-court-asks-tn-govt-to-respond-to-trb-rajaas-plea/article71830109.ece
 
-4. **CM Vijay distributes SUV keys to MLAs; opposition boycotts**  
-   Keys handed over to dozens of MLAs at Secretariat. DMK, Left and others opted out, criticising the move.  
-   Sources: ANI, X, NewKerala.
-
-5. **BJP state president responds to TVK remarks**  
-   Nainar Nagenthran hits back at Aadhav Arjuna, contrasts BJP identity with Congress “changing colour”.  
-   Source: DT Next.
+5. **Chennai airport expansion: 11 new taxiways**  
+   AAI starts Rs 480-crore project for Rapid Exit Taxiways; 4.23 acres at Kolapakkam allocated to boost capacity.  
+   Source: DT Next / X.
 
 **c. Weather in India / Chennai**
 
-1. **Chennai today: Cloudy, 23–30°C, very light rain possible**  
-   Current ~23°C, high humidity (~90%), mostly cloudy. Max around 30°C. IMD indicates light to very light rain likely in Chennai and coastal districts. Patchy rain possible.  
-   Sources: IMD RMC Chennai, weather tools, Live Chennai.
+1. **Chennai today: Mostly cloudy, ~27°C, very light rain chance**  
+   Current conditions cloudy, humidity high (~74%), temp around 27°C (max ~30°C, min ~24°C). Largely dry with possible very light rain; no major alerts for city.  
+   Sources: IMD RMC Chennai, weather tools.
 
-2. **Low-pressure area forming; rain outlook for coastal TN**  
-   Fresh low-pressure likely Dec 18 over Bay of Bengal. May bring rain and thundershowers to coastal Tamil Nadu (including Chennai) between Dec 23–25, with isolated heavy falls possible later.  
-   Source: Skymet.  
-   https://www.skymetweather.com/content/weather-news-and-analysis/low-pressure-area-to-form-rain-showers-likely-over-tamil-nadu
+2. **Isolated light rain in Delta and coastal areas**  
+   IMD forecasts light/very light rain at isolated places in Cuddalore, Delta districts, Puducherry. Fresh low-pressure system monitored around Dec 20. Most of TN dry.  
+   Sources: Asianet Newsable, IMD, Economic Times.  
+   https://newsable.asianetnews.com/india/chennai-weather-latest-update-light-rain-alert-delta-districts-fresh-low-pressure-system-expected-articleshow-v9o49w2
 
-3. **Most interior areas largely dry for now**  
-   Northern coastal districts see higher chance of light showers; interior and many southern areas remain dry in the short term.
+3. **No heavy rain or flood alerts currently for Chennai**  
+   Patchy showers possible; fishermen advisories none. Monitor IMD for updates as systems develop.
 
 **d. Current / trending on X and high-readership social platforms**
 
-1. **Political posts on CM Vijay SUV distribution and MLA assets**  
-   Vikatan and ANI reports on vehicle allotment and MLAs’ car ownership drawing engagement.  
-   Sources: X searches.
+1. **#AskSRK and #KingAdvance trending in India**  
+   Fans engage with Shah Rukh Khan on upcoming film King; high interaction.  
+   Sources: XTrends, Endless.
 
-2. **Weather alerts circulating**  
-   Thanthi TV and others sharing low-pressure and rain forecasts for Chennai/TN.  
+2. **#MamithaBaiju and entertainment trends in Chennai**  
+   Actress-related hashtags and film discussions (Avengers Doomsday, Thor) circulating.  
+   Sources: XTrends Chennai.
+
+3. **Political discussions on AIADMK HC order and Stalin’s drought letter**  
+   Posts covering Madras HC ruling on General Council and DMK demands on Delta farmers.  
+   Sources: X keyword searches.
+
+4. **Local Chennai news shares on airport and schools**  
+   Updates on Parandur case, school working day and weather alerts shared widely.  
    Sources: X.
-
-3. **Kalakshetra and President’s visit discussions**  
-   Posts highlighting arts education and the 90-year milestone.  
-   Sources: X.
-
-4. **Local college events and AI-related campus activities**  
-   MoUs, workshops and AI talks at Chennai institutions.  
-   Sources: X keyword search.
 
 **e. AI-related and Technology news** (India focus, education, infrastructure)
 
-1. **Deloitte India launches NVIDIA-powered Data Centre Digital Twin**  
-   Virtual tool for planning and operating AI factories. Part of ₹100+ crore investment in AI infrastructure, GPUs (including HGX B300) and labs in India.  
-   Source: The Hindu BusinessLine / ET.  
-   https://www.thehindubusinessline.com/info-tech/deloitte-india-launches-nvidia-powered-data-centre-digital-twin/article71826745.ece
+1. **TeamLease EdTech report: Only 6.1% educators get institutional AI training**  
+   83% of higher-ed teachers use AI regularly (mostly self-taught 71.9%); institutions lag on assessment reforms (only 4.9% system-wide changes) and faculty programmes.  
+   Sources: ANI, The Tribune, The Print, Education Times.  
+   https://www.aninews.in/news/business/only-61-of-educators-receive-institution-led-ai-training-despite-widespread-classroom-adoption-report20261218140130/
 
-2. **India ranks second in Asia-Pacific shift to AI agents (OpenAI)**  
-   83% of measured ChatGPT Business/Enterprise output in India from agents in November (up from 4% in January). Strong small-business uptake.  
-   Source: t2ONLINE.  
-   https://t2online.in/tech/tech-news/india-ranks-second-in-asia-pacific-shift-to-ai-agents/2009892
+2. **CGC Landran inaugurates Agentic AI Lab with Intel India**  
+   Hands-on lab for AI/ML certifications covering Agentic AI, manufacturing, cybersecurity and more to boost employability.  
+   Source: Yahoo Finance / PR Newswire.
 
-3. **Chennai AI data centre and infrastructure push continues**  
-   Techno Digital and L&T-related AI-ready facilities in Chennai (high-density racks, GPU deployments) support growing AI workloads.  
-   Sources: BW CFO World, previous reports.
+3. **India’s GCCs evolving into AI innovation hubs**  
+   Nasscom-Zinnov data: 1,200+ GCCs with AI capabilities, ~250,000 AI professionals; domain knowledge + AI driving value.  
+   Source: Asianet Newsable.
 
-4. **IIT Madras and TN education AI initiatives**  
-   EduReach platform, Bodhan AI teacher training goals, and state-level AI self-learning programmes in government schools remain active.  
+4. **IIT Madras Bodhan AI and EduReach continue education push**  
+   Goals for training 1 million teachers by 2027; modular tools for low-infra schools already used in TN.  
    Sources: BW Education.
 
-5. **Future Skills Centre and industry-academia AI skilling in Chennai**  
-   New centre at HITS aligns with broader efforts to make TN an AI talent hub.  
-   Source: BW Education.
+5. **Digit AI-Ready Education Conclave focuses on assessment and training**  
+   Educators and industry discuss faculty AI literacy, campus infrastructure and integrity in assessment.  
+   Source: ET Now.
 
 ---
 
