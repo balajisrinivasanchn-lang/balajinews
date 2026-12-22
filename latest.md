@@ -1,140 +1,131 @@
 **Chennai / Tamil Nadu Condensed News Update**  
-**Generated: 2026-12-21 18:10 IST**  
-**Coverage: Last 12-24 hours (approx. Dec 20 evening – Dec 21 evening)**
+**Generated: 2026-12-22 06:15 IST**  
+**Coverage: Last 12-24 hours (approx. Dec 21 morning – Dec 22 morning)**
 
 ---
 
 **a. Schools and Colleges** (include AI/education technology)
 
-1. **Online NMMS coaching for 425 Chennai district schools from 2026-27**  
-   Kalviyum Selvamum 2.0 will provide year-long online access to practice questions, past papers and mock tests (Tamil/English) for registered Class VII/VIII students in government and aided schools. Scholarship value: ₹12,000/year for eligible students from Class IX-XII.  
-   Sources: NYOOOZ.  
-   https://www.nyoooz.com/chennai/brief/2026-12-21
+1. **Half-yearly exams concluding today; winter break starts Dec 24**  
+   Classes 1-12 half-yearly exams end December 22. Schools function on Dec 23 as a normal working day. Closed December 24 to January 3, 2027 (11 days including Christmas); reopen January 4. No special classes during vacation.  
+   Sources: School Education Department circulars, Live Chennai, OneIndia.  
+   https://www.oneindia.com/chennai/tamil-nadu-half-yearly-exam-dates-2026-when-will-schools-close-and-reopen-after-christmas-vacation-8272739.html
 
-2. **6 lakh students await convocation amid 20 universities without VCs**  
-   Governor R.N. Ravi informed Madras High Court that 20 Tamil Nadu universities lack Vice-Chancellors, delaying degrees for ~6 lakh students. Court has expressed concern over 14 universities functioning without proper VCs or syndicates; faculty recruitment and promotions also delayed.  
-   Sources: Samayam Tamil.  
-   https://tamil.samayam.com/tamil-nadu/news/6-lakh-students-await-convocation-as-20-tamil-nadu-universities-remain-without-vcs/articleshow/136921035.cms
-
-3. **TNPSC Group 1 prelim results out: 1,025 qualify**  
-   Results for the Group 1 preliminary exam released; 1,025 candidates advance to mains.  
-   Sources: Live Chennai, OneIndia Tamil.  
-   https://www.livechennai.com/detailnews.asp?catid=9&newsid=30856&nav=n
-
-4. **Actor Dhanush welfare initiative offers free Class 12 coaching in Chennai**  
-   Free tuition in key subjects continues via welfare centres for Class 12 students.  
-   Sources: DT Next / PTI.  
-   https://www.dtnext.in/news/chennai
-
-5. **GCC intensifies dengue/mosquito control in colleges and hostels**  
-   Greater Chennai Corporation stepped up fogging and inspections at 16 institutions (including Anna University, IIT Madras, Presidency) after rising fever cases; ~654 dengue positives reported earlier in the season.  
-   Sources: Live Chennai.  
-   https://www.livechennai.com/detailnews.asp?catid=7&newsid=83197&nav=p
-
-6. **Non-teaching staff transfer applications open**  
-   Higher Education Department invites online applications (till Jan 21) for general counselling of non-teaching staff in government arts/science/education colleges.  
-   Sources: Indian Express Tamil.  
-   https://tamil.indianexpress.com/tamilnadu/tamil-news-today-live-parliament-winter-session-live-updates-mekedatu-dam-dispute-tamil-nadu-chennai-lake-water-levels-today-deep-depression-tamil-nadu-rain-alert-12931762
-
-**b. Chennai / Tamil Nadu Politics**
-
-1. **CM Vijay orders temporary + permanent housing for Kolathur eviction families**  
-   Chief Minister C. Joseph Vijay directed TNUHDB temporary homes (Manali, Ennore, Kargil Nagar) and permanent homes at Mullai Nagar for families facing Madras High Court-ordered eviction.  
-   Sources: NYOOOZ.  
-   https://www.nyoooz.com/chennai/brief/2026-12-21
-
-2. **MLAs allowed up to ₹2 lakh/month office expenses from constituency funds**  
-   New order lets legislators claim up to ₹2 lakh monthly (admin, maintenance, hospitality, social media etc.), taking total benefits to ~₹3.80 lakh. CPI/CPM oppose diversion from development funds. Annamalai and others criticised the hike relative to average wages.  
-   Sources: NYOOOZ, DT Next, X posts.  
-   https://www.nyoooz.com/chennai/brief/2026-12-21
-
-3. **Mekedatu dam: DMK calls all-party meeting Dec 23; Kanimozhi targets CM silence**  
-   DMK scheduled an all-party meeting on the Mekedatu project and Tamil Nadu water rights. DMK MP Kanimozhi questioned whether CM Vijay would break silence. Related Lok Sabha motions moved.  
-   Sources: DT Next, ANI.  
-   https://www.dtnext.in/news/tamilnadu
-
-4. **TN approves 500 mobile clinics for elderly (₹71.02 crore)**  
-   First phase of a 1,000-clinic plan: 100 urban + 400 rural units.  
-   Sources: DT Next, NewKerala.  
-   https://www.newkerala.com/tamil-nadu-news.php
-
-5. **TVK Equality Christmas Festival in Chennai on Dec 22**  
-   CM Vijay’s party to host the event inviting church priests and Christian bodies.  
-   Sources: NewKerala.  
-   https://www.newkerala.com/tamil-nadu-news.php
-
-6. **Parliament winter session underway; Lok Sabha adjourned amid protests**  
-   Session running with disruptions; opposition demands on various issues including water and tribal concerns.  
-   Sources: News18 Tamil, OneIndia.  
-   https://tamil.news18.com/videos/tamil-nadu/breaking-news-lok-sabha-news-2280218.html
-
-7. **TVK claims improved fiscal performance (Apr-Nov 2026)**  
-   Party IT wing highlighted higher revenue receipts (+8.23%), better GST achievement, reduced fiscal and primary deficits versus prior year.  
-   Sources: X (TVK IT Wing).  
-
-**c. Weather in India / Chennai**
-
-1. **Chennai today: Partly cloudy, ~27°C current, high ~30°C / low ~24°C**  
-   Partly to mostly cloudy skies, low precipitation chance. Humidity elevated. No major rain expected overnight.  
-   Sources: Weather data, IMD.
-
-2. **Generally dry conditions across TN till Dec 23; heavy rain possible south Dec 24-26/27**  
-   Deep low over southwest Bay of Bengal / equatorial Indian Ocean intensifying. Isolated very light rain possible in some coastal/delta areas; dry elsewhere. Heavy rain likely at isolated places in Ramanathapuram, Thoothukudi (24-25) and additional southern/delta districts (26-27). Early morning fog in Nilgiris, Coimbatore, Theni and some northern interior areas.  
-   Sources: RMC Chennai, TV9 Tamil, ETV Bharat, Times Now Tamil.  
-   https://www.tv9tamilnews.com/tamil-nadu/tamil-nadu-weather-update-december-21-possibility-of-heavy-rain-for-3-days-chennai-imd-alert-129147.html
-
-3. **Fishermen advisory: strong winds over southern Bay of Bengal**  
-   Winds 40-50 kmph (gusts to 60 kmph) expected; caution advised for vessels.  
-   Sources: IMD / RMC Chennai.
-
-4. **Chennai power cuts scheduled Dec 22 in Kilpauk and nearby areas**  
-   TANGEDCO maintenance: outages ~10 am–3 pm in multiple localities (K.G. Road, Thiyagappa Street, etc.).  
-   Sources: OneIndia.  
-   https://www.oneindia.com/chennai/chennai-power-cut-on-december-22-here-are-the-affected-areas-8295551.html
-
-**d. Current / trending on X and high-readership social platforms**
-
-1. **MLA salary/allowance debate**  
-   Annamalai’s post comparing average TN wage (~₹23,798) to MLA total (~₹3.80 lakh) and criticising TVK’s office expense allowance gained significant engagement and replies.  
-   Sources: X.
-
-2. **TVK fiscal performance claims**  
-   Official TVK IT Wing posts highlighting revenue and deficit improvements received hundreds of likes/reposts.  
-   Sources: X.
-
-3. **Local weather and dengue awareness**  
-   Mentions of chill/fog, viral fever/dengue precautions, and Cauvery/Veeranam water supply circulating.  
-   Sources: X.
-
-4. **Political exchanges on Mekedatu, Porur land, and governance**  
-   Ongoing commentary around CM Vijay’s decisions, opposition criticism, and water rights.  
-   Sources: X, news shares.
-
-**e. AI-related and Technology news** (India focus, education, infrastructure)
-
-1. **Deloitte India launches NVIDIA-powered AI data centre digital twin; ₹100+ crore investment**  
-   Virtual 3D platform (using Omniverse DSX Blueprint) to simulate/optimise AI factory infrastructure (power, cooling, racks) before physical deployment. Includes AI Infrastructure Centre of Excellence and GPU investments.  
-   Sources: Analytics India Mag, Tele.net, TechGig.  
-   https://analyticsindiamag.com/ai-news/deloitte-india-launches-ai-data-centre-digital-twin-plans-100-crore-investment
-
-2. **TN-SPARK draft AI/robotics curriculum for Classes 6-10 (feedback ongoing)**  
-   School Education Department released draft for AI, robotics and digital learning under TN-SPARK; TN-ARIVU curriculum planned for 2027-28.  
+2. **TN-SPARK draft AI, robotics & digital curriculum for Classes 6-10 open for feedback**  
+   School Education Department released draft TN-SPARK syllabus covering computational thinking, Python, ML basics, prompts, cybersecurity. TN-ARIVU curriculum planned for 2027-28. Available on tnschools.gov.in.  
    Sources: Careers360.  
    https://news.careers360.com/tamil-nadu-releases-tn-spark-ai-robotics-digital-learning-draft-curriculum-schools-classes-6-to-10-public-feedback-tn-arivu-in-2027
 
-3. **Blue Cloud + SRMIST MoU for real-world AI/cybersecurity experience (Chennai campus)**  
-   Partnership for live projects, internships and industry mentoring for students at SRMIST Ramapuram.  
-   Sources: NewsX.  
-   https://www.newsx.com/bl-news/blue-cloud-and-srm-institute-of-science-and-technology-join-forces-to-send-indias-next-generation-of-engineers-into-the-ai-era-preparedforthe-realworld-300209/
+3. **Model schools adopt premium AI tools (Claude, Gemini) for student analytics**  
+   Chennai CoAE and other district model schools use paid AI subscriptions (up to ₹1 lakh/year) for performance dashboards, question generation and remedial teaching for competitive exam students.  
+   Sources: Times of India, Elets.  
+   https://timesofindia.indiatimes.com/city/chennai/model-schools-turn-to-premium-ai-models-to-teach-students-better/articleshow/135839670.cms
 
-4. **UPES AI-First university-wide transformation**  
-   AI integrated into 33%+ of courses; custom tools (Study Buddy, etc.); large ChatGPT Edu and Gemini licence rollout.  
+4. **NxtWave AI Bootcamp scales literacy among Grade 12 students in TN**  
+   Weekly AI buildathon series with 2,000+ registrations and 800+ projects from Chennai and tier-2/3 districts. Partnership with NSDC under SkillUp India 4.0.  
+   Sources: Live Chennai.  
+   https://www.livechennai.com/detailnews.asp?catid=107&newsid=77278&nav=p
+
+5. **SCERT training government school teachers on AI content creation**  
+   Postgraduate teachers in Physics, Chemistry, Maths being trained to generate animated videos, audio and interactive resources using tools like NotebookLM, Claude and ChatGPT.  
+   Sources: BW Education.  
+   https://www.bweducation.com/article/tamil-nadu-trains-government-school-teachers-to-use-ai-tools-in-classrooms-630993
+
+6. **University of Western Australia campus opens in Velachery, Chennai**  
+   First foreign university campus in TN offering UG/PG programmes in AI, Data Science, Computer Science and Management. Industries Minister inaugurated.  
+   Sources: Dinamalar.  
+   https://www.dinamalar.com/news/kalvimalar-news-en/oz-varsity-campus-in-chennai-to-offer-global-courses-in-ai-data-science-and-management/62727
+
+**b. Chennai / Tamil Nadu Politics**
+
+1. **Stalin attacks TVK government: “Courts are running Tamil Nadu”**  
+   DMK chief M.K. Stalin criticised CM C. Joseph Vijay’s seven-month administration over law & order, power cuts, stalled investments, the Kallakurichi MLA harassment case (shielding alleged for 119 days) and Porur property approvals.  
+   Sources: Deccan Herald, Daily Pioneer.  
+   https://www.deccanherald.com/india/tamil-nadu/courts-running-tamil-nadu-dmk-chief-m-k-stalin-launches-broadside-against-tvk-govt-4261877
+
+2. **Mekedatu: CM Vijay writes to PM Modi; all-party meet fixed for Dec 28**  
+   Strong objection to NBWL clearance for Karnataka survey/boreholes. Meeting of all legislative parties at Kalaivanar Arangam, 11 am. DMK cancelled its own Dec 23 meeting and will participate.  
+   Sources: The Hindu, DT Next, New Indian Express.  
+   https://www.thehindu.com/news/national/tamil-nadu/cm-vijay-announces-all-party-meeting-on-mekedatu-on-december-28/article71841354.ece
+
+3. **TVK Equality Christmas Festival in Chennai today (Dec 22)**  
+   First such event hosted by CM Vijay’s party, inviting church priests and Christian bodies.  
+   Sources: NewKerala.  
+   https://www.newkerala.com/tamil-nadu-news.php
+
+4. **Sewage pumping stations in Teynampet & Adyar halt for 24 hours (Dec 22)**  
+   Works suspended 10 am Dec 22 to 10 am Dec 23.  
+   Sources: DT Next.  
+   https://www.dtnext.in/news/chennai
+
+5. **Cabinet meeting on Dec 24 expected to discuss Mekedatu & Cauvery**  
+   Fourth Cabinet meeting since TVK took office.  
+   Sources: NewKerala.  
+   https://www.newkerala.com/tamil-nadu-news.php
+
+6. **500 mobile medical clinics for elderly approved (₹71.02 crore)**  
+   First phase of 1,000-clinic plan (100 urban + 400 rural).  
+   Sources: NewKerala.  
+   https://www.newkerala.com/tamil-nadu-news.php
+
+**c. Weather in India / Chennai**
+
+1. **Chennai today: Cloudy, current ~24°C, high 29°C / low 24°C, no rain**  
+   Mostly cloudy to partly cloudy, humidity high in morning, light winds. No precipitation expected.  
+   Sources: Weather forecast data, RMC Chennai.
+
+2. **Scattered rainfall likely over south Tamil Nadu Dec 22-24**  
+   Low-pressure system over equatorial Indian Ocean / Bay of Bengal to bring light to moderate rain over delta and south coastal/interior districts. Isolated heavy possible in Ramanathapuram, Thoothukudi, Tirunelveli, Kanniyakumari around Dec 24. Northern districts remain dry with morning mist/fog.  
+   Sources: The Hindu, RMC Chennai.  
+   https://www.thehindu.com/news/cities/chennai/fresh-weather-system-likely-to-bring-scattered-rainfall-to-south-tn-from-december-22/article71831430.ece
+
+3. **Northeast monsoon rainfall deficit ~25-26% so far**  
+   State has received well below normal rainfall this season.  
+   Sources: RMC / media reports.
+
+4. **Scheduled power cuts today (Dec 22) 10 am–3 pm in multiple Chennai areas**  
+   TANGEDCO maintenance in Kilpauk (extensive list of streets), Siruseri (Chemmanchery TNHUB, Housing Board) and Ennore localities. Check local lists.  
+   Sources: DT Next, OneIndia, Live Chennai.  
+   https://www.dtnext.in/news/chennai/chennai-power-shutdown-live-updates-check-when-electricity-supply-will-be-cut-in-your-area-in-december-2026
+
+**d. Current / trending on X and high-readership social platforms**
+
+1. **Politics dominates: Stalin vs TVK, Mekedatu, MLA issues**  
+   Heavy discussion around DMK criticism of Vijay government, Porur land, Kallakurichi case and the all-party Mekedatu meeting.  
+   Sources: X keyword/semantic searches.
+
+2. **Local governance and infrastructure updates**  
+   Mentions of housing for Kolathur families, power cuts, sewage works and Christmas festival.  
+   Sources: X, news shares.
+
+3. **Weather & daily life**  
+   Fog/mist, AQI concerns and upcoming south TN rain circulating among Chennai users.  
+   Sources: X.
+
+4. **AI and education chatter**  
+   Shares of teacher AI training, model school tools and bootcamps.  
+   Sources: X.
+
+**e. AI-related and Technology news** (India focus, education, infrastructure)
+
+1. **Government AI Readiness Programme (SOAR) records 7.67 lakh enrolments**  
+   Lok Sabha reply shows rapid growth in AI skilling across schools, ITIs and short courses; job outcome data still limited. National AI Talent Mission aims for 1 crore youth.  
+   Sources: Policy Edge.  
+   https://www.policyedge.in/p/governments-ai-readiness-programme-records-767-lakh-enrolments-job-outcomes-remain-unreported
+
+2. **IIT Madras + Google launch AI capacity-building for government officials**  
+   Programme on responsible AI design, procurement and governance announced at IIT-M campus (pre-India AI Impact Summit 2026).  
+   Sources: DT Next, New Indian Express, The Hindu.  
+   https://www.dtnext.in/news/tamilnadu/iit-m-google-launch-ai-capacity-building-programme-for-govt-officials
+
+3. **UPES implements university-wide AI-First transformation**  
+   AI integrated into 33%+ of courses; custom tools (Study Buddy, Campus Buddy); large ChatGPT Edu and Gemini licence rollout.  
    Sources: ANI.  
    https://www.aninews.in/news/business/upes-redesigns-education-to-nurture-talent-for-the-ai-driven-workplace20261221164605/
 
-5. **Ongoing national AI-in-education efforts**  
-   Microsoft Elevate for Educators (targeting 2 million teachers), Google/Wadhwani AI grants, IIT Madras Bodhan AI teacher training, and earlier India AI Impact Summit infrastructure pledges continue to shape the landscape.  
-   Sources: BW Education and related.
+4. **Ongoing national AI-in-education push**  
+   Microsoft Elevate for Educators (target 2 million teachers), Google/Wadhwani AI grants, CBSE computational thinking curriculum and multiple state AI university plans continue.  
+   Sources: BW Education, Economic Times Education.
 
 ---
 
