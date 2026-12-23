@@ -1,83 +1,106 @@
 **Chennai / Tamil Nadu Condensed News Update**  
-**Generated: 2026-12-23 06:15 IST**  
-**Coverage: Last 12-24 hours (approx. Dec 22 evening – Dec 23 morning)**
+**Generated: 2026-12-23 18:15 IST**  
+**Coverage: Last 12-24 hours (approx. Dec 22 evening – Dec 23 evening)**
 
 ---
 
 **a. Schools and Colleges** (include AI/education technology)
 
-1. **Half-yearly holidays begin Dec 24; no special classes allowed**  
-   School Education Department confirms 11-day break (Dec 24–Jan 3) for Classes 1–12 after half-yearly exams (ended Dec 22). Schools reopen Jan 4. Explicit ban on special/extra classes during the break; private schools face strict action for violations. Dec 23 is a normal working day.  
-   Sources: DT Next, OneIndia, Live Chennai.  
-   https://www.dtnext.in/news/tamilnadu/no-special-classes-during-half-yearly-holidays-says-tn-govt-warns-private-schools-of-action
+1. **11-day winter holidays start Dec 24; no special classes**  
+   TN School Education Department confirms half-yearly vacation for Classes 1-12 from Dec 24 to Jan 3, 2027 (reopen Jan 4). Ban on special classes during break; private schools warned of action. Dec 23 is last working day post-exams.  
+   Sources: Times of India, Business Standard, Jagran Josh.  
+   https://www.educationtimes.com/news/tamil-nadu-school-holidays-2026-11-day-winter-vacation-from-december-24-schools-to-reopen-on-january-4-2027/articleshow/136969528.cms
 
-2. **Bodhan AI (IIT Madras) releases four open multilingual education models**  
-   Indic Transcribe, Indic Speak (handles equations/formulae), Indic Translate (English + 22 scheduled languages, preserves layout), and Indic OCR. Released as open-weight digital public goods + affordable APIs under Bharat EduAI Stack, developed with AI4Bharat. Aimed at classrooms, EdTech, and public systems.  
-   Sources: The Hindu BusinessLine, digitalLEARNING.  
-   https://www.thehindubusinessline.com/info-tech/bodhan-ai-launches-four-foundational-models-to-strengthen-ai-infrastructure-for-education/article71844501.ece
+2. **6 lakh students await degrees amid 19 university V-C vacancies**  
+   Governor’s counsel informs Madras HC that convocations stalled due to absence of regular Vice-Chancellors in 19 state universities (rising to 20 in Jan). Acting V-Cs in only 4; impacts degrees, faculty hiring, rankings. Court directs resolution by Jan 4.  
+   Sources: The Hans India, Times of India, Dinamalar.  
+   https://www.thehansindia.com/news/cities/chennai/six-lakh-students-await-degrees-due-to-v-c-vacancies-guv-tells-hc-1154683
 
-3. **TN model schools continue premium AI tools for student tracking**  
-   Ongoing use of Claude/Gemini for performance dashboards, remedial teaching, and JEE prep in government model schools (pilot in Saidapet). Tablets provided for after-hours practice.  
-   Sources: Times of India, Elets.
+3. **IIT Madras Bodhan AI backs voice AI for public services**  
+   Partners with EkStep and others under EveryVoice Launchpad to support 25 orgs in education, healthcare etc. with computing, models, and 1 crore Voice AI minutes. Deployments from Jan 2027.  
+   Sources: DT Next.  
+   https://www.dtnext.in/news/chennai/iit-madras-incubated-bodhan-ai-to-support-25-organisations-in-deploying-voice-based-ai-solutions
+
+4. **TNeGA tender for AI higher education recommendation system**  
+   For TN Model Schools: AI-powered system for career guidance and higher education choices. Pre-bid Dec 30, bids by Jan 13 2027.  
+   Sources: Samayam Tamil.  
+   https://tamil.samayam.com/tamil-nadu/news/tnega-tender-ai-powered-higher-education-recommendation-system-tn-model-schools/articleshow/136980628.cms
+
+5. **TN trains govt school teachers on AI classroom tools**  
+   SCERT programme for PG teachers (Physics, Chemistry, Maths first) to create AI-generated videos, audio, interactive content using tools like NotebookLM, Claude, ChatGPT. Shift from state-made to teacher-created resources.  
+   Sources: BW Education.
 
 **b. Chennai / Tamil Nadu Politics**
 
-1. **DMK and PMK slam CM Vijay over UGC nominee in VC search committees**  
-   MK Stalin and Anbumani Ramadoss accuse the TVK-led government of yielding to the Governor by agreeing to include a UGC representative in Vice-Chancellor search panels (submission in Madras High Court on Annamalai University case). Demand withdrawal of the decision.  
-   Sources: The Hindu, Daily Pioneer.  
-   https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-government-has-succumbed-to-pressure-from-governor-says-anbumani/article71845502.ece
+1. **TN declares 24 districts drought-hit; ₹1,000 crore relief**  
+   Due to NE monsoon deficit. CM C. Joseph Vijay orders initial farmer relief and crop damage assessments. Cauvery belt among worst affected.  
+   Sources: The Hindu, DT Next.  
+   https://www.thehindu.com/news/national/tamil-nadu/northeast-monsoon-deficit-24-tamil-nadu-districts-declared-drought-affected-cm-vijay-orders-1000-crore-relief-to-farmers/article71847659.ece
 
-2. **Chennai Mayor Priya hails delimitation arrangement at GCC Council**  
-   Praises DMK for securing uniform 50% increase in parliamentary seats across states (TN to 59 Lok Sabha seats). Highlights opportunities for women MPs/MLAs and reserved seats. Council also saw debate over political colours on public infrastructure.  
+2. **Udhayanidhi Stalin remarks spark criticism; apology issued**  
+   Comments at Christmas event draw flak from Congress MLA Kanimozhi Santhosh and others; he apologises, says no insult intended. Politics around TVK-DMK dynamics continue.  
+   Sources: News9, Chennai Memes (X).  
+   https://www.news9live.com/state/tamil-nadu/udhayanidhi-stalin-apologises-over-remarks-against-congress-mla-says-no-insult-intended-3035954
+
+3. **Chennai Mayor Priya on delimitation and GCC Council**  
+   Hails 50% uniform increase in seats (TN LS to 59); council debates party colours on public infra and water issues.  
    Sources: The Hindu.  
    https://www.thehindu.com/news/cities/chennai/chennai-mayor-priya-hails-dmk-for-supporting-delimitation-bill/article71843982.ece
 
-3. **CM Vijay addresses Samathuva Christmas event with veiled political message**  
-   At TVK event in Neelankarai, Vijay narrates a “kutty story” emphasising love, patience, and service amid “slander and conspiracies.” Stresses inclusive welfare regardless of caste/religion; critics note avoidance of specific current controversies.  
-   Sources: The Hindu, DT Next, Indian Express.
+4. **Cabinet meeting tomorrow on Mekedatu, water issues**  
+   CM Vijay to chair; Cauvery, drinking water, drought on agenda.  
+   Sources: Various X briefings and reports.
 
 **c. Weather in India / Chennai**
 
-1. **Chennai today: Partly cloudy, dry, pleasant temperatures**  
-   Current ~24°C (early morning), high ~29°C, low ~24°C. Humidity high overnight (~80%), light winds. No significant rain expected in the city.  
-   Sources: Weather data, RMC Chennai.
+1. **Chennai: Partly cloudy, dry, 26°C now; high 30°C**  
+   No rain expected today or tomorrow. Humidity ~65%, light winds. Pleasant conditions continue.  
+   Sources: Weather forecast data.
 
-2. **Fresh rain spell for southern Tamil Nadu from Dec 24**  
-   Well-marked low-pressure area over southwest Bay of Bengal. Isolated heavy rain possible Dec 24–26 in Ramanathapuram, Thoothukudi, Tirunelveli, Kanniyakumari. Light showers in delta districts. Most of northern TN, including Chennai, stays dry; morning mist in hills/interiors.  
-   Sources: News9live, RMC Chennai.  
-   https://www.news9live.com/state/tamil-nadu/tamil-nadu-weather-report-morning-mist-moderate-rain-forecast-december-2026-3035723
+2. **AQI moderate to unhealthy for sensitive groups (~118-195)**  
+   Varies by station; PM2.5 elevated. Sensitive groups advised caution.  
+   Sources: AQI.news, CPCB stations.  
+   https://aqi.news/aqi/chennai
 
-3. **Chennai water situation remains critical**  
-   Reservoirs around 31% capacity amid twin monsoon shortfall. Alternate-day supply continues; authorities exploring abandoned quarries and pressing for Krishna water.  
-   Sources: Deccan Herald, India Today.
+3. **Reservoirs low (~31-35%); alternate-day water supply**  
+   Twin monsoon failure; Metro Water fixing pumps, exploring quarries. Mayor raises concerns at GCC.  
+   Sources: Deccan Herald, New Indian Express.  
+   https://www.deccanherald.com/india/tamil-nadu/as-groundwater-runs-dry-chennai-braces-for-a-harsh-summer-of-tankers-4264150
+
+4. **No significant rain for Chennai this week**  
+   Southern TN may see isolated showers from Dec 24; city stays mostly dry.  
+   Sources: Weathernews (X), forecasts.
 
 **d. Current / trending on X and high-readership social platforms**
 
-1. **School holiday rules and exam wrap-up**  
-   Widespread shares of the no-special-classes directive and Jan 4 reopening.
+1. **Drought declaration and farmer relief**  
+   Widespread shares of 24 districts and ₹1,000 crore package.
 
-2. **Politics: VC appointments, delimitation, and CM Vijay’s Christmas speech**  
-   Debate on state rights, GCC Council proceedings, and the “kutty story.”
+2. **School holidays and special bus arrangements**  
+   5,130 special buses for Christmas travel; holiday rules circulating.
 
-3. **Water crisis and weather updates**  
-   Reservoir levels, alternate-day supply, and southern TN rain alerts circulating.
+3. **Udhayanidhi remarks and political reactions**  
+   Criticism, apology, and memes on TVK-DMK dynamics.
 
-4. **Local entertainment and cricket**  
-   Mentions of films, Bigg Boss, and cricket players among city trends.
+4. **Water crisis discussions in GCC Council**  
+   Alternate-day supply, reservoir levels, and mosquito concerns.
+
+5. **Local traffic and holiday rush**  
+   Congestion as people leave Chennai for holidays.
 
 **e. AI-related and Technology news** (India focus, education, infrastructure)
 
-1. **HCLTech–AMD AI Factory Hub launched in Chennai**  
-   Hands-on facility for enterprises to test AMD Instinct GPUs, Ryzen AI/EPYC CPUs, and ROCm with HCLTech’s platform before scale deployment. Showcases on-device AI PCs for privacy, cost, and sovereignty.  
-   Sources: The Hindu, HCLTech.  
-   https://www.thehindu.com/business/Industry/hcltech-amd-launch-ai-infrastructure-testing-hub-in-chennai/article71844392.ece
+1. **HCLTech and AMD open AI Factory Hub in Chennai**  
+   For testing AI infrastructure with AMD GPUs/CPUs and ROCm before production scale. Focus on on-device AI.  
+   Sources: GKToday.  
+   https://www.gktoday.in/hcltech-and-advanced-micro-devices-open-chennai-artificial-intelligence-hub/
 
-2. **Bodhan AI models (IIT Madras) as digital public goods** (see Schools section)  
-   Major boost for multilingual, affordable classroom AI infrastructure.
+2. **IndiaAI Mission progress: 38,000+ GPUs onboarded**  
+   AIKosh with 9,500+ datasets; support for PhDs, labs. SOAR AI skilling hits 7.67 lakh enrolments. National AI Talent Mission aims for 1 crore youth.  
+   Sources: Various year-end reports.
 
-3. **Scaler plans ₹3,000 crore AI education infrastructure over 30 years**  
-   Bengaluru campus investment for AI research, faculty, incubation; aims for large-scale student capacity.  
-   Sources: The Hindu BusinessLine.
+3. **Bodhan AI voice solutions and education models** (see Schools)  
+   Strong local push for accessible AI in education and public services.
 
 ---
 
