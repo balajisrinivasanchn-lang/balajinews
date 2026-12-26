@@ -1,102 +1,106 @@
 **Chennai / Tamil Nadu Condensed News Update**  
-**Generated: 2026-12-25 18:07 IST**  
-**Coverage: Last 12-24 hours (approx. Dec 24 evening – Dec 25 evening)**
+**Generated: 2026-12-26 06:15 IST**  
+**Coverage: Last 12-24 hours (approx. Dec 25 evening – Dec 26 morning)**
 
 ---
 
 **a. Schools and Colleges** (include AI/education technology)
 
-1. **11-day half-yearly winter vacation ongoing; schools closed until Jan 3**  
-   Tamil Nadu schools (Classes 1-12 in government, aided and private institutions) remain closed from December 24, 2026 to January 3, 2027, and reopen on January 4. Department has banned special classes during the break. Christmas falls within the vacation.  
-   Sources: Times of India, Business Standard, Newstodaynet.  
+1. **11-day half-yearly winter vacation continues; schools closed until Jan 3**  
+   Tamil Nadu schools (Classes 1-12) remain closed from December 24, 2026 to January 3, 2027, reopening January 4. Special classes banned during the break which includes Christmas and New Year.  
+   Sources: Times of India, Education Times, Newstodaynet.  
    https://www.educationtimes.com/news/tamil-nadu-school-holidays-2026-11-day-winter-vacation-from-december-24-schools-to-reopen-on-january-4-2027/articleshow/136969528.cms
 
-2. **Bodhan AI (IIT Madras) launches four open multilingual models for education**  
-   On Dec 22, Bodhan AI (Centre of Excellence at IIT Madras, supported by Ministry of Education) with AI4Bharat released Indic Transcribe, Indic Speak, Indic Translate and Indic OCR as open-weight Digital Public Goods under Bharat EduAI Stack, covering 22 Indian languages for classrooms and EdTech. Affordable APIs available.  
-   Sources: DT Next, Hindu BusinessLine, Elets.  
-   https://www.dtnext.in/news/chennai/iit-madras-incubated-bodhan-ai-to-support-25-organisations-in-deploying-voice-based-ai-solutions
+2. **83 TN institutions in Centre’s Chips to Startup programme**  
+   36,841 people trained in semiconductor chip design; VIT Chennai led with 7,849 trainees. Data presented in Lok Sabha; over 6.58 lakh certified under FutureSkills PRIME.  
+   Source: New Indian Express.  
+   https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/25/83-tn-institutions-part-of-centres-chips-to-startup
 
-3. **Bodhan AI EveryVoice Launchpad offers free Voice AI to 25 organisations**  
-   Partnership with EkStep and COSS provides up to 1 crore free Voice AI minutes (up to 5 lakh per org) for education, health, agriculture and citizen services. Deployments expected from January 2027.  
-   Source: DT Next, Live Chennai.
+3. **AI education curriculum from Class 6 announced for 2027-28**  
+   School Education Minister Rajmohan said new AI and emerging technology skills curriculum for Classes 6-12 (basic to elective). No reduction in physical education classes; teacher vacancies to be filled.  
+   Source: Live Chennai.
 
-4. **Sports jerseys for government school students announced**  
-   Minister Rajmohan announced distribution of sports jerseys to government school students.  
-   Source: Zee News Tamil.
+4. **New Future Skills Centre in Chennai focusing on AI & cybersecurity**  
+   Hindustan Institute of Technology and Science (HITS) with NSDC and Ethnotech to launch centre for AI, ML, cyber security, cloud, robotics and more, with industry projects and certifications.  
+   Source: BW Education.
+
+5. **Government school teachers trained on AI tools for classrooms**  
+   SCERT training postgraduate teachers to create animated videos, interactive content using tools like ChatGPT, NotebookLM. Shift to teacher-generated digital resources.  
+   Source: BW Education.
+
+6. **IIT Madras expands AI, robotics and other programmes**  
+   Multiple new courses including AI, cyber security, robotics, sports analytics launched in recent years; Wadhwani School of Data Science and AI established.  
+   Source: Bhaskar English.
 
 **b. Chennai / Tamil Nadu Politics**
 
-1. **Christmas celebrated across TN; CM Vijay extends greetings**  
-   Thousands attended special Masses and prayers at churches including Santhome Cathedral and Annai Velankanni in Chennai. CM C. Joseph Vijay extended greetings emphasising love, compassion, peace and brotherhood. Police deployed at nearly 350 churches in Chennai for security.  
-   Sources: DT Next, Newstodaynet, Telangana Today.  
+1. **Christmas celebrated across TN; CM Vijay and leaders extend greetings**  
+   Special Masses at Santhome, Annai Velankanni and other churches. CM C. Joseph Vijay emphasised love, compassion and peace. Security tightened at ~350 churches in Chennai. Stalin and others also greeted.  
+   Sources: DT Next, The Hans India.  
    https://www.dtnext.in/news/tamilnadu/christmas-celebrated-across-tn-with-fervour-prayers-leaders-extend-greetings
 
-2. **MK Stalin challenges CM Vijay on social justice, state rights and Cauvery**  
-   DMK president MK Stalin taunted the CM over opening key policy files and challenged action on three major issues.  
-   Sources: Oneindia, DT Next, WION.
+2. **Chennai faces lowest reservoir levels since 2019; drought declared in 24 districts**  
+   Combined storage ~30%; alternate-day water supply since Dec 10. TN govt declared 24 districts drought-affected; Rs 1,000 crore relief. CM Vijay reviewing desalination and other measures.  
+   Sources: The Print, The Hindu, Business Standard.  
+   https://theprint.in/india/chennai-grapples-with-lowest-reservoir-levels-since-2019-renewing-fears-of-parched-summer-ahead/3136205/
 
-3. **Anbumani criticises TN government after green ammonia project shifts to Odisha**  
-   PMK leader Anbumani slammed the government after ACME moved its Rs 52,474-crore green ammonia project from Tamil Nadu to Odisha.  
-   Source: DT Next.
+3. **ED arrests two in alleged ₹5,900-crore LNS investment scheme**  
+   Enforcement Directorate action in Chennai; court remands after questioning. Promises of high monthly returns under probe.  
+   Source: NYOOOZ / local reports.
 
-4. **Coimbatore techie Swathi murder: severed head found; police hunt continues**  
-   Update on the brutal murder of IT employee Swathi in Coimbatore; relatives had refused body until head recovered. Police searching for suspect.  
-   Sources: DT Next, Zee News Tamil.
+4. **Chennai police booked 307 drunk-driving cases on Christmas Eve**  
+   Special checks also recorded helmet violations and vehicle seizures for rash driving.  
+   Sources: DT Next, The Hindu.
 
-5. **Chennai police book 307 drunk-driving cases on Christmas Eve**  
-   Special checks led to 307 drunken driving cases, 1,012 helmet violations, and 36 vehicles seized for rash driving.  
-   Sources: The Hindu, DT Next.  
-   https://www.thehindu.com/news/cities/chennai/307-cases-booked-for-drunken-driving-in-chennai-36-vehicles-seized-for-rash-and-speeding/article71855778.ece
-
-6. **AIADMK warns against unauthorised entry to Dec 27 general council meeting**  
-   Party issued warning ahead of its meeting.  
-   Source: DT Next.
+5. **Local infrastructure notes: road milling rules and highway project**  
+   Chennai Corporation requires milling before relaying roads; 43-km highway to connect Oragadam-Cheyyar industrial hubs tendered.  
+   Sources: DT Next, NYOOOZ.
 
 **c. Weather in India / Chennai**
 
-1. **Chennai Christmas Day: Partly cloudy, dry, max ~29-30°C, min ~22-24°C**  
-   Current conditions around 27°C, partly cloudy, high humidity, light NE winds. No rain expected today. Pleasant but humid.  
-   Sources: IMD/RMC Chennai, weather models, The Hawk.
+1. **Chennai today (Dec 26): Mostly cloudy to partly cloudy, dry, ~24°C current, max ~29°C**  
+   No rain expected; humidity high (~80%), light winds. Pleasant morning, warming through the day.  
+   Sources: Weather models, RMC outlooks.
 
-2. **Scattered light rain in parts of TN from Christmas; Chennai remains dry**  
-   Very light isolated rain likely in southern coastal TN, Western Ghats, Cauvery delta and Karaikal today. Moderate/heavy possible in Ramanathapuram from Dec 26. Rain activity increases towards Dec 29 in several districts. No fishermen warnings through Dec 27.  
-   Sources: RMC Chennai, New Kerala, TV9 Tamil, Asianet.  
-   https://www.newkerala.com/news/a/tn-receive-scattered-rainfall-from-christmas-day-dry-448.htm
+2. **Scattered light rain in parts of TN; Chennai stays dry**  
+   Isolated very light rain possible in Western Ghats and some southern/coastal areas. Moderate rain chance in Ramanathapuram later; activity may increase from Dec 29 in several districts. No major alerts for Chennai.  
+   Sources: RMC Chennai, TV9 Tamil, Asianet, Zee News Tamil.  
+   https://www.tv9tamilnews.com/tamil-nadu/tamil-nadu-weather-update-december-25th-chennai-imd-issues-light-rainfall-warning-to-southern-and-coastal-regions-130190.html
 
-3. **No major weather alerts for Chennai**  
-   City expected to stay predominantly dry over the next 24-48 hours with temperatures in the mid-20s to around 30°C.
+3. **No rain alerts or fishermen warnings currently for Chennai coast**  
+   City expected to remain predominantly dry over the next 24-48 hours.
 
 **d. Current / trending on X and high-readership social platforms**
 
-1. **Christmas / Merry Christmas from TN** — Widespread holiday greetings, church services photos and festive posts dominating local and national feeds.  
-2. **DMK Stalin mocks / challenges CM Vijay** — Political sparring over policy files, social justice and Cauvery circulating widely (WION and local coverage).  
-3. **Chennai police traffic checks and Christmas Eve safety** — Reports of drunk-driving cases and church security arrangements.  
-4. **Coimbatore Swathi murder updates** — Ongoing discussion on the case and police search.  
-5. **Weather and light rain outlook** — IMD/RMC updates on dry Chennai vs scattered rain elsewhere in TN.  
-6. **Gold price rise in Chennai** — Sovereign up by Rs 200 on Dec 25.
+1. **Christmas / Merry Christmas** — Continued holiday posts, church photos and greetings dominating feeds.  
+2. **Local Chennai trends** — Topics including Sanjay, MONSTER ERA BEGINS, #FPXMAS, #IranduVaanam, Harry Potter related.  
+3. **Water crisis and drought discussions** — Reservoir levels and alternate-day supply circulating.  
+4. **Political greetings and year-end reflections** — CM Vijay and opposition messages.  
+5. **AI and education skills** — Semiconductor training numbers and curriculum announcements shared.  
+6. **India-wide** — Broader trends around politics, demographics and festive content.
 
 **e. AI-related and Technology news** (India focus, education, infrastructure)
 
-1. **Bodhan AI (IIT Madras) launches four open models for multilingual education**  
-   Indic Transcribe, Speak, Translate and OCR released as open Digital Public Goods for Indian classrooms, supporting 22 languages with low-cost APIs.  
-   Sources: Hindu BusinessLine, Elets, ET Enterprise AI.  
-   https://enterpriseai.economictimes.indiatimes.com/news/industry/bodhan-ai-launches-four-foundational-models-to-strengthen-ai-infrastructure-for-education/136947008
+1. **Anand Mahindra: AI will reshape IT services, not eliminate them; bigger opportunity for India**  
+   In 2027 New Year message, compares AI to smartphone era; value in applications, domain knowledge and human judgement. IT industry must reinvent but opportunity larger.  
+   Sources: Moneycontrol, Business Standard, The Hindu, Economic Times.  
+   https://www.moneycontrol.com/news/business/if-ai-can-write-code-why-hire-thousands-of-engineers-anand-mahindra-answers-in-new-year-message-14111344.html
 
-2. **Bodhan AI + EkStep EveryVoice Launchpad**  
-   Free Voice AI minutes and infrastructure for 25 organisations to build language-accessible services; first deployments Jan 2027.  
-   Source: DT Next.
+2. **83 TN institutions supported under Chips to Startup; 36k+ trained**  
+   Strong semiconductor design skill pipeline in the state; FutureSkills PRIME certifications high.  
+   Source: New Indian Express.
 
-3. **Intel + BHASHINI bring offline multilingual AI to classrooms**  
-   Real-time transcription and translation on Intel Core Ultra AI PCs without internet, aiding regional-language learning.  
-   Source: 91mobiles.
+3. **IIT Madras-incubated Bodhan AI aims to train 1 million teachers by 2027**  
+   AI literacy for lesson planning, assessments and classroom support; national initiative.  
+   Source: BW Education.
 
-4. **Chennai Metro Phase II: additional tunnel boring machines**  
-   CMRL to deploy four more TBMs at Rs 140 crore to speed up underground work.  
-   Source: Live Chennai, Deccan Chronicle.
+4. **University of Western Australia campus in Chennai for AI & Data Science**  
+   First foreign university campus in TN; programmes in AI, data science, management.  
+   Source: Dinamalar / local reports.
 
-5. **TN approves 17 industrial projects worth Rs 97,060 crore**  
-   Expected to create over 40,000 jobs.  
-   Source: Live Chennai.
+5. **Chennai submarine cables confirmed as critical infrastructure; IndiaAI Mission data sought**  
+   Six international cables land in Chennai; MP sought state-wise IndiaAI GPU access details.  
+   Source: X post by Thamizhachi Th.
 
 ---
 
