@@ -1,110 +1,115 @@
 **Chennai / Tamil Nadu Condensed News Update**  
-**Generated: 2026-12-29 06:15 IST**  
-**Coverage: Last 12-24 hours (approx. Dec 28 afternoon – Dec 29 morning)**
+**Generated: 2026-12-29 18:10 IST**  
+**Coverage: Last 12-24 hours (approx. Dec 28 evening – Dec 29 evening)**
 
 ---
 
 **a. Schools and Colleges** (include AI/education technology)
 
 1. **11-day half-yearly winter vacation continues; schools closed until January 3**  
-   Government, aided and private schools for Classes 1-12 across Tamil Nadu remain closed from December 24, 2026 to January 3, 2027. Regular classes resume on January 4. Special classes are prohibited during the Christmas-New Year break. Third-term textbooks for Classes 1-7 to be distributed on reopening.  
-   Sources: Education Times, Live Chennai, Jagran Josh.  
-   https://www.educationtimes.com/news/tamil-nadu-school-holidays-2026-11-day-winter-vacation-from-december-24-schools-to-reopen-on-january-4-2027/articleshow/136969528.cms
+   Government, aided and private schools for Classes 1-12 across Tamil Nadu remain closed from December 24, 2026 to January 3, 2027. Regular classes resume on January 4. Special classes are strictly prohibited during the Christmas-New Year break.  
+   Sources: Newstodaynet, India.com, OneIndia.  
+   https://newstodaynet.com/2026/12/24/tamil-nadu-schools-to-get-11-day-winter-vacation/
 
-2. **HCLTech launches AMD AI Factory Hub in Chennai**  
-   Enterprises get a hands-on environment to test and validate AMD + HCLTech AI Factory solutions (Instinct GPUs, Ryzen AI, EPYC, ROCm) before large-scale deployment. Also showcases on-device AI PCs for privacy and cost control. Announced Dec 22; coverage continues.  
-   Source: HCLTech, The Hindu.  
-   https://www.hcltech.com/press-releases/hcltech-launches-amd-ai-factory-hub
+2. **Governor Arlekar urges graduates to become job creators at VISTAS convocation**  
+   TN Governor Rajendra Vishwanath Arlekar addressed the 17th annual convocation of Vels Institute of Science, Technology and Advanced Studies (VISTAS) at Pallavaram on Dec 28/29. He emphasised education beyond degrees, skills, innovation and entrepreneurship. Honorary doctorates conferred on Saidai S Duraisamy, Vijay Sethupathi and Mary Kom.  
+   Source: New Indian Express.  
+   https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/29/education-must-go-beyond-degrees-create-job-providers-governor-rajendra-arlekar
 
-3. **Tamil Nadu SCERT trains government school teachers on AI tools**  
-   Postgraduate teachers in Physics, Chemistry and Maths being trained to create animated videos, audio, images and interactive resources using tools like ChatGPT, Claude, NotebookLM. Shift from state-made to teacher-created content. First phase ending October 2026; classroom use from November.  
-   Source: BW Education.  
-   https://www.bweducation.com/article/tamil-nadu-trains-government-school-teachers-to-use-ai-tools-in-classrooms-630993
-
-4. **University of Western Australia campus in Chennai offers AI and Data Science courses**  
-   First foreign university campus in Tamil Nadu (Velachery). Undergraduate programmes in Computer Science, Data Science, Advanced Computer Science (AI) and Business. Inaugurated by Industries Minister.  
-   Source: Dinamalar.  
-   https://www.dinamalar.com/news/kalvimalar-news-en/oz-varsity-campus-in-chennai-to-offer-global-courses-in-ai-data-science-and-management/62727
-
-**b. Chennai / Tamil Nadu Politics**
-
-1. **All-party meeting adopts resolution opposing Mekedatu dam; CM Vijay to lead delegation to PM Modi**  
-   Chaired by CM C. Joseph Vijay on Dec 28 at Kalaivanar Arangam. 12 parties including DMK, AIADMK, Congress, BJP unanimously opposed Karnataka’s Mekedatu project and NBWL clearance for 20 boreholes in Cauvery Wildlife Sanctuary. All-party team to meet PM soon.  
-   Sources: The Hindu, The South First, Indian Express.  
-   https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-all-party-meeting-mekedatu-dam-cm-vijay-chennai/article71864177.ece
-
-2. **AIADMK General Council held amid rift; senior leaders skip meeting**  
-   Dec 27 meeting at Ramachandra Convention Centre, Thiruvanmiyur. Six senior leaders/former ministers (including SP Velumani) stayed away. EPS consolidated position; 19 resolutions passed targeting TVK government; organisational elections deadline extended to 2027.  
-   Sources: Hindustan Times, ANI, ChennaiVision.  
-   https://www.hindustantimes.com/india-news/aiadmk-rift-deepens-as-senior-leaders-skip-key-party-meeting-101798400000699.html
-
-3. **TN government orders changes to Muthalvar Padaippagam after row over TVK colours**  
-   GCC directed to modify red-and-yellow colour scheme of the Tondiarpet building after objections it resembled ruling party colours. Work to be completed within days; all zones to get HQ approval for colour schemes of public buildings.  
-   Source: The Hindu.  
-   https://www.thehindu.com/news/cities/chennai/tn-govt-orders-changes-to-muthalvar-padaippagam-after-row-over-tvk-colours/article71862285.ece
-
-4. **Chennai: 938 cases booked, 958 arrested for smuggling ration goods and LPG cylinders in 2026**  
-   Police action against PDS commodity and LPG smuggling continues.  
-   Source: DT Next.
-
-**c. Weather in India / Chennai**
-
-1. **Chennai: Partly cloudy with light rain/drizzle possible; current around 25°C**  
-   High ~30°C, low ~25°C. Humidity high (80-90%+). Isolated light showers likely today and overnight. No major heavy rain alert for city itself.  
-   Source: Weather forecast data (IMD-aligned).
-
-2. **Rain likely in 15 Tamil Nadu districts on December 29**  
-   IMD/RMC Chennai forecasts light to moderate rain (with thunder possible) in Cuddalore, Thanjavur, Tiruvarur, Mayiladuthurai, Nagapattinam, Pudukkottai, Sivaganga, Ramanathapuram, Madurai, Virudhunagar, Theni, Tenkasi, Thoothukudi, Tirunelveli and Kanniyakumari. Coastal and southern districts mainly. Light fog possible early morning in Nilgiris, Theni, Coimbatore.  
-   Sources: Live Chennai, TV9 Tamil, ETV Bharat.  
-   https://www.livechennai.com/detailnews.asp?catid=42&newsid=85956&nav=n
-
-3. **Chennai water shortage: Poondi reservoir supply halted, storage at ~3.65%**  
-   Poondi at 118 mcft (3.65% of 3,231 mcft). Combined five major reservoirs ~30% (3,546 mcft of 11,757). Supply reduced; alternate sources being used. Concerns for summer amid below-normal monsoons.  
-   Sources: DT Next, Live Chennai, Daily Thanthi.  
-   https://www.dtnext.in/news/chennai/chennai-water-shortage-poondi-lake-supply-halted-as-reservoir-levels-fall
-
-**d. Current / trending on X and high-readership social platforms**
-
-1. **Mekedatu dam and all-party meeting**  
-   Heavy discussion on TN unity against Karnataka project, CM Vijay’s leadership of delegation, and Cauvery water rights.
-
-2. **AIADMK General Council and internal dynamics**  
-   Coverage of resolutions, skipped senior leaders, and EPS consolidation.
-
-3. **Chennai water crisis and reservoir levels**  
-   Posts on Poondi halt, low storage (~30% combined), and summer concerns circulating widely.
-
-4. **Local weather updates and rain arrival**  
-   Accounts sharing sudden light rain in Chennai and IMD alerts for 15 districts.
-
-5. **International trends**  
-   Cuba, Bangladesh, Sheikh Hasina, Trump, Venezuela continuing to trend in India/Chennai snapshots.
-
-**e. AI-related and Technology news** (India focus, education, infrastructure)
-
-1. **L&T’s Vyoma.AI launches LTN Compute with Nvidia as founding investor**  
-   Gigawatt-scale AI factory planned in India (aligned with Nvidia DSX). Nvidia took 14% stake (~Rs 218.6 crore). First phase includes 10,000 Nvidia B300 GPUs at Chennai campus for Together AI; commissioning targeted Jan 2027. Strengthens sovereign AI capacity.  
-   Sources: The Hindu, Business Standard, The Week.  
-   https://www.thehindu.com/business/Industry/lt-nvidia-join-hands-to-build-gigawatt-scale-ai-factory-in-india/article71865398.ece
-
-2. **HCLTech AMD AI Factory Hub in Chennai**  
-   Hands-on testing hub for enterprise AI workloads using AMD hardware and HCLTech AI Factory. Supports local AI PC inference for privacy/sovereignty.  
-   Source: HCLTech press release.  
-   https://www.hcltech.com/press-releases/hcltech-launches-amd-ai-factory-hub
-
-3. **Centre to support at least two firms for India’s first trillion-parameter AI models**  
-   Under IndiaAI Mission, MeitY backing players including Sarvam and Soket. Nine startups already launched 15 indigenous models. Aim for frontier models.  
-   Source: Moneycontrol.  
-   https://www.moneycontrol.com/artificial-intelligence/india-sets-sights-on-its-first-trillion-parameter-ai-model-centre-looks-to-back-at-least-two-firms-article-14112234.html
+3. **GCC upgrading five Corporation schools for 1,300 more students**  
+   Greater Chennai Corporation constructing integrated buildings and upgrading infrastructure at five schools (Puliyur, Jones Road, West Mambalam, Maduvinkarai, Athipet) at Rs 41.34 crore under CITIIS. Additional capacity expected from 2027-28.  
+   Source: DT Next.  
+   https://www.dtnext.in/news/chennai/chennai-makeover-of-5-corporation-schools-to-create-space-for-1300-more-students-next-year
 
 4. **Intel and BHASHINI bring offline multilingual AI to classrooms**  
-   Real-time translation and transcription on Intel Core Ultra AI PCs via BHASHINI’s Vidyalekha, running locally without internet. Helps regional language learners.  
+   Partnership enables real-time translation, transcription and speech tools via BHASHINI’s Vidyalekha on Intel Core Ultra AI PCs, running locally without internet. Supports regional languages and digital inclusion.  
    Source: 91mobiles.  
    https://www.91mobiles.com/updates/intel-and-bhashini-bring-offline-multilingual-ai-to-classrooms-across-india/
 
-5. **Techno Digital 36 MW AI-ready data centre operational in Siruseri, Chennai**  
-   $175 million investment; 200,000+ sq ft, ~2,400 high-density racks, AI workloads up to 50+ kW/rack. Part of $1 billion national plan.  
-   Sources: Economic Times, company announcements.
+**b. Chennai / Tamil Nadu Politics**
+
+1. **All 38 districts declared drought-affected; CM Vijay allocates Rs 6,000 crore relief**  
+   After northeast monsoon deficit (~29% below normal), TN government on Dec 29 declared remaining 14 districts (including Chennai, Coimbatore, Tirunelveli) drought-hit. Rs 3,000 crore for crop relief, drinking water and mitigation; another Rs 3,000 crore for rural employment under VB-G RAM G.  
+   Sources: The Hindu, Indian Express, India Today, DT Next.  
+   https://www.thehindu.com/news/national/tamil-nadu/northeast-monsoon-deficit-tamil-nadu-govt-declares-entire-state-drought-affected/article71867440.ece
+
+2. **CM Vijay visits Ambasamudram (Tirunelveli): inaugurates projects, roadshow, meets Kani tribals**  
+   On Dec 29, CM C. Joseph Vijay flew to Thoothukudi, helicopter to Agasthiyarpatti/Cambridge School. Inaugurated works worth ~Rs 418 crore, laid foundations for more, distributed ~Rs 170 crore welfare aid to 55,000+ beneficiaries. Held roadshow and interacted with Kani tribal community (second CM visit after Kamaraj).  
+   Sources: Hans India, Deccan Chronicle, Outlook, Newstodaynet.  
+   https://www.thehansindia.com/news/national/tn-cm-distributes-welfare-aid-interacts-with-artisans-inaugurates-infra-projects-1157218
+
+3. **All-party meet opposes Mekedatu; CM Vijay to lead delegation to PM Modi**  
+   All-party meeting chaired by CM Vijay adopted resolutions against Karnataka’s Mekedatu dam project. CM to lead delegation to Prime Minister seeking intervention.  
+   Sources: NYOOOZ / DT Next brief, New Kerala.  
+   https://www.nyoooz.com/chennai/brief/2026-12-29
+
+4. **AIADMK General Council consolidates under EPS amid boycott by senior leaders**  
+   Meeting in Chennai (Thiruvanmiyur) passed 19 resolutions supporting Edappadi K. Palaniswami, targeting TVK government, and extending organisational elections to 2027. Several former ministers skipped the session.  
+   Sources: Indian Express, Hindustan Times.  
+   https://indianexpress.com/article/political-pulse/edappadi-k-palaniswami-aiadmk-general-council-2026-palaniswami-solidifies-control-amid-dissident-boycott-and-tvk-challenge-11024318/
+
+5. **Scheduled power cut in parts of Chennai (Annasalai area) on Dec 29**  
+   TANGEDCO maintenance: 10 AM to 3 PM in areas including Triplicane, Presidency College, Madras University campus, Wallajah Road and surrounding streets.  
+   Source: Daily Jagran.  
+   https://www.thedailyjagran.com/india/news/chennai-power-cut-on-dec-29-tangedco-announced-5hour-electricity-outage-on-tuesday-check-areas-10341625
+
+**c. Weather in India / Chennai**
+
+1. **Chennai: Cloudy with light showers/drizzle; current ~28°C**  
+   Partly cloudy to mostly cloudy. High around 29-31°C, low 24-26°C. Humidity high (~80-90%). Light to moderate rain/drizzle possible in isolated pockets; intermittent showers reported in several areas (Egmore, T. Nagar, Saidapet etc.).  
+   Source: RMC Chennai / weather data.
+
+2. **Rain and thunderstorms likely in 15+ Tamil Nadu districts today**  
+   RMC Chennai: Light to moderate rain with thunder/lightning possible in Cuddalore, Thanjavur, Tiruvarur, Mayiladuthurai, Nagapattinam, Pudukkottai, Sivaganga, Ramanathapuram, Madurai, Virudhunagar, Theni, Tenkasi, Thoothukudi, Tirunelveli, Kanniyakumari and coastal/KTCC districts including Chennai. Driven by atmospheric circulations over Bay of Bengal and Indian Ocean.  
+   Sources: DT Next, Zee News Tamil, DD India.  
+   https://www.dtnext.in/news/chennai/light-showers-and-cloudy-skies-prevail-in-chennai-rmc-forecasts-rain-across-16-tamil-nadu-districts-until-4-pm
+
+3. **Drought declaration covers entire state amid monsoon deficit**  
+   Northeast monsoon shortfall has led to statewide drought declaration, raising drinking water and agricultural concerns even as light rain arrives in parts of the state.  
+   Source: Multiple (see Politics section).
+
+**d. Current / trending on X and high-readership social platforms**
+
+1. **#CMVijayInNellai and CM Vijay’s Ambasamudram visit**  
+   Roadshow, welfare distribution, project inaugurations and Kani tribal outreach trending locally.
+
+2. **Drought declaration for all 38 districts and Rs 6,000 crore package**  
+   Wide discussion on relief measures, drinking water and rural jobs.
+
+3. **Mekedatu dam opposition and all-party unity**  
+   Coverage of resolutions and planned delegation to PM Modi.
+
+4. **Local weather and light rain in Chennai**  
+   Users sharing intermittent showers and IMD alerts for multiple districts.
+
+5. **Broader India trends**  
+   Cuba, #IAFAlwaysReady, Amrit Bharat Express, political rallies and sports continuing in national/Chennai snapshots.
+
+**e. AI-related and Technology news** (India focus, education, infrastructure)
+
+1. **HCLTech launches AMD AI Factory Hub in Chennai**  
+   Hands-on environment for enterprises to test AMD + HCLTech AI Factory solutions (Instinct GPUs, Ryzen AI, EPYC, ROCm). Includes on-device AI PCs for privacy, cost and sovereignty.  
+   Sources: HCLTech, OEM Update, The Machine Maker.  
+   https://www.oemupdate.com/automation/news-update-automation/hcltech-launches-ai-factory-hub-in-chennai/
+
+2. **India aims for first trillion-parameter AI models; Centre to back at least two firms**  
+   Under IndiaAI Mission, support for domestic players including Sarvam AI and Soket. Nine startups already released 15 indigenous models.  
+   Source: Moneycontrol.  
+   https://www.moneycontrol.com/artificial-intelligence/india-sets-sights-on-its-first-trillion-parameter-ai-model-centre-looks-to-back-at-least-two-firms-article-14112234.html
+
+3. **L&T’s Vyoma.AI launches NVIDIA-backed LTN Compute; plans gigawatt-scale AI factory**  
+   NVIDIA as founding investor. Facility aligned with NVIDIA DSX for training/inference capacity in India.  
+   Sources: Indian Chemical News, Analytics India Mag.
+
+4. **MeitY draft AI framework raises maker-level liability concerns for fine-tuners**  
+   Industry flags feasibility and innovation risks over proposed obligations for entities that substantially modify or fine-tune AI models.  
+   Source: Moneycontrol.  
+   https://www.moneycontrol.com/news/business/startup/industry-flags-feasibility-innovation-risks-as-meity-weighs-maker-level-liability-for-ai-fine-tuners-14112869.html
+
+5. **Microsoft emphasises voice-first, multilingual, affordable AI for India**  
+   Puneet Chandok highlights four cloud regions (including Chennai), sovereign capacity and shift from pilots to delivered impact.  
+   Source: Hindustan Times.  
+   https://www.hindustantimes.com/business/voicefirst-multilingual-and-affordable-puneet-chandok-on-building-ai-for-india-101798525664250.html
 
 ---
 
