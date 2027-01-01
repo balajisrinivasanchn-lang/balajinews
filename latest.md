@@ -1,121 +1,104 @@
 **Chennai / Tamil Nadu Condensed News Update**  
-**Generated: 2027-01-01 06:15 IST**  
-**Coverage: Last 12-24 hours (approx. Dec 31 afternoon – Jan 1 early morning)**
+**Generated: 2027-01-01 18:07 IST**  
+**Coverage: Last 12-24 hours (approx. Dec 31 afternoon – Jan 1 evening)**
 
 ---
 
 **a. Schools and Colleges** (include AI/education technology)
 
-1. **11-day half-yearly winter vacation continues; schools closed until January 3, reopen Jan 4**  
-   Government, aided and private schools for Classes 1-12 across Tamil Nadu remain closed from December 24, 2026 to January 3, 2027. Regular classes resume on Monday, January 4. Special classes are strictly prohibited during the Christmas-New Year break. Headmasters have been given instructions for textbook distribution and return of corrected half-yearly papers on reopening day.  
-   Sources: Live Chennai, Business Standard, Times Now, DT Next.  
-   https://www.livechennai.com/detailnews.asp?catid=30&newsid=85841&nav=n
+1. **Half-yearly winter vacation continues; schools closed until January 3, reopen Jan 4**  
+   Government, aided and private schools for Classes 1-12 across Tamil Nadu remain closed from December 24, 2026 to January 3, 2027. Regular classes resume on Monday, January 4. Special classes are strictly prohibited. On reopening, third-term textbooks for Classes 1-7 and corrected half-yearly papers are to be distributed. New Year’s Day is also a state public holiday.  
+   Sources: Live Chennai, DT Next, Business Standard, Education Times.  
+   https://www.livechennai.com/detailnews.asp?newsid=85834
 
-2. **AI impact hits campus placements: TN’s 650 engineering colleges see reduced on-campus hiring**  
-   Major IT firms have scaled back on-campus recruitment. Top 15-20 colleges still attract hundreds of companies while others see far fewer visits. Gravity data indicates selective FY27 hiring plans (e.g., TCS ~25,000, Infosys ~20,000). AI investment by companies is linked to ~20% reduction in campus offers.  
+2. **University of Madras urges students to join online Thirukkural quiz**  
+   Circular encourages participation in the MyGov-hosted quiz linked to Kashi Tamil Sangamam. Deadline extended to January 14; available in multiple languages including Tamil. Aims to build awareness of classical Tamil literature.  
+   Source: DT Next (Jan 1).  
+   https://www.dtnext.in/news/chennai/university-of-madras-urges-students-to-participate-in-online-thirukkural-quiz
+
+3. **AI impact continues on campus placements in TN’s ~650 engineering colleges**  
+   Major IT firms have reduced on-campus hiring. Top colleges still draw many companies; others see sharp drops. Gravity platform data points to lower FY27 on-campus numbers (TCS ~25k, Infosys ~20k range). AI investment linked to ~20% fewer offers.  
    Source: Tamil Goodreturns (Dec 31).  
    https://tamil.goodreturns.in/news/ai-impact-on-campus-placements-tamil-nadus-650-engineering-colleges-face-hiring-challenges-086703.html
 
-3. **GCC upgrades five Corporation schools to add capacity for ~1,300 more students**  
-   Greater Chennai Corporation is completing integrated buildings and infrastructure upgrades at five schools (Puliyur, Jones Road, West Mambalam, Maduvinkarai, Athipet) under CITIIS at a cost of Rs 41.34 crore. Nearly 95% work done; expected ready by early January for 2027-28 academic year. Includes smart boards, labs and extra classrooms.  
+4. **GCC infrastructure upgrades at five Corporation schools nearly complete**  
+   Integrated buildings and upgrades (smart boards, labs, extra classrooms) at Puliyur, Jones Road, West Mambalam, Maduvinkarai and Athipet under CITIIS (Rs 41.34 crore). ~95% done; capacity for ~1,300 more students from 2027-28.  
    Source: DT Next (Dec 27).  
    https://www.dtnext.in/news/chennai/chennai-makeover-of-5-corporation-schools-to-create-space-for-1300-more-students-next-year
 
-4. **Ongoing AI push in government schools and model schools**  
-   Thannilai Katral Thittam (AI self-learning) continues in 500 middle schools. Model schools (pilot at Saidapet CoAE) use premium Claude/Gemini subscriptions for performance dashboards, practice questions and remedial teaching for competitive-exam students. Tools shared across districts.  
-   Sources: Elets Digital Learning, earlier TOI reports.
-
-5. **IIT Madras-incubated Bodhan AI aims to train 1 million teachers by 2027**  
-   National AI Literacy for Teachers programme focuses on lesson planning, assessments, content generation and multilingual support. First public cohort expected around Teachers’ Day; pilots underway.  
-   Source: BW Education.  
-   https://www.bweducation.com/article/iit-madras-incubated-bodhan-ai-to-train-1-million-teachers-by-2027-606000
+5. **Ongoing AI education initiatives in government schools**  
+   Teacher training on AI tools (ChatGPT, Claude, Gemini, etc.) for content creation continues via SCERT. Thannilai Katral Thittam (AI self-learning) active in 500 middle schools. Model schools use premium AI for performance dashboards and remedial teaching. AI curriculum planned from Class 6 in 2027-28.  
+   Sources: Earlier EdexLive, TOI, Digital Learning reports.
 
 **b. Chennai / Tamil Nadu Politics**
 
-1. **Major IPS promotions and reshuffle effective January 1, 2027**  
-   Greater Chennai Police Commissioner A. Amalraj promoted to DGP and continues in the post. Director General of Prisons K. Shankar also elevated to DGP. Eight officers promoted to ADGP (including Kapil Kumar C. Saratkar to newly created Anti-Narcotic Task Force). Multiple IGP/DIG postings and transfers across Chennai zones and districts (e.g., new Additional Commissioners in North/South).  
-   Sources: The Hindu, DT Next, New Indian Express, Indian Masterminds (Dec 30-31).  
-   https://www.thehindu.com/news/cities/chennai/chennai-police-commissioner-amalraj-promoted-as-dgp-10-ips-officers-elevated-in-tamil-nadu/article71873301.ece
+1. **Political leaders issue New Year 2027 greetings**  
+   CM C. Joseph Vijay (TVK) shared an AI-generated video message calling for collective progress and a successful Tamil Nadu. DMK chief M.K. Stalin, AIADMK’s Edappadi K. Palaniswami and BJP’s Nainar Nagenthran also extended wishes for peace, prosperity and positive change. Governor Rajendra Vishwanath Arlekar urged rededication to Viksit Bharat 2047.  
+   Sources: News18, TV9, The Hawk, Newstodaynet, CMO Tamil Nadu X.  
+   https://www.news18.com/agency-feeds/tamil-nadu-welcomes-2027-with-temple-visits-prayers-new-year-greetings-10491899.html
 
-2. **New Year security measures and drug busts in Chennai**  
-   Heavy police deployment for New Year celebrations. Chennai police nabbed five with cocaine and LSD stamps in Vadapalani and Maduravoyal ahead of NY bash. Broader statewide security arrangements reported earlier.  
-   Source: DT Next (Dec 31).
+2. **Chennai and TN welcome 2027 with large-scale security**  
+   Thousands gathered at Marina, Elliot’s and other beaches. Greater Chennai Police deployed ~19,000 personnel + 1,500 Home Guards; 425 vehicle checkpoints; drones and special teams. Statewide ~70,000 personnel. Hotel/club events capped at 1 am; sea bathing banned. Firecrackers restricted in public areas.  
+   Sources: The Hindu, DT Next, Live Chennai, Newstodaynet.  
+   https://www.thehindu.com/news/cities/chennai/chennai-rings-in-2027-with-celebrations-elaborate-police-security-in-place/article71877811.ece
 
-3. **AIADMK internal issues continue; Velumani demands EPS resignation**  
-   Rebel leader S.P. Velumani questioned Palaniswami’s leadership and demanded resignation, citing electoral performance and internal branding of dissidents. Follows General Council meeting that backed EPS amid boycott by several former ministers.  
-   Source: India Today (Dec 30).  
-   https://www.indiatoday.in/india/tamil-nadu/story/aiadmk-crisis-sp-velumani-demands-edappadi-palaniswami-resignation-ptag-3071455-2026-12-30
+3. **By-election announcements expected in January**  
+   Reports indicate Election Commission may announce schedule soon for vacant seats including Kolathur, Perundurai and Ambasamudram (court clearances noted for some). Other seats await petition outcomes.  
+   Source: Live Chennai / related reports.
 
-4. **Kolathur bypoll speculation; Stalin unlikely to contest**  
-   DMK examining options including Chennai Mayor R. Priya and former MLA B. Ranganathan. By-elections expected in Kolathur, Ambasamudram and Perundurai after Special Summary Revision ends Jan 4.  
-   Sources: DT Next, News Today (Dec 29-30).
-
-5. **New Year greetings from political leaders**  
-   MK Stalin extended New Year 2027 greetings to the people of Tamil Nadu. Other leaders and parties also issued messages amid ongoing political discourse.  
-   Source: NewKerala (Dec 31).
+4. **Recent opposition criticism of “Victory Festival” amid drought**  
+   Stalin and Palaniswami questioned the planned state-level Vettri Tamil Nadu Thiruvizhaa (Madurai, Jan 12-14) while districts face drought, citing costs and administrative focus.  
+   Source: News18 (Dec 30).
 
 **c. Weather in India / Chennai**
 
-1. **Chennai today (1 Jan): Partly cloudy to mostly cloudy, 24–30°C, no rain**  
-   Current conditions around 24°C (early morning), high humidity (~87%), partly cloudy. Daytime max near 30°C, overnight min ~24-25°C. Predominantly dry in the city; 0% precipitation chance today.  
+1. **Chennai today: Partly to mostly cloudy, dry, 24–31°C**  
+   Current conditions around 27°C, humidity ~68%, mostly cloudy. Daytime max ~31°C, overnight min ~24-25°C. No precipitation expected in the city.  
    Source: Weather forecast data.
 
-2. **Light to moderate rain possible in parts of Tamil Nadu till January 7; fishermen advisory**  
-   IMD Chennai forecasts light to moderate rain with thunder/lightning at isolated places in TN and Puducherry. Early morning light fog possible in north TN. Strong winds (55–65 kmph) likely over south TN coast, Gulf of Mannar and Kumari Sea till Jan 5 — fishermen advised not to venture. Mostly dry thereafter until activity resumes later.  
-   Sources: Live Chennai, earlier RMC reports.  
-   https://www.livechennai.com/detailnews.asp?catid=23&newsid=77621&nav=n
+2. **Very light rain possible in southern coastal and delta districts**  
+   IMD Chennai: Isolated very light rain today in southern coastal TN, delta districts and Karaikal due to northeasterly winds. Dry elsewhere. Light fog possible early morning in northern interior. Strong winds (45-55 kmph, gusts 65) over south TN coast, Gulf of Mannar and Comorin Sea till Jan 3 — fishermen advised against venturing.  
+   Sources: Live Chennai, Times Now Tamil, IMD-ChennaiRmc.  
+   https://www.livechennai.com/detailnews.asp?catid=92&newsid=86099
 
-3. **No major rain alert for Chennai city today**  
-   City expected to remain largely dry with cloudy skies. Statewide drought conditions persist from earlier NE monsoon deficit, though recent isolated showers provided some relief in parts.
+3. **Northeast monsoon may linger until mid-January**  
+   Prevailing conditions support possible continuation of monsoon activity into mid-January in parts of the state. No major city-level rain alert for Chennai.
 
 **d. Current / trending on X and high-readership social platforms**
 
-1. **Happy New Year / #Welcome2027 / Happy 2027 dominating**  
-   New Year greetings and celebrations are the top trends across India and Chennai, with millions of posts. Leaders, celebrities and users sharing wishes.  
-   Sources: XTrends, Trends24, local posts.
+1. **#HappyNewYear2027 / Happy New Year dominating**  
+   Top trend in Chennai and India (millions of posts). Celebrations, greetings from leaders, celebrities (including CSK) and users.  
+   Sources: XTrends, Trends24, Endless, local posts.
 
-2. **Film-related trends: #SpiritPreTeaser / #Prabhas / Father movie**  
-   SPIRIT YEAR BEGINS, #SpiritPreTeaser, #FatherEmotionalBlockbuster and related hashtags trending alongside New Year posts.  
-   Sources: XTrends Chennai/India.
+2. **Entertainment trends: #RC17, #GoaRocks, #LoveAndWar, Grok 5**  
+   Film-related hashtags (#RC17, #Suriya48, #Ayothi, #Arasan) and #GoaRocks rank high. Grok 5 continues to appear.  
+   Sources: Chennai/India trend trackers.
 
-3. **Broader India trends include religious and cultural hashtags**  
-   Topics such as Shri Hari Vishnu, Sanatan Dharma, #SayNoToWesternCulture and various New Year variants continue to appear.  
-   Sources: Multiple trend trackers.
+3. **Local New Year coverage and security discussions**  
+   Posts about Marina/Elliot’s crowds, police deployments, temple visits and traffic.  
+   Sources: The Hindu Chennai, TV9 Tamil, user videos.
 
-4. **Local Chennai engagement on politics and security**  
-   Discussions around IPS reshuffle, New Year security, and ongoing political commentary on TVK government and AIADMK issues.  
-   Sources: X keyword posts and news shares.
-
-5. **Entertainment and other viral topics**  
-   Jailer 2, DRAGON INFERNO and various regional trends mixed with New Year content.  
-   Sources: Chennai trend lists.
+4. **Other high-engagement topics**  
+   Birthday-related hashtags, religious greetings (उत्तम स्वास्थ्य etc.), and sports (cricket, Formula 1) mixed with New Year content.
 
 **e. AI-related and Technology news** (India focus, education, infrastructure)
 
-1. **IndiaAI Mission: 244 Data and AI Labs sanctioned; only 27 operational**  
-   Labs at NIELIT centres are live; remaining 217 at ITIs and polytechnics (mostly Tier-2/3) still in procurement/infrastructure stage. ~9,900 students registered, ~4,374 certified so far. Rs 42.80 crore released to states.  
-   Sources: Digital Learning, CASRAI, multiple reports (Dec 24).  
-   https://digitallearning.eletsonline.com/2026/12/indiaai-data-ai-labs-nielit/
+1. **Centre plans to expand government-funded AI labs eightfold by end-2027**  
+   Target of 217 additional Data & AI Labs (currently ~27 operational) at ITIs and polytechnics to impart foundational skills beyond metros. Part of broader IndiaAI Mission efforts.  
+   Source: Economic Times (Jan 1).  
+   https://m.economictimes.com/tech/artificial-intelligence/centre-plans-to-expand-government-funded-ai-labs-eightfold-by-2027/articleshow/137209766.cms
 
-2. **Scaler plans ₹3,000 crore AI education expansion over 30 years**  
-   Includes new 1 million sq ft campus in Bengaluru Electronic City (initial ₹300 crore) to host up to 10,000 students, plus AI innovation lab and incubation. Offline programmes already growing 40-50% annually.  
-   Sources: NewsBytes, BW Education (Dec 30).
+2. **IndiaAI Mission status: 244 labs sanctioned, 27 operational**  
+   NIELIT centres running; remaining 217 at ITIs/polytechnics in 23 states/UTs still in procurement. ~9,900 students registered, ~4,374 certified. Funding released.  
+   Sources: EdexLive, CASRAI, Fortune India (Dec 24-26).
 
-3. **Google partnerships: AI-led university MoU, Rs 85 crore grant, JEE practice tests in Gemini**  
-   MoU with MSDE for India’s first AI-enabled state university at CCS University Meerut. Google.org grant to Wadhwani AI for 75 million students by 2027. Full-length JEE Main practice tests launched in Gemini.  
+3. **TN AI education momentum continues**  
+   Teacher training for AI-generated content, PAL scheme in 500 schools, model school premium AI tools, and planned Class 6+ AI curriculum for 2027-28. Knowledge City infrastructure progressing in Tiruvallur.  
+   Sources: Earlier TOI, Digital Learning, Hindu reports.
+
+4. **IIT Kharagpur to establish India’s first Physical AI School**  
+   Benjamin Gupta School of Physical AI (Rs 35 crore investment) focusing on intelligent robotics, digital twins and autonomous systems.  
    Source: BW Education.
-
-4. **Tripura partners with Google and IIT Madras for AI teacher training and online classes**  
-   AI Educator Series (Gemini/NotebookLM) for teachers; Project Vidya Shakti for free supplementary education with VR and AI grading. Pilot in PM-SHRI and Vidyajyoti schools.  
-   Sources: Analytics India Magazine, Emergent (Dec 29-30).
-
-5. **India’s AI data centre boom continues amid water and cost concerns**  
-   Significant investment announcements in 2026; capacity expanding toward multi-GW targets by 2030. Officials urge states to weigh energy and water costs as demand grows.  
-   Source: The Business Times (Dec 30).
-
-6. **DIKSHA crosses 618 crore sessions with expanding AI tools**  
-   Personalised Adaptive Learning, Ask DIKSHA chatbot, AI podcasts and more live nationwide. ~17,500 teachers trained via NCERT/IIT Madras courses.  
-   Source: Elets Digital Learning (Dec 24).
 
 ---
 
